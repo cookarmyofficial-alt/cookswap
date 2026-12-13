@@ -1,5 +1,6 @@
 [
   {
+    "cookSwapEnabled": true,
     "key": "ethereum",
     "name": "Ethereum",
     "family": "evm",
@@ -7,43 +8,60 @@
     "chainId": 1,
     "nativeSymbol": "ETH",
     "nativeDecimals": 18,
-    "wrapped": "0xC02aaA39b223FE8D0A0E5C4F27eAD9083C756Cc2",
-    "logo": null,
-    "rpc": "https://ethereum-rpc.publicnode.com",
+    "wrapped": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/ethereum.webp?v=315532800000-6696",
+    "rpc": "https://ethereum-rpc.publicnode.com/",
     "fallback": [
-      "https://1rpc.io/eth",
-      "https://cloudflare-eth.com",
-      "https://ethereum-rpc.publicnode.com",
-      "https://rpc.ankr.com/eth",
-      "https://eth.drpc.org",
+      "https://eth.drpc.org/",
       "https://eth-mainnet.g.alchemy.com/public",
-      "https://ethereum-public.nodies.app",
-      "https://ethereum.public.blockpi.network/v1/rpc/public",
-      "https://rpc.flashbots.net",
-      "https://rpc.flashbots.net/fast",
-      "https://rpc.mevblocker.io",
-      "https://api.noderpc.xyz/rpc-mainnet/public",
-      "https://eth.merkle.io",
-      "https://eth.api.onfinality.io/public",
-      "https://endpoints.omniatech.io/v1/eth/mainnet/public",
-      "https://gateway.tenderly.co/public/mainnet"
+      "https://ethereum-public.nodies.app/",
+      "https://ethereum.public.blockpi.network/v1/rpc/public"
     ],
-    "explorer": "https://etherscan.io",
-    "v2Factory": "0xf7c7080a9a389c650dccf6ad2da5414a1dd937ed",
-    "v2Router": "",
+    "explorer": "https://etherscan.io/",
+    "unified": false,
+    "v2Factory": "0x8851d83af77f851839f411e7d6d09e99572bd5dd",
+    "v2Router": "0xda24f7e55673d219a87e3c76852bd1c6332c5753",
     "v3Factory": "",
     "v3Router": "",
-    "sources": [],
+    "factories": [
+      "0x8851d83af77f851839f411e7d6d09e99572bd5dd",
+      "0xf7c7080a9a389c650dccf6ad2da5414a1dd937ed",
+      "0x97d81C155545DDA499129550D0eeCC1EC441aB6a",
+      "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f",
+      "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+      "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865"
+    ],
     "routers": [
+      "0xda24f7e55673d219a87e3c76852bd1c6332c5753",
       "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D"
     ],
     "stablecoins": [
       "0xA0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
       "0xdAC17F958D2ee523a2206206994597C13D831ec7",
       "0x6B175474E89094C44Da98b954EedeAC495271d0F"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "base",
     "name": "Base",
     "family": "evm",
@@ -52,41 +70,172 @@
     "nativeSymbol": "ETH",
     "nativeDecimals": 18,
     "wrapped": "0x4200000000000000000000000000000000000006",
-    "logo": null,
-    "rpc": "https://mainnet.base.org",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/base.webp?v=315532800000-8818",
+    "rpc": "https://mainnet.base.org/",
     "fallback": [
-      "https://base-rpc.publicnode.com",
-      "https://base.llamarpc.com",
-      "https://mainnet.base.org",
-      "https://rpc.ankr.com/base",
-      "https://base.drpc.org",
-      "https://1rpc.io/base",
+      "https://base-rpc.publicnode.com/",
+      "https://base.drpc.org/",
       "https://base-mainnet.g.alchemy.com/public",
-      "https://base.public.blockpi.network/v1/rpc/public",
-      "https://base.api.onfinality.io/public",
-      "https://endpoints.omniatech.io/v1/base/mainnet/public",
-      "https://base.gateway.tenderly.co",
-      "https://base-public.nodies.app",
-      "https://base.rpc.thirdweb.com",
-      "https://base.rpc.subquery.network/public",
-      "https://publicnode.com/base"
+      "https://base.public.blockpi.network/v1/rpc/public"
     ],
-    "explorer": "https://basescan.org",
+    "explorer": "https://basescan.org/",
+    "unified": true,
     "v2Factory": "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
     "v2Router": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v3Factory": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
     "v3Router": "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
-    "sources": [],
+    "factories": [
+      "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
+      "0x74AaB8925044f06F1014c2bEd17C1aCdb6FB63F5",
+      "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6",
+      "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
+      "0x33128a8fC17869897dcE68Ed026d694621f6FDfD",
+      "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865"
+    ],
     "routers": [
       "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
-      "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24"
+      "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24",
+      "0x8c1a3cf8f83074169fe5d7ad50b978e1cd6b37c7",
+      "0x327df1e6de05895d2ab08513aadd9313fe505d86",
+      "0x6bded42c6da8fbf0d2ba55b2fa120c5e0c8d7891"
     ],
     "stablecoins": [
       "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x064B0930B616C11FCbe48E6E2196E49D29aC9732",
+        "factory": "0xa397d140036C6960C8c29AaC38cbCb53A440a920"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x1C6254005325e13189d0EEAf1127b1BCCB6Dd940",
+        "factory": "0xa397d140036C6960C8c29AaC38cbCb53A440a920"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24"
+      },
+      {
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x2626664c2603336e57b271c5c0b26f421741e481",
+        "factory": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
+        "quoter": "0x3d4e44eb1374240ce5f1b871ab261cd16335b76a"
+      },
+      {
+        "name": "PancakeSwap V3",
+        "type": "v3",
+        "router": "0x1b81d678ffb9c0263b24a97847620c99d213eb14",
+        "factory": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+        "quoter": "0xb048bbc1ee6b733fffcfb9e9cef7375518e25997"
+      },
+      {
+        "name": "Aerodrome Slipstream V1",
+        "type": "slipstream",
+        "router": "0xbe6d8f0d05cc4be24d5167a3ef062215be6d18a5",
+        "factory": "0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a",
+        "quoter": "0x254cf9e1e6e233aa1ac962cb9b05b2cfeaae15b0"
+      },
+      {
+        "name": "Aerodrome Slipstream V2",
+        "type": "slipstream",
+        "router": "0xcbbb8035cac7d4b3ca7abb74cf7bdf900215ce0d",
+        "factory": "0xade65c38cd4849adba595a4323a8c7ddfe89716a",
+        "quoter": "0x3d4c22254f86f64b7ec90ab8f7aec1fbfd271c6c"
+      },
+      {
+        "name": "Aerodrome Slipstream V3",
+        "type": "slipstream",
+        "router": "0x698cb2b6dd822994581fea6ea4fc755d1363a92f",
+        "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+        "quoter": "0x514c8b5f54112481e28028f1166bd78501089259"
+      },
+      {
+        "name": "Aerodrome V2",
+        "type": "solidly",
+        "router": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+        "factory": "0x420dd381b31aef6683db6b902084cb0ffece40da"
+      },
+      {
+        "name": "Alien Base V2",
+        "type": "v2",
+        "router": "0x8c1a3cf8f83074169fe5d7ad50b978e1cd6b37c7",
+        "factory": "0x3e84d913803b02a4a7f027165e8ca42c14c0fde7"
+      },
+      {
+        "name": "Alien Base V3",
+        "type": "v3",
+        "router": "0xb20c411fc84fbb27e78608c24d0056d974ea9411",
+        "feeTiers": [
+          100,
+          200,
+          300,
+          400,
+          750,
+          3000,
+          10000
+        ],
+        "factory": "0x0fd83557b2be93617c9c1c1b6fd549401c74558c"
+      },
+      {
+        "name": "BaseSwap V2",
+        "type": "v2",
+        "router": "0x327df1e6de05895d2ab08513aadd9313fe505d86",
+        "factory": "0xfda619b6d20975be80a10332cd39b9a4b0faa8bb"
+      },
+      {
+        "name": "BaseSwap V3",
+        "type": "v3",
+        "router": "0x1b8eea9315be495187d873da7773a874545d9d48",
+        "feeTiers": [
+          1,
+          50,
+          60,
+          70,
+          80,
+          350,
+          450,
+          2000,
+          2500,
+          8500,
+          10000,
+          20000
+        ],
+        "factory": "0x38015d05f4fec8afe15d7cc0386a126574e8077b",
+        "quoter": "0x4fdbd73ad4b1ddde594bf05497c15f76308effb9"
+      },
+      {
+        "name": "Equalizer / Scale Base",
+        "type": "solidly",
+        "router": "0x2f87bf58d5a9b2efade55cdbd46153a0902be6fa",
+        "routeFields": 3,
+        "factory": "0xed8db60acc29e14bc867a497d94ca6e3ceb5ec04"
+      },
+      {
+        "name": "SushiSwap V2",
+        "type": "v2",
+        "router": "0x6bded42c6da8fbf0d2ba55b2fa120c5e0c8d7891",
+        "factory": "0x71524b4f93c58fcbf659783284e38825f0622859"
+      },
+      {
+        "name": "SushiSwap V3",
+        "type": "v3",
+        "router": "0xfb7ef66a7e61224dd6fcd0d7d9c3be5c8b049b9f",
+        "factory": "0xc35dadb65012ec5796536bd9864ed8773abc74c4",
+        "quoter": "0xb1e835dc2785b52265711e17fccb0fd018226a6e"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "bsc",
     "name": "BNB Chain",
     "family": "evm",
@@ -94,124 +243,1189 @@
     "chainId": 56,
     "nativeSymbol": "BNB",
     "nativeDecimals": 18,
-    "wrapped": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
-    "logo": null,
-    "rpc": "https://bsc-rpc.publicnode.com",
+    "wrapped": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/bsc.webp?v=315532800000-12194",
+    "rpc": "https://bsc-rpc.publicnode.com/",
     "fallback": [
-      "https://1rpc.io/bnb",
-      "https://bsc-dataseed.binance.org",
-      "https://bsc-dataseed.bnbchain.org",
-      "https://bsc-dataseed1.bnbchain.org",
-      "https://bsc-dataseed2.bnbchain.org",
-      "https://bsc-dataseed3.bnbchain.org",
-      "https://bsc-dataseed4.bnbchain.org",
-      "https://rpc.ankr.com/bsc",
-      "https://bsc-rpc.publicnode.com",
-      "https://bsc.drpc.org",
-      "https://public.1rpc.io/bnb",
-      "https://bnb-mainnet.g.alchemy.com/public",
-      "https://binance-smart-chain-public.nodies.app",
-      "https://bsc.blockpi.network/v1/rpc/public",
-      "https://endpoints.omniatech.io/v1/bsc/mainnet/public",
-      "https://public-bsc-mainnet.fastnode.io",
-      "https://bnb.rpc.subquery.network/public",
-      "https://rpc-bsc.48.club",
-      "https://bsc.api.onfinality.io/public",
-      "https://bsc.merkle.io",
-      "https://binance.rpc.thirdweb.com",
-      "https://bsc.api.pocket.network"
+      "https://bsc-dataseed.binance.org/",
+      "https://bsc-dataseed.bnbchain.org/",
+      "https://bsc-dataseed1.bnbchain.org/",
+      "https://bsc-dataseed2.bnbchain.org/"
     ],
-    "explorer": "https://bscscan.com",
+    "explorer": "https://bscscan.com/",
+    "unified": true,
     "v2Factory": "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
     "v2Router": "0xbaa02841530d89bd379f80245d3047a0537ab25b",
     "v3Factory": "0x1da528f72c0410fcc05625235af0cee9dc2b7d14",
     "v3Router": "0x2ebe8cf097dfac228d525f39c26a1248686dc5d7",
-    "sources": [
-      {
-        "name": "PancakeSwap V2",
-        "type": "v2",
-        "router": "0x10ED43C718714eb63d5aA57B78B54704E256024E",
-        "quoter": ""
-      },
-      {
-        "name": "Uniswap V2",
-        "type": "v2",
-        "router": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
-        "quoter": ""
-      },
-      {
-        "name": "PancakeSwap V3",
-        "type": "v3",
-        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
-        "quoter": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997"
-      },
-      {
-        "name": "PancakeSwap Smart Router",
-        "type": "universal",
-        "router": "0x13f4EA83D0bd40E75C8222255bc855a974568Dd4",
-        "quoter": "0x678Aa4bF4E210cf2166753e054d5b7c31cc7fa86"
-      },
-      {
-        "name": "PancakeSwap V3 Universal Router",
-        "type": "universal",
-        "router": "0x1A0A18AC4BECDDbd6389559687d1A73d8927E416",
-        "quoter": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997"
-      },
-      {
-        "name": "PancakeSwap Infinity Universal Router",
-        "type": "universal",
-        "router": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
-        "quoter": ""
-      },
-      {
-        "name": "Uniswap V3",
-        "type": "v3",
-        "router": "0xB971eF87ede563556b2ED4b1C0b0019111Dd85d2",
-        "quoter": "0x78D78E420Da98ad378D7799bE8f4AF69033EB077"
-      },
-      {
-        "name": "Uniswap Universal Router 2.0",
-        "type": "universal",
-        "router": "0x1906c1d672b88cd1b9ac7593301ca990f94eae07",
-        "quoter": "0x78D78E420Da98ad378D7799bE8f4AF69033EB077"
-      },
-      {
-        "name": "Uniswap Universal Router 2.1.1",
-        "type": "universal",
-        "router": "0x8b844f885672f333bc0042cb669255f93a4c1e6b",
-        "quoter": "0x78D78E420Da98ad378D7799bE8f4AF69033EB077"
-      },
-      {
-        "name": "Biswap Smart Router",
-        "type": "universal",
-        "router": "0x0eB6949e725A295Ecb3BEacFc3766610BC970BEF",
-        "quoter": ""
-      },
-      {
-        "name": "DODO V2 RouteProxy",
-        "type": "universal",
-        "router": "0x6B3D817814eABc984d51896b1015C0b89E9737Ca",
-        "quoter": "0xb48eE7B874Af8bC0e068036e55e33b5DC91C3a65"
-      },
-      {
-        "name": "DODO V3 D3Proxy",
-        "type": "universal",
-        "router": "0x8fb36F4CF67EF12Cc0b63CF951ca0b4f9a8F1953",
-        "quoter": ""
-      }
+    "factories": [
+      "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
+      "0x9d56980d70bB42FB921a8fe1240C7bB3A8402587",
+      "0xCA143Ce32Fe78f1f7019d7d551a6402fC5350c73",
+      "0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6",
+      "0x1da528f72c0410fcc05625235af0cee9dc2b7d14",
+      "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+      "0xdB1d10011AD0Ff90774D0C6Bb92e5C5c8b4461F7"
     ],
     "routers": [
       "0xbaa02841530d89bd379f80245d3047a0537ab25b",
-      "0x10ED43C718714eb63d5aA57B78B54704E256024E",
-      "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24"
+      "0x10ed43c718714eb63d5aa57b78b54704e256024e",
+      "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24",
+      "0x05ff2b0db69458a0750badebc4f9e13add608c7f",
+      "0x3a6d8ca21d1cf76f653a67577fa0d27453350dd8",
+      "0xc0788a3ad43d79aa53b09c2eacc313a787d1d607",
+      "0xd654953d746f0b114d1f85332dc43446ac79413d"
     ],
     "stablecoins": [
       "0x55d398326f99059fF775485246999027B3197955",
       "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
       "0xe9e7cea3dedca5984780bafc599bd69add087d56"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x7A274E5a89B2b13b4531a5B6aD45c4A1f57f8917",
+        "factory": "0x7148B9b515CaE04192D34194afeEC6c563679B83"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x25eE5133F82628163D7e10396354530Db6969E43",
+        "factory": "0x7148B9b515CaE04192D34194afeEC6c563679B83"
+      },
+      {
+        "name": "PancakeSwap V2",
+        "type": "v2",
+        "router": "0x10ed43c718714eb63d5aa57b78b54704e256024e",
+        "factory": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73"
+      },
+      {
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24",
+        "factory": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6"
+      },
+      {
+        "name": "PancakeSwap V3",
+        "type": "v3",
+        "router": "0x1b81d678ffb9c0263b24a97847620c99d213eb14",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          10000
+        ],
+        "factory": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+        "quoter": "0xb048bbc1ee6b733fffcfb9e9cef7375518e25997"
+      },
+      {
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0xb971ef87ede563556b2ed4b1c0b0019111dd85d2",
+        "factory": "0xdb1d10011ad0ff90774d0c6bb92e5c5c8b4461f7",
+        "quoter": "0x78d78e420da98ad378d7799be8f4af69033eb077"
+      },
+      {
+        "id": "bsc-pancakeswap-infinity",
+        "name": "PancakeSwap Infinity CL",
+        "type": "infinity-cl",
+        "router": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
+        "executionAdapter": "0x6D5173c0d2134F83bDE512009eE67D531fE6a234",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x904567252d8f48555b7447c67dca23f0372e16be",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x5ce033b2bfca3af30b3e8c8457deaf776a8b695a",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 26104,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691",
+            "currency1": "0xca750ef65f295bbecd685abf54e82caf297bdb61",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x595deaad1eb5476ff1e649fdb7efc36f1e4679cc",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xc69b16cf18cea1e5d0bb6a1a9db802097790ddd2",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xfeb339236d25d3e415f280189bc7c2fbab6ae9ef",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
+            "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xb0ad9c2313b9719ea0ccd43d7e7e1fd07e7cbd90",
+            "hooks": "0x26f251a46d15f396d2095738ad19869a13d4c9fd",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010cc0"
+          },
+          {
+            "currency0": "0x46f2564e0fa8248d15125e7e54173cfbdef91be7",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000020045"
+          },
+          {
+            "currency0": "0x87acfa3fd7a6e0d48677d070644d76905c2bdc00",
+            "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x277add739c6e0477616948357af9e79fe1ec9b80",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xfb93ee8152dd0a0e6f4b49c66c06d800cf1db72d",
+            "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xcef087962544b5c08bf2d03c065d813b02507777",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 957242,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x8105743e8a19c915a604d7d9e7aa3a060a4c2c32",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x5a8ed806634ae3ba32a0e3100b85cfa90619ea9a",
+            "hooks": "0x11243a9bc8a5f3780ee8eccbee07f36e08392147",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0cc1"
+          },
+          {
+            "currency0": "0x747dc14ec8b21bd9137dac9148d61a084c18c2a2",
+            "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+            "hooks": "0xabfb955e4582f49dc741dcf5354fbb0edad0a7c5",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 100,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x7765a659c5b0cfbfd9fbc2ef2298b75a598f2d2d",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+            "currency1": "0xd2e7c636094758a09a0518f0922fdfcd4891a342",
+            "hooks": "0xf8e68cc4aad809fcb2b0c6dcfdfa599e42f1e691",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 0,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xcf3232b85b43bca90e51d38cc06cc8bb8c8a3e36",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xff7f8f301f7a706e3cfd3d2275f5dc0b9ee8009b",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 1,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xc2bd425a63800731e3ae42b6596bdd783299fcb1",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xb0b92de23baa85fb06208277e925ced53edab482",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xb305e6954e4e0cd021c06ec355681abc8a00dbd7",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x6ef2ffb38d64afe18ce782da280b300e358cfeaf",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x98749bff659b863404097a227bec7123f7d6d7d4",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 1,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80000"
+          },
+          {
+            "currency0": "0x0a092e544da31150b439a1aaa1a3a2214a867f46",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x99991c6aabba5a096f24f250b73580f5179b9999",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x4c9027e10c5271efca82379d3123917ae3f2374e",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x97693439ea2f0ecdeb9135881e49f354656a911c",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x97693439ea2f0ecdeb9135881e49f354656a911c",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000460000"
+          },
+          {
+            "currency0": "0xa7c6f2ff65fea380589ec11abe7c695fea941246",
+            "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+            "hooks": "0xabfb955e4582f49dc741dcf5354fbb0edad0a7c5",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 100,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x66661c7229901f568f16bd1551b3ba826f83ce49",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xcf3232b85b43bca90e51d38cc06cc8bb8c8a3e36",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x70f2eadf1ca1969ff42b0c78e9da519e8937cbaf",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+            "hooks": "0x6adc560af85377f9a73d17c658d798c9b39186e8",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 100,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000100c3"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x000ae314e2a2172a039b26378814c252734f556a",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 335,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x66661c7229901f568f16bd1551b3ba826f83ce49",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+          },
+          {
+            "currency0": "0x000ae314e2a2172a039b26378814c252734f556a",
+            "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+            "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000100c2"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xd20fb09a49a8e75fef536a2dbc68222900287bac",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000004d0000"
+          },
+          {
+            "currency0": "0x4902c5ebc598265ed2212b559b042de8a5eeec3f",
+            "currency1": "0x999980fb8dff1799c7e9d7f71bca899e43d39999",
+            "hooks": "0x62271ecc70d7bbf355a2fc9421848f52ac3db333",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c82ce9"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x000008d2175f9aeaddb2430c26f8a6f73c5a0000",
+            "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x5f6f05786340b08b75aaed99c11e46431837da75",
+            "hooks": "0x89e7c6624e9fddaf4a14b902b62ff524efc3d0f0",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 6722,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010440"
+          },
+          {
+            "currency0": "0x31138562aeb9706c7612e85d789581a21b5980a2",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xa5c8e1513b6a08334b479fe4d71f1253259469be",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x91152b4ef635403efbae860edd0f8c321d7c035d",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x5fca51aff213bfbeab0b711b93c3374252fd6ac3",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+            "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x23214ccbffb6ef479da64d1842b10b5525997777",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 958618,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+            "hooks": "0xdfdfb2c5a717ab00b370e883021f20c2fbaed277",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000320040"
+          },
+          {
+            "currency0": "0x61a10e8556bed032ea176330e7f17d6a12a10000",
+            "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 7,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x96e562b76905b3892f847776ba1a54883cde02bf",
+            "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+            "hooks": "0xf8e68cc4aad809fcb2b0c6dcfdfa599e42f1e691",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 0,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xfec80c1c164d26d887e16511309abda52eaa3ad8",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 100,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x3ea64578738a633c2315d64473b8cfd692f97777",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 951201,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x94f952c2de8ef50aa2cefa5ce8df2f0fb5057777",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 957318,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xeec6574eabba52bac3f0277f2cd5ac7e67197886",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+          },
+          {
+            "currency0": "0x2e376841069a3a3f8abce9bd2fc7a6e037141319",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 2500,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000320000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x9a8284c2cec196478f01ef4446a0222dd4def00e",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 335,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x8fd0d741e09a98e82256c63f25f90301ea71a83e",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "currency1": "0x9d1a7a3191102e9f900faa10540837ba84dcbae7",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 19648,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x44428c6ce391915d51f963c0dd395cd0f95fdfd2",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 61,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000108c0"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xc968f1c545f2714c3140208e1e0adbf1958f2ff7",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 46184,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x1f12b85aac097e43aa1555b2881e98a51090e9a6",
+            "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xa7bef5abd9265ab97ee43d2fc4a56e0ba25aca25",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xc12efb9e4a1a753e7f6523482c569793c2271dbb",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xc3ab9c26bc44776f3fc770afd90a27cfb826965c",
+            "hooks": "0x7b2f7e241388e69f1ce74256dfc7cfb5d1e9a74b",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000003c04c0"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 2,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000090000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xd5f6ef5deabe61e6d5cdb49bfb6f156f2c1ca715",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000020045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x8a27363dd26f78b09014338e106b16055fcb9799",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x7ddc52c4de30e94be3a6a0a2b259b2850f421989",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 335,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x097acf27503753e77bca940277806156c5925b81",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000020045"
+          },
+          {
+            "currency0": "0x365de036a1f7dccb621530d517133521debb2013",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xa37eded373c5cdf88644db7c6b89f222e756afb2",
+            "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xcafdbce93477261db8250e42bdae6e66733f9e20",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 3355,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 335,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xf61e7a7d008b04ea9e2b0e167a6b69483e83e557",
+            "hooks": "0x11243a9bc8a5f3780ee8eccbee07f36e08392147",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x924fa68a0fc644485b8df8abfa0a41c2e7744444",
+            "currency1": "0xa9b54868089235cf5cf2969d9ada8dbf5d964444",
+            "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+          },
+          {
+            "currency0": "0x7083609fce4d1d8dc0c979aab8c869ea2c873402",
+            "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x838e51adddad2013cfad3a8c3a18701cfa7dedd1",
+            "hooks": "0xd4f0a0a87b386aa3aa05fea2823cc99234084807",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 5000,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 4,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x0810c5eb5d86d1b8d408f75bd1f5abefb6d79999",
+            "hooks": "0x4cd8cf93e931c4da92275cff20ef1718747d1116",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c82ce9"
+          },
+          {
+            "currency0": "0x5feccd17c393caf1001d18164236a37e731fcb9d",
+            "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x39f18904fccde8174381d245d09398b10fd6986d",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0xcd8b2d983ec910063f6785061d37c0a7a5985986",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0040"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x0e9739ccfdeac4626c98bdcef730b1e6e14f7777",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 746700,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80000"
+          },
+          {
+            "currency0": "0x02bcc4c181b83a8c0a342bc003389cbecb4bc54d",
+            "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+            "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000f0055"
+          },
+          {
+            "currency0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "currency1": "0xce24439f2d9c6a2289f741120fe202248b666666",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 14,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000060000"
+          },
+          {
+            "currency0": "0x0dcd05357b83bf100e668f152bf14bf96b679cd1",
+            "currency1": "0xcaae2a2f939f51d97cdfa9a86e79e3f085b799f3",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 335,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xce24439f2d9c6a2289f741120fe202248b666666",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 15,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+            "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x6bc3855827fa6ee1229c937a26bb9fca1a0ffbf0",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xea37a8de1de2d9d10772eeb569e28bfa5cb17707",
+            "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+            "hooks": "0x44428c6ce391915d51f963c0dd395cd0f95fdfd2",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 35,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000108c0"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x7c8d5502b544ddaf8852fc46d1174e34876d545c",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 1609,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+            "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
+            "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xa754740dbaf8c116a2c351dd64462dfaf58d7777",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 950366,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+            "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+          },
+          {
+            "currency0": "0x3e17ee3b1895dd1a7cf993a89769c5e029584444",
+            "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 9120,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000b60000"
+          },
+          {
+            "currency0": "0x6ced5c6d3f913b48d59fa07abbfe9060c409087c",
+            "currency1": "0xd6b7e188782b7694f276408dfbe4b5d8d3354666",
+            "hooks": "0xd4f0a0a87b386aa3aa05fea2823cc99234084807",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 5000,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3",
+            "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xca891a9fb2807028b68a2c853fc796c812aab6c9",
+            "hooks": "0x11243a9bc8a5f3780ee8eccbee07f36e08392147",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 8388608,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0x61a10e8556bed032ea176330e7f17d6a12a10000",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 7,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0x6adc560af85377f9a73d17c658d798c9b39186e8",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 100,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000100c3"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 335,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000640000"
+          },
+          {
+            "currency0": "0x55d398326f99059ff775485246999027b3197955",
+            "currency1": "0xca18ff41e63539e67ace684e90e36d04dcf74e72",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x167b8ae379c597ee06413c44b49c241b454b071b",
+            "currency1": "0x9678e42cebeb63f23197d726b29b1cb20d0064e5",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 670,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+          },
+          {
+            "currency0": "0x5506599c722389a60580b5213ea1da60d64754a1",
+            "currency1": "0x55d398326f99059ff775485246999027b3197955",
+            "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+            "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+            "fee": 67,
+            "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+          }
+        ],
+        "factory": "0xa0FfB9c1CE1Fe56963B0321B32E7A0302114058b",
+        "quoter": "0xd0737C9762912dD34c3271197E362Aa736Df0926"
+      },
+      {
+        "id": "bsc-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0xDc264714F68d84CF29BC605589405E78bDBE7C9f",
+        "executionAdapter": "0xc78627A6F8382bEE613bE0adCaAD94E907300D04",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [],
+        "factory": "0x28e2Ea090877bF75740558f6BFB36A5ffeE9e9dF",
+        "quoter": "0x95C086d7fE28AdD842ee220fef225a777474d781"
+      },
+      {
+        "id": "bsc-flapsh",
+        "name": "Flap.sh",
+        "type": "flap",
+        "router": "0xe2cE6ab80874Fa9Fa2aAE65D277Dd6B8e65C9De0",
+        "executionAdapter": "0xDEf9eDF6F76E05FBf468349515AdbD6846F43adF",
+        "factory": "0xe2cE6ab80874Fa9Fa2aAE65D277Dd6B8e65C9De0"
+      },
+      {
+        "name": "Topaz Slipstream",
+        "type": "slipstream",
+        "router": "0x9b63ca87919617d042a89663492db3c8686e0cae",
+        "factory": "0x73dc984d9490286e735548f61dfccec67af82ed9",
+        "quoter": "0x7ccb89bb9bdef68688f39a2c22d249fd1d9759f1"
+      },
+      {
+        "id": "bsc-fstswap",
+        "name": "Fstswap",
+        "type": "v2-guard",
+        "router": "0x1B6C9c20693afDE803B27F8782156c0f892ABC2d",
+        "executionAdapter": "0x0959CE8EAA0897a3c5C3Bc2b9c29a04b73176fD3",
+        "factory": "0x9A272d734c5a0d7d84E0a892e891a553e8066dce"
+      },
+      {
+        "name": "PancakeSwap V1",
+        "type": "v2",
+        "router": "0x05ff2b0db69458a0750badebc4f9e13add608c7f",
+        "factory": "0xbcfccbde45ce874adcb698cc183debcf17952812"
+      },
+      {
+        "id": "bsc-fourmeme-v2",
+        "name": "FourMeme V2",
+        "type": "fourmeme",
+        "router": "0x5c952063c7fc8610FFDB798152D69F0B9550762b",
+        "executionAdapter": "0x37b9C5D705977E5C08ffF19b966e6F20CdC38563",
+        "factory": "0x5c952063c7fc8610FFDB798152D69F0B9550762b",
+        "quoter": "0xF251F83e40a78868FcfA3FA4599Dad6494E46034"
+      },
+      {
+        "id": "bsc-thena-v3",
+        "name": "Thena V3",
+        "type": "algebra-integral",
+        "router": "0xb85Fdbb78a735584592Df49ED7cD061b01A2e6B7",
+        "executionAdapter": "0xaB3f14365493e2A3f85Da5034a604Bba103E2Aba",
+        "factory": "0x30055F87716d3DFD0E5198C27024481099fB4A98",
+        "quoter": "0xaB3f14365493e2A3f85Da5034a604Bba103E2Aba"
+      },
+      {
+        "name": "Biswap",
+        "type": "v2",
+        "router": "0x3a6d8ca21d1cf76f653a67577fa0d27453350dd8",
+        "factory": "0x858e3312ed3a876947ea49d572a7c42de08af7ee"
+      },
+      {
+        "id": "bsc-nomiswap-v3",
+        "name": "Nomiswap V3 (DEXTools label)",
+        "type": "v2-guard",
+        "router": "0x4eC3432d9443f05022e2Ff4E54fC7514BE2359e0",
+        "executionAdapter": "0x554BDc22AbE81fE5cfEE1549528D6EF69f8C7952",
+        "factory": "0xC6B7ee49D386bAe4FD501F2d2f8d18828F1f6285"
+      },
+      {
+        "name": "ApeSwap",
+        "type": "v2",
+        "router": "0xc0788a3ad43d79aa53b09c2eacc313a787d1d607",
+        "factory": "0x0841bd0b734e4f5853f0dd8d7ea041c241fb0da6"
+      },
+      {
+        "id": "bsc-squadswap-v3",
+        "name": "SquadSwap V3",
+        "type": "v3-guard",
+        "router": "0x56956Af389c6bc07F4C57837B49DD03B4238eF70",
+        "executionAdapter": "0x89111Cb57EBEC58Ac169E0ccEaB2781d60F32fFB",
+        "factory": "0x10d8612D9D8269e322AB551C18a307cB4D6BC07B",
+        "quoter": "0xAF78c3C4100070337DBa8C79065339CfB77CFe7F"
+      },
+      {
+        "name": "Nomiswap",
+        "type": "v2",
+        "router": "0xd654953d746f0b114d1f85332dc43446ac79413d",
+        "factory": "0xd6715a8be3944ec72738f0bfdc739d48c3c29349"
+      },
+      {
+        "id": "bsc-thena-v2",
+        "name": "Thena V2",
+        "type": "algebra",
+        "router": "0x327Dd3208f0bCF590A66110aCB6e5e6941A4EfA0",
+        "executionAdapter": "0x5806F4369177906C73d1914812F5da2620F398B2",
+        "factory": "0x306F06C147f064A010530292A1EB6737c3e378e4",
+        "quoter": "0xeA68020D6A9532EeC42D4dB0f92B83580c39b2cA"
+      },
+      {
+        "id": "bsc-pancakeswap-infinity-bin",
+        "name": "PancakeSwap Infinity Bin",
+        "type": "infinity-bin",
+        "router": "0xd9C500DfF816a1Da21A48A732d3498Bf09dc9AEB",
+        "executionAdapter": "0xA20d318b9b71b1CfA73203761eC21D3cAb3E8e11",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+            "hooks": "0x0000000000000000000000000000000000000000",
+            "poolManager": "0xc697d2898e0d09264376196696c51d7abbbaa4a9",
+            "fee": 335,
+            "parameters": "0x0000000000000000000000000000000000000000000000000000000000310000"
+          }
+        ],
+        "factory": "0xC697d2898e0D09264376196696c51D7aBbbAA4a9",
+        "quoter": "0xC631f4B0Fc2Dd68AD45f74B2942628db117dD359"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "optimism",
     "name": "Optimism",
     "family": "evm",
@@ -220,43 +1434,238 @@
     "nativeSymbol": "ETH",
     "nativeDecimals": 18,
     "wrapped": "0x4200000000000000000000000000000000000006",
-    "logo": null,
-    "rpc": "https://mainnet.optimism.io",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/optimism.webp?v=315532800000-5660",
+    "rpc": "https://mainnet.optimism.io/",
     "fallback": [
-      "https://optimism.publicnode.com",
-      "https://mainnet.optimism.io",
-      "https://optimism-rpc.publicnode.com",
-      "https://rpc.ankr.com/optimism",
-      "https://optimism.drpc.org",
-      "https://1rpc.io/op",
-      "https://optimism.blockpi.network/v1/rpc/public",
-      "https://optimism-mainnet.public.blastapi.io",
-      "https://optimism.api.onfinality.io/public",
-      "https://endpoints.omniatech.io/v1/op/mainnet/public",
-      "https://optimism.gateway.tenderly.co",
-      "https://optimism-public.nodies.app",
-      "https://optimism.rpc.thirdweb.com",
-      "https://api.noderpc.xyz/rpc-optimism-mainnet/public",
-      "https://optimism-rpc.polkachu.com",
-      "https://rpc.optimism.gateway.fm"
+      "https://optimism.publicnode.com/",
+      "https://optimism-rpc.publicnode.com/",
+      "https://optimism.drpc.org/",
+      "https://optimism.gateway.tenderly.co/"
     ],
-    "explorer": "https://optimistic.etherscan.io",
+    "explorer": "https://optimistic.etherscan.io/",
+    "unified": true,
     "v2Factory": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v2Router": "0x5264f98afc705042ca049fa4a83578cde9b4e3da",
     "v3Factory": "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
     "v3Router": "0xbaa02841530d89bd379f80245d3047a0537ab25b",
-    "sources": [],
+    "factories": [
+      "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
+      "0x0c3c1c532F1e39EdF36BE9Fe0bE1410313E074Bf",
+      "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
+      "0x1F98431c8aD98523631AE4a59f267346ea31F984"
+    ],
     "routers": [
       "0x5264f98afc705042ca049fa4a83578cde9b4e3da",
-      "0x4A7b5Da61326A6379179b40d00F57E5bbDC962c2"
+      "0x4A7b5Da61326A6379179b40d00F57E5bbDC962c2",
+      "0x4a7b5da61326a6379179b40d00f57e5bbdc962c2",
+      "0xeade97afc8f79a8e5ba85d57c4a4e629b1160c6a",
+      "0x744776f27080b584d447a780ba260c435f3ae7d5",
+      "0xb9a55f455e46e8d717eea5e47d2c449416a0437f"
     ],
     "stablecoins": [
       "0x7F5c764cBc14f9669B88837ca1490cCa17c31607",
       "0x0b2C639c533813f4Aa9D7837CaF62653d097Ff85",
       "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x0A5EDb2D0DBBFc71Ca7C8F92467166FB682f1986",
+        "factory": "0x6a7a7fE9A1e608338D9492F696ce3fdc62394989"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xe532113288aB77A55DB701d9afb1adEeE44E74a8",
+        "factory": "0x6a7a7fE9A1e608338D9492F696ce3fdc62394989"
+      },
+      {
+        "id": "optimism-uniswap-v2",
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0x4a7b5da61326a6379179b40d00f57e5bbdc962c2",
+        "factory": "0x0c3c1c532f1e39edf36be9fe0be1410313e074bf"
+      },
+      {
+        "id": "optimism-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "quoter": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e"
+      },
+      {
+        "id": "optimism-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0x851116D9223fabED8E56C0E6b8Ad0c31d98B3507",
+        "executionAdapter": "0xF8B2be6f9338592601E649d80122E9Ac02d28b92",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [],
+        "factory": "0x9a13F98Cb987694C9F086b1F5eB990EeA8264Ec3",
+        "quoter": "0xd673F731EDFe5AaF1bDa7FD43D13Bbb5150B87Ca"
+      },
+      {
+        "id": "optimism-velodrome-v3",
+        "name": "Velodrome V3",
+        "type": "op-cl",
+        "router": "0xCc0bDDB707055e04e497aB22a59c2aF4391cd12F",
+        "executionAdapter": "0x82607CCA1B79F918ee216B67c2018325e0D1e862",
+        "factory": "0xCc0bDDB707055e04e497aB22a59c2aF4391cd12F"
+      },
+      {
+        "id": "optimism-velodrome-v2",
+        "name": "Velodrome V2",
+        "type": "solidly",
+        "router": "0xa062ae8a9c5e11aaa026fc2670b0d65ccc8b2858",
+        "factory": "0xf1046053aa5682b4f9a81b5481394da16be5ff5a"
+      },
+      {
+        "id": "optimism-solidly-v3",
+        "name": "Solidly V3",
+        "type": "op-cl",
+        "router": "0x70Fe4a44EA505cFa3A57b95cF2862D4fd5F0f687",
+        "executionAdapter": "0x7ffD7D1a13f85012b42ccc0140adf133fA3b9939",
+        "factory": "0x70Fe4a44EA505cFa3A57b95cF2862D4fd5F0f687"
+      },
+      {
+        "id": "optimism-beethoven-x",
+        "name": "Beethoven X",
+        "type": "op-vault-v2",
+        "router": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+        "executionAdapter": "0x8B2f5D1a6AFCF8E12E17f1Ca1d53E1528a0F7304",
+        "factory": "0xBA12222222228d8Ba445958a75a0704d566BF2C8"
+      },
+      {
+        "id": "optimism-curve",
+        "name": "Curve",
+        "type": "op-curve",
+        "router": "0xC5cfaDA84E902aD92DD40194f0883ad49639b023",
+        "executionAdapter": "0x7F8A1BFFa436c6AE99B5cb328b2B45cf0A06eFaB",
+        "factory": "0xC5cfaDA84E902aD92DD40194f0883ad49639b023"
+      },
+      {
+        "id": "optimism-sushiswap-v3",
+        "name": "Sushiswap V3",
+        "type": "op-cl",
+        "router": "0x9c6522117e2ed1fE5bdb72bb0eD5E3f2bdE7DBe0",
+        "executionAdapter": "0x02a6470177FE772FE39d46D4960FD48972363AF8",
+        "factory": "0x9c6522117e2ed1fE5bdb72bb0eD5E3f2bdE7DBe0"
+      },
+      {
+        "id": "optimism-kyberswap-elastic-legacy",
+        "name": "KyberSwap Elastic Legacy",
+        "type": "op-kyber-elastic",
+        "router": "0x5F1dddbf348aC2fbe22a163e30F99F9ECE3DD50a",
+        "executionAdapter": "0x0Ca470ECeE6A553D2cb39A54af7C48D3c2D31aeb",
+        "factory": "0x5F1dddbf348aC2fbe22a163e30F99F9ECE3DD50a"
+      },
+      {
+        "id": "optimism-sushi-trident",
+        "name": "Sushi Trident",
+        "type": "op-trident",
+        "router": "0xCaAbdD9Cf4b61813D4a52f980d6BC1B713FE66F5",
+        "executionAdapter": "0x49B93F12320D16a4Df6479Fa7E4822E65476a6cb",
+        "factory": "0xCaAbdD9Cf4b61813D4a52f980d6BC1B713FE66F5"
+      },
+      {
+        "id": "optimism-zipswap",
+        "name": "ZipSwap",
+        "type": "op-v2-pair",
+        "router": "0x8BCeDD62DD46F1A76F8A1633d4f5B76e0CDa521E",
+        "executionAdapter": "0x003E778e1AA2A19dC89bB9c9d44559C5A7A47098",
+        "factory": "0x8BCeDD62DD46F1A76F8A1633d4f5B76e0CDa521E"
+      },
+      {
+        "id": "optimism-elk-finance",
+        "name": "Elk Finance",
+        "type": "v2",
+        "router": "0xeade97afc8f79a8e5ba85d57c4a4e629b1160c6a",
+        "factory": "0xedfad3a0f42a8920b011bb0332ade632e552d846"
+      },
+      {
+        "id": "optimism-squadswap",
+        "name": "SquadSwap",
+        "type": "op-v2-pair",
+        "router": "0xba34aA640b8Be02A439221BCbea1f48c1035EEF9",
+        "executionAdapter": "0x2d387cFa4FB2EB20E2340CeDE39bC01e2Fd78Ab6",
+        "factory": "0xba34aA640b8Be02A439221BCbea1f48c1035EEF9"
+      },
+      {
+        "id": "optimism-dodo-vendor-machine",
+        "name": "Dodo Vendor Machine",
+        "type": "op-dvm",
+        "router": "0x2B800DC6270726F7E2266cE8cD5A3F8436fe0B40",
+        "executionAdapter": "0xE85003F026c873d5a83BE597b4394728fdD99C82",
+        "factory": "0x2B800DC6270726F7E2266cE8cD5A3F8436fe0B40"
+      },
+      {
+        "id": "optimism-velodrome-v3-second-factory",
+        "name": "Velodrome V3 (second factory)",
+        "type": "op-cl",
+        "router": "0x548118C7E0B865C2CfA94D15EC86B666468ac758",
+        "executionAdapter": "0x23B51F38646b3cE980820080647b02630E74DB8c",
+        "factory": "0x548118C7E0B865C2CfA94D15EC86B666468ac758"
+      },
+      {
+        "id": "optimism-swapsicle",
+        "name": "Swapsicle",
+        "type": "op-v2-pair",
+        "router": "0x2F0C7C98462651BB2102F6Cd05acDAd333E031b0",
+        "executionAdapter": "0xF950409813b2899F6A4757F92aAEAc4175BE7Ed7",
+        "factory": "0x2F0C7C98462651BB2102F6Cd05acDAd333E031b0"
+      },
+      {
+        "id": "optimism-curve-factory",
+        "name": "Curve Factory",
+        "type": "op-curve",
+        "router": "0x2db0E83599a91b508Ac268a6197b8B14F5e72840",
+        "executionAdapter": "0x1864a7de8CC40B57c4E05FB86672DC52Ed1170F8",
+        "factory": "0x2db0E83599a91b508Ac268a6197b8B14F5e72840"
+      },
+      {
+        "id": "optimism-openxswap",
+        "name": "OpenXSwap",
+        "type": "v2",
+        "router": "0x744776f27080b584d447a780ba260c435f3ae7d5",
+        "factory": "0xf3c7978ddd70b4158b53e897f980093183ca5c52"
+      },
+      {
+        "id": "optimism-squadswap-v3",
+        "name": "SquadSwap V3",
+        "type": "op-cl",
+        "router": "0xa1288b64F2378276d0Cc56F08397F70BecF7c0EA",
+        "executionAdapter": "0x706681cCc3a5ec24042dd76C50A8Ae32C36B8233",
+        "factory": "0xa1288b64F2378276d0Cc56F08397F70BecF7c0EA"
+      },
+      {
+        "id": "optimism-frax-finance",
+        "name": "Frax Finance",
+        "type": "v2",
+        "router": "0xb9a55f455e46e8d717eea5e47d2c449416a0437f",
+        "factory": "0x67a1412d2d6cbf211bb71f8e851b4393b491b10f"
+      },
+      {
+        "id": "optimism-kyberswap-classic",
+        "name": "KyberSwap Classic",
+        "type": "op-kyber-classic",
+        "router": "0x1c758aF0688502e49140230F6b0EBd376d429be5",
+        "executionAdapter": "0x8C74aa0C67214F4e1492D7b7d6F992094dCB8169",
+        "factory": "0x1c758aF0688502e49140230F6b0EBd376d429be5"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "sonic",
     "name": "Sonic",
     "family": "evm",
@@ -264,39 +1673,175 @@
     "chainId": 146,
     "nativeSymbol": "S",
     "nativeDecimals": 18,
-    "wrapped": "0x039e2fB66102314Ce7b64Ce5Ce3E5183bc94aD38",
-    "logo": null,
-    "rpc": "https://rpc.soniclabs.com",
+    "wrapped": "0x039e2fb66102314ce7b64ce5ce3e5183bc94ad38",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/sonic.webp?v=315532800000-9846",
+    "rpc": "https://rpc.soniclabs.com/",
     "fallback": [
-      "https://rpc.soniclabs.com",
-      "https://sonic-rpc.publicnode.com",
-      "https://rpc.ankr.com/sonic_mainnet",
-      "https://sonic.drpc.org",
-      "https://public.1rpc.io/sonic",
-      "https://sonic.api.onfinality.io/public",
-      "https://sonic.api.pocket.network",
-      "https://rpc.nodeflare.app/sonic/public",
-      "https://lb.routeme.sh/rpc/evm/146",
-      "https://sonic-mainnet.rpc.sentio.xyz",
-      "https://rpc.sentio.xyz/sonic-mainnet",
-      "https://sonic-json-rpc.stakely.io",
-      "https://sonic-rpc.blockreq.com/v1/rpc/public"
+      "https://sonic-rpc.publicnode.com/",
+      "https://sonic.drpc.org/",
+      "https://sonic.api.pocket.network/",
+      "https://sonic-mainnet.rpc.sentio.xyz/"
     ],
-    "explorer": "https://sonicscan.org",
+    "explorer": "https://sonicscan.org/",
+    "unified": true,
     "v2Factory": "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
     "v2Router": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v3Factory": "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
     "v3Router": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
-    "sources": [],
+    "factories": [
+      "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
+      "0x2dA25E7446A70D7be65fd4c053948BEcAA6374c8",
+      "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
+      "0xcD2d0637c94fe77C2896BbCBB174cefFb08DE6d7",
+      "0xcb2436774C3e191c85056d248EF4260ce5f27A9D"
+    ],
     "routers": [
       "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
       "0x1D368773735ee1E678950B7A97bcA2CafB330CDc"
     ],
     "stablecoins": [
       "0x29219dd400f2Bf60E5a23d13Be72B486D4038894"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0xDF1617F04F4EE40be76bCc2A445029Dc9f471403",
+        "factory": "0xB21C29076626f5803546F5DF4fcDB1eA02A0b7AA"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xB0F18Ae820f0F7dE84F31BE214d45b03b25372Fc",
+        "factory": "0xB21C29076626f5803546F5DF4fcDB1eA02A0b7AA"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x1D368773735ee1E678950B7A97bcA2CafB330CDc"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x5543c6176feb9b4b179078205d7c29eea2e2d695"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0xaa52bB8110fE38D0d2d2AF0B85C3A3eE622CA455"
+      },
+      {
+        "id": "sonic-shadow-v3",
+        "name": "Shadow Exchange V3",
+        "type": "sonic-cl",
+        "router": "0xcD2d0637c94fe77C2896BbCBB174cefFb08DE6d7",
+        "executionAdapter": "0x1d14bEb019687E76977E3CF1A1b211Bf19a7cE1a",
+        "factory": "0xcD2d0637c94fe77C2896BbCBB174cefFb08DE6d7"
+      },
+      {
+        "id": "sonic-solidly",
+        "name": "Solidly",
+        "type": "sonic-cl",
+        "router": "0x777fAca731b17E8847eBF175c94DbE9d81A8f630",
+        "executionAdapter": "0x0560939E571C0400F38D3FaDDD0bcA948E5895b6",
+        "factory": "0x777fAca731b17E8847eBF175c94DbE9d81A8f630"
+      },
+      {
+        "id": "sonic-swapx-v3",
+        "name": "SwapX V3",
+        "type": "algebra",
+        "router": "0xE6E9F79e551Dd3FAeF8aBe035896fc65A9eEB26c",
+        "executionAdapter": "0xB11B117178FE9043a5532218bC6501C25A9cBe2A",
+        "factory": "0x8121a3F8c4176E9765deEa0B95FA2BDfD3016794",
+        "quoter": "0x05270FBbB6db1d8da76bBF70509eFa57971a7Ae5"
+      },
+      {
+        "id": "sonic-wagmi",
+        "name": "Wagmi",
+        "type": "v3",
+        "router": "0x1ac569879ef7eacb17cc373ef801cdce4accded5",
+        "factory": "0x56cfc796bc88c9c7e1b38c2b0af9b7120b079aef",
+        "quoter": "0xDb51CffFf3B989d0cB6b58AbF173371b6F2d0D24"
+      },
+      {
+        "id": "sonic-beets",
+        "name": "Beets",
+        "type": "beets-v2",
+        "router": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+        "executionAdapter": "0x57fCF72CEF547B69598da77dF1D040D106Bd6751",
+        "factory": "0xBA12222222228d8Ba445958a75a0704d566BF2C8"
+      },
+      {
+        "id": "sonic-equalizer",
+        "name": "Equalizer Sonic",
+        "type": "solidly",
+        "router": "0x7635cd591cfe965be8bec60da6ea69b6dcd27e4b",
+        "routeFields": 3,
+        "factory": "0xddd9845ba0d8f38d3045f804f67a1a8b9a528fcc"
+      },
+      {
+        "id": "sonic-shadow-v2",
+        "name": "Shadow Exchange V2",
+        "type": "solidly",
+        "router": "0x1d368773735ee1e678950b7a97bca2cafb330cdc",
+        "routeFields": 3,
+        "factory": "0x2da25e7446a70d7be65fd4c053948becaa6374c8"
+      },
+      {
+        "id": "sonic-metropolis-v2",
+        "name": "Metropolis V2",
+        "type": "v2-guard",
+        "router": "0x95a7e403d7cF20F675fF9273D66e94d35ba49fA3",
+        "executionAdapter": "0xF8B2be6f9338592601E649d80122E9Ac02d28b92",
+        "factory": "0x1570300e9cFEC66c9Fb0C8bc14366C86EB170Ad0"
+      },
+      {
+        "id": "sonic-spooky-v3",
+        "name": "SpookySwap V3",
+        "type": "v3",
+        "router": "0x0c2bc01d435cfeb2dc6ad7cec0e473e2dbabdd87",
+        "factory": "0x3d91b700252e0e3ee7805d12e048a988ab69c8ad",
+        "quoter": "0x3F2026Cae76b987C4002e62B9dF70988b4388234"
+      },
+      {
+        "id": "sonic-spooky-v2",
+        "name": "Spookyswap",
+        "type": "v2-guard",
+        "router": "0xa6AD18C2aC47803E193F75c3677b14BF19B94883",
+        "executionAdapter": "0xa79B390aCf30f3D2E721C165aE828b3e0748ef58",
+        "factory": "0xEE4bC42157cf65291Ba2FE839AE127e3Cc76f741"
+      },
+      {
+        "id": "sonic-swapx-v2",
+        "name": "SwapX",
+        "type": "swapx-basic",
+        "router": "0x05c1be79d3aC21Cc4B727eeD58C9B2fF757F5663",
+        "executionAdapter": "0x7ffD7D1a13f85012b42ccc0140adf133fA3b9939",
+        "factory": "0x05c1be79d3aC21Cc4B727eeD58C9B2fF757F5663"
+      },
+      {
+        "id": "sonic-silver",
+        "name": "SilverSwap",
+        "type": "algebra",
+        "router": "0x2e6b9c8D4a0972F87f21437A3AC7E4a1810f5438",
+        "executionAdapter": "0x8B2f5D1a6AFCF8E12E17f1Ca1d53E1528a0F7304",
+        "factory": "0xb860200BD68dc39cEAfd6ebb82883f189f4CdA76",
+        "quoter": "0x8B2f5D1a6AFCF8E12E17f1Ca1d53E1528a0F7304"
+      },
+      {
+        "id": "sonic-mdex",
+        "name": "MDEX",
+        "type": "mdex-pair",
+        "router": "0x475f2dDfA1A5da19F4a3F282F1305f285E742C45",
+        "executionAdapter": "0x7F8A1BFFa436c6AE99B5cb328b2B45cf0A06eFaB",
+        "factory": "0x475f2dDfA1A5da19F4a3F282F1305f285E742C45"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "arbitrum",
     "name": "Arbitrum",
     "family": "evm",
@@ -304,46 +1849,335 @@
     "chainId": 42161,
     "nativeSymbol": "ETH",
     "nativeDecimals": 18,
-    "wrapped": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
-    "logo": null,
+    "wrapped": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/arbitrum.webp?v=315532800000-7950",
     "rpc": "https://arb1.arbitrum.io/rpc",
     "fallback": [
-      "https://arbitrum.publicnode.com",
-      "https://arb1.arbitrum.io/rpc",
-      "https://arbitrum-rpc.publicnode.com",
-      "https://rpc.ankr.com/arbitrum",
-      "https://arbitrum.drpc.org",
-      "https://1rpc.io/arb",
-      "https://arbitrum.blockpi.network/v1/rpc/public",
-      "https://arbitrum-one.public.blastapi.io",
-      "https://arbitrum.api.onfinality.io/public",
-      "https://endpoints.omniatech.io/v1/arbitrum/mainnet/public",
-      "https://arbitrum.gateway.tenderly.co",
-      "https://arbitrum.rpc.thirdweb.com",
-      "https://arbitrum.rpc.subquery.network/public",
-      "https://arbitrum-public.nodies.app",
-      "https://arbitrum.llamarpc.com",
-      "https://arbitrum.meowrpc.com",
-      "https://api.noderpc.xyz/rpc-arbitrum-one/public"
+      "https://arbitrum.publicnode.com/",
+      "https://arbitrum-rpc.publicnode.com/",
+      "https://arbitrum.drpc.org/",
+      "https://arbitrum-one.public.blastapi.io/"
     ],
-    "explorer": "https://arbiscan.io",
+    "explorer": "https://arbiscan.io/",
+    "unified": true,
     "v2Factory": "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
     "v2Router": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v3Factory": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
     "v3Router": "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
-    "sources": [],
+    "factories": [
+      "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
+      "0x2Fb22aE9c693C004488F82287b544bc92B8c6905",
+      "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
+      "0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9",
+      "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
+      "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+      "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865"
+    ],
     "routers": [
       "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
       "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
-      "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24"
+      "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24",
+      "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
+      "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506"
     ],
     "stablecoins": [
       "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
       "0xFd086bC7CD5C481DCC9C85ebe478A1C0b69FCbb9",
       "0xFF970A61A04b1Ca14834A43f5dE4533eBDDB5CC8"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0xc4617d7E55210aD61f4e8BBddAeb88ded3a3c345",
+        "factory": "0xEbF705833D65ff3fAc17536c843c95813fEbB344"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x77Bf212824ec5ffb645F4aBe54251dF4287bC43b",
+        "factory": "0xEbF705833D65ff3fAc17536c843c95813fEbB344"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45"
+      },
+      {
+        "id": "arbitrum-uniswap-v2",
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0x4752ba5DBc23f44D87826276BF6Fd6b1C372aD24",
+        "factory": "0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9"
+      },
+      {
+        "id": "arbitrum-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+        "quoter": "0x61fFE014bA17989E743c5F6cB21bF9697530B21e"
+      },
+      {
+        "id": "arbitrum-pancakeswap-v3",
+        "name": "PancakeSwap V3",
+        "type": "v3",
+        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          10000
+        ],
+        "factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+        "quoter": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997"
+      },
+      {
+        "id": "arbitrum-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0x2d01411773c8C24805306E89A41F7855C3c4Fe65",
+        "executionAdapter": "0x0A7d82E22122eA8a904e223D9E5AC89809B6125A",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+            "fee": 500,
+            "tickSpacing": 10,
+            "hooks": "0x0000000000000000000000000000000000000000"
+          }
+        ],
+        "factory": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+        "quoter": "0x8928074CA1b241D8Ec02815881c1Af11E8bC5219"
+      },
+      {
+        "id": "arbitrum-sushiswap-v2",
+        "name": "SushiSwap V2",
+        "type": "v2",
+        "router": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
+        "factory": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4"
+      },
+      {
+        "id": "arbitrum-sushiswap-v3",
+        "name": "SushiSwap V3",
+        "type": "v3",
+        "router": "0x8A21F6768C1f8075791D08546Dadf6daA0bE820c",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x1af415a1EbA07a4986a52B6f2e7dE7003D82231e",
+        "quoter": "0x0524E833cCD057e4d7A296e3aaAb9f7675964Ce1"
+      },
+      {
+        "id": "arbitrum-camelot-algebra",
+        "name": "Camelot Algebra",
+        "type": "algebra",
+        "router": "0x1F721E2E82F6676FCE4eA07A5958cF098D339e18",
+        "executionAdapter": "0x49B93F12320D16a4Df6479Fa7E4822E65476a6cb",
+        "factory": "0x1a3c9B1d2F0529D97f2afC5136Cc23e58f1FD35B",
+        "quoter": "0x49B93F12320D16a4Df6479Fa7E4822E65476a6cb"
+      },
+      {
+        "id": "arbitrum-camelot",
+        "name": "Camelot",
+        "type": "v2-guard",
+        "router": "0xc873fEcbd354f5A56E00E710B90EF4201db2448d",
+        "executionAdapter": "0x003E778e1AA2A19dC89bB9c9d44559C5A7A47098",
+        "factory": "0x6EcCab422D763aC031210895C81787E87B43A652"
+      },
+      {
+        "id": "arbitrum-curve",
+        "name": "Curve",
+        "type": "arb-curve",
+        "router": "0x445FE580eF8d70FF569aB36e80c647af338db351",
+        "executionAdapter": "0x2d387cFa4FB2EB20E2340CeDE39bC01e2Fd78Ab6",
+        "factory": "0x445FE580eF8d70FF569aB36e80c647af338db351"
+      },
+      {
+        "id": "arbitrum-balancer",
+        "name": "Balancer",
+        "type": "arb-vault-v2",
+        "router": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+        "executionAdapter": "0xE85003F026c873d5a83BE597b4394728fdD99C82",
+        "factory": "0xBA12222222228d8Ba445958a75a0704d566BF2C8"
+      },
+      {
+        "id": "arbitrum-ramses-cl",
+        "name": "Ramses CL",
+        "type": "arb-cl",
+        "router": "0xAA2cd7477c451E703f3B9Ba5663334914763edF8",
+        "executionAdapter": "0x23B51F38646b3cE980820080647b02630E74DB8c",
+        "feeTiers": [
+          1,
+          10,
+          50,
+          60,
+          100,
+          200,
+          500,
+          2000,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0xAA2cd7477c451E703f3B9Ba5663334914763edF8"
+      },
+      {
+        "id": "arbitrum-solidly-v3",
+        "name": "Solidly V3",
+        "type": "arb-cl",
+        "router": "0x70Fe4a44EA505cFa3A57b95cF2862D4fd5F0f687",
+        "executionAdapter": "0xF950409813b2899F6A4757F92aAEAc4175BE7Ed7",
+        "feeTiers": [
+          1,
+          10,
+          50,
+          60,
+          100,
+          200,
+          500,
+          2000,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x70Fe4a44EA505cFa3A57b95cF2862D4fd5F0f687"
+      },
+      {
+        "id": "arbitrum-trader-joe-v2-2",
+        "name": "Trader Joe V2.2",
+        "type": "arb-lb",
+        "router": "0x18556DA13313f3532c54711497A8FedAC273220E",
+        "executionAdapter": "0x1864a7de8CC40B57c4E05FB86672DC52Ed1170F8",
+        "factory": "0xb43120c4745967fa9b93E79C149E66B0f2D6Fe0c"
+      },
+      {
+        "id": "arbitrum-kyberswap-elastic-legacy",
+        "name": "KyberSwap Elastic Legacy",
+        "type": "arb-kyber-elastic",
+        "router": "0x5F1dddbf348aC2fbe22a163e30F99F9ECE3DD50a",
+        "executionAdapter": "0x706681cCc3a5ec24042dd76C50A8Ae32C36B8233",
+        "feeTiers": [
+          8,
+          10,
+          40,
+          100,
+          300,
+          1000,
+          5000
+        ],
+        "factory": "0x5F1dddbf348aC2fbe22a163e30F99F9ECE3DD50a"
+      },
+      {
+        "id": "arbitrum-ramses-v2",
+        "name": "Ramses V2",
+        "type": "arb-solidly",
+        "router": "0xAAA20D08e59F6561f242b08513D36266C5A29415",
+        "executionAdapter": "0x8C74aa0C67214F4e1492D7b7d6F992094dCB8169",
+        "factory": "0xAAA20D08e59F6561f242b08513D36266C5A29415"
+      },
+      {
+        "id": "arbitrum-oreoswap",
+        "name": "Oreoswap",
+        "type": "arb-v2-pair",
+        "router": "0x20fAfD2B0Ba599416D75Eb54f48cda9812964f46",
+        "executionAdapter": "0x82607CCA1B79F918ee216B67c2018325e0D1e862",
+        "factory": "0x20fAfD2B0Ba599416D75Eb54f48cda9812964f46"
+      },
+      {
+        "id": "arbitrum-apeswap",
+        "name": "ApeSwap",
+        "type": "arb-v2-pair",
+        "router": "0xCf083Be4164828f00cAE704EC15a36D711491284",
+        "executionAdapter": "0x0Ca470ECeE6A553D2cb39A54af7C48D3c2D31aeb",
+        "factory": "0xCf083Be4164828f00cAE704EC15a36D711491284"
+      },
+      {
+        "id": "arbitrum-kyberswap-classic",
+        "name": "KyberSwap Classic",
+        "type": "arb-kyber-classic",
+        "router": "0x1c758aF0688502e49140230F6b0EBd376d429be5",
+        "executionAdapter": "0x79dfA09B1e24df162931D00A109ae098bE1febDf",
+        "factory": "0x1c758aF0688502e49140230F6b0EBd376d429be5"
+      },
+      {
+        "id": "arbitrum-kyberswap-elastic",
+        "name": "KyberSwap Elastic",
+        "type": "arb-kyber-elastic",
+        "router": "0xC7a590291e07B9fe9E64b86c58fD8fC764308C4A",
+        "executionAdapter": "0x63b8348Ff7059711f62bCdd38A493B50Bdb1D9E0",
+        "feeTiers": [
+          8,
+          10,
+          40,
+          100,
+          300,
+          1000,
+          5000
+        ],
+        "factory": "0xC7a590291e07B9fe9E64b86c58fD8fC764308C4A"
+      },
+      {
+        "id": "arbitrum-swapr",
+        "name": "Swapr (current official factory)",
+        "type": "arb-v2-pair",
+        "router": "0x359F20Ad0F42D75a5077e65F30274cABe6f4F01a",
+        "executionAdapter": "0xA0454d31bd66eE3443DbD08C18213F564C5b19cB",
+        "factory": "0x359F20Ad0F42D75a5077e65F30274cABe6f4F01a"
+      },
+      {
+        "id": "arbitrum-chronos-v2",
+        "name": "Chronos V3 (DEXTools V2 label)",
+        "type": "arb-cl",
+        "router": "0x4Db9D624F67E00dbF8ef7AE0e0e8eE54aF1dee49",
+        "executionAdapter": "0x2290cF69EAc7d0d13EA9E0cC566Ad865a75921E6",
+        "feeTiers": [
+          1,
+          10,
+          50,
+          60,
+          100,
+          200,
+          500,
+          2000,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x4Db9D624F67E00dbF8ef7AE0e0e8eE54aF1dee49"
+      },
+      {
+        "id": "arbitrum-3xcalibur",
+        "name": "3xcalibur",
+        "type": "arb-solidly",
+        "router": "0xD158bd9E8b6efd3ca76830B66715Aa2b7Bad2218",
+        "executionAdapter": "0xE2c980Cd561FFDD3F579AA31e3CC270164816e0F",
+        "factory": "0xD158bd9E8b6efd3ca76830B66715Aa2b7Bad2218"
+      },
+      {
+        "id": "arbitrum-zenithswap",
+        "name": "Zenithswap",
+        "type": "arb-v2-pair",
+        "router": "0x8F086a081621bbc13B6d02A9e1123212CF07fdf8",
+        "executionAdapter": "0xD0d4a6AbAEF7f6101940E6b9EA640beD01c8c855",
+        "factory": "0x8F086a081621bbc13B6d02A9e1123212CF07fdf8"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "polygon",
     "name": "Polygon",
     "family": "evm",
@@ -351,44 +2185,173 @@
     "chainId": 137,
     "nativeSymbol": "POL",
     "nativeDecimals": 18,
-    "wrapped": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
-    "logo": null,
-    "rpc": "https://polygon-bor-rpc.publicnode.com",
+    "wrapped": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/polygon.webp?v=315532800000-7090",
+    "rpc": "https://polygon-bor-rpc.publicnode.com/",
     "fallback": [
-      "https://1rpc.io/matic",
-      "https://rpc.ankr.com/polygon",
-      "https://polygon.llamarpc.com",
-      "https://polygon-rpc.com",
-      "https://polygon-bor-rpc.publicnode.com",
-      "https://polygon.drpc.org",
-      "https://polygon.blockpi.network/v1/rpc/public",
-      "https://polygon-mainnet.public.blastapi.io",
-      "https://polygon.api.onfinality.io/public",
-      "https://endpoints.omniatech.io/v1/matic/mainnet/public",
-      "https://polygon.rpc.subquery.network/public",
-      "https://polygon.rpc.thirdweb.com",
-      "https://polygon.gateway.tenderly.co",
-      "https://polygon.meowrpc.com",
-      "https://polygon.publicnode.com"
+      "https://polygon.drpc.org/",
+      "https://polygon.rpc.thirdweb.com/",
+      "https://polygon.gateway.tenderly.co/",
+      "https://polygon.publicnode.com/"
     ],
-    "explorer": "https://polygonscan.com",
+    "explorer": "https://polygonscan.com/",
+    "unified": true,
     "v2Factory": "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
     "v2Router": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v3Factory": "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
     "v3Router": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
-    "sources": [],
+    "factories": [
+      "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
+      "0x5757371414417b8c6caad45baef941abc7d3ab32",
+      "0x9e5A52f57b3038F1B8EeE45F28b3C1967e22799C",
+      "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
+      "0x1F98431c8aD98523631AE4a59f267346ea31F984"
+    ],
     "routers": [
       "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
       "0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff",
-      "0xedf6066a2b290C185783862C7F4776A2C8077AD1"
+      "0xedf6066a2b290C185783862C7F4776A2C8077AD1",
+      "0xedf6066a2b290C185783862C7F4776A2C8077AD1",
+      "0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff",
+      "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506"
     ],
     "stablecoins": [
       "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
       "0xc2132D05D31c914a87C6611C10748AaCbD1eFf3A",
       "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x30382c0CA7dA3efCE6D301349e70160664b14e23",
+        "factory": "0xE2D335c0b8e11884a1BE4148C8B7D96fb1570eEa"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x31c750587c9C1A16687317c17dfb69BDFB82EEFe",
+        "factory": "0xE2D335c0b8e11884a1BE4148C8B7D96fb1570eEa"
+      },
+      {
+        "id": "polygon-quickswap-v2",
+        "name": "QuickSwap V2",
+        "type": "v2",
+        "router": "0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff",
+        "factory": "0x5757371414417b8C6CAad45bAeF941aBc7d3Ab32"
+      },
+      {
+        "id": "polygon-uniswap-v2",
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0xedf6066a2b290C185783862C7F4776A2C8077AD1",
+        "factory": "0x9e5A52f57b3038F1B8EeE45F28b3C1967e22799C"
+      },
+      {
+        "id": "polygon-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x68b3465833fb72A70ecDF485E0e4C7bD8665Fc45",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+        "quoter": "0x61fFE014bA17989E743c5F6cB21bF9697530B21e"
+      },
+      {
+        "id": "polygon-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0xDc264714F68d84CF29BC605589405E78bDBE7C9f",
+        "executionAdapter": "0x9d4378423b675bC214436203109E378230648c42",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
+            "fee": 500,
+            "tickSpacing": 10,
+            "hooks": "0x0000000000000000000000000000000000000000"
+          }
+        ],
+        "factory": "0x67366782805870060151383F4BbFF9daB53e5cD6",
+        "quoter": "0x31AB0Dea31FC0ad5A54F03cD59C896eCD067447B"
+      },
+      {
+        "id": "polygon-quickswap-v3",
+        "name": "QuickSwap V3",
+        "type": "algebra",
+        "router": "0xf5b509bB0909a69B1c207E495f687a596C168E12",
+        "executionAdapter": "0x02a6470177FE772FE39d46D4960FD48972363AF8",
+        "factory": "0x411b0fAcC3489691f28ad58c47006AF5E3Ab3A28",
+        "quoter": "0x02a6470177FE772FE39d46D4960FD48972363AF8"
+      },
+      {
+        "id": "polygon-quickswap-v4",
+        "name": "QuickSwap V4",
+        "type": "algebra-integral",
+        "router": "0x96FeF39089380F4319e8eF01aA8338615C36f1BB",
+        "executionAdapter": "0x0A7d82E22122eA8a904e223D9E5AC89809B6125A",
+        "factory": "0x134c1dBE4860A9cAaf89002574fFe814772D9904",
+        "quoter": "0x0A7d82E22122eA8a904e223D9E5AC89809B6125A"
+      },
+      {
+        "id": "polygon-sushiswap-v2",
+        "name": "SushiSwap V2",
+        "type": "v2",
+        "router": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
+        "factory": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4"
+      },
+      {
+        "id": "polygon-sushiswap-v3",
+        "name": "SushiSwap V3",
+        "type": "v3",
+        "router": "0x0aF89E1620b96170e2a9D0b68fEebb767eD044c3",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x917933899c6a5F8E37F31E19f92CdBFF7e8FF0e2",
+        "quoter": "0xb1E835Dc2785b52265711e17fCCb0fd018226a6e"
+      },
+      {
+        "id": "polygon-w-dex",
+        "name": "W-DEX",
+        "type": "algebra-integral",
+        "router": "0x8dcAc06A65bBE5B9b43368B6301598195A2C8c5a",
+        "executionAdapter": "0x3b1718088e8746F8a6a53E120D8bD4717c5127Cb",
+        "factory": "0x215fDE4B415B9Ce21DEE6CAcEfc27Aa92441C4AA",
+        "quoter": "0x3b1718088e8746F8a6a53E120D8bD4717c5127Cb"
+      },
+      {
+        "id": "polygon-meshswap",
+        "name": "Meshswap",
+        "type": "v2-guard",
+        "router": "0x10f4A785F458Bc144e3706575924889954946639",
+        "executionAdapter": "0x6a7a7fE9A1e608338D9492F696ce3fdc62394989",
+        "factory": "0x9F3044f7F9FC8bC9eD615d54845b4577B833282d",
+        "quoter": "0x6a7a7fE9A1e608338D9492F696ce3fdc62394989"
+      },
+      {
+        "id": "polygon-smardex",
+        "name": "Smardex",
+        "type": "v2-guard",
+        "router": "0xedD758D17175Dc9131992ebd02F55Cc4ebeb7B7c",
+        "executionAdapter": "0xE55C11B040C5267f460Ed52B9Ba5F7912CE03e74",
+        "factory": "0x9A1e1681f6D59Ca051776410465AfAda6384398f",
+        "quoter": "0xE55C11B040C5267f460Ed52B9Ba5F7912CE03e74"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "avalanche",
     "name": "Avalanche",
     "family": "evm",
@@ -396,28 +2359,30 @@
     "chainId": 43114,
     "nativeSymbol": "AVAX",
     "nativeDecimals": 18,
-    "wrapped": "0xB31f66AA3C1e785363F0875A1B74E27b85FD66c7",
-    "logo": null,
+    "wrapped": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/avalanche.webp?v=315532800000-6234",
     "rpc": "https://api.avax.network/ext/bc/C/rpc",
     "fallback": [
-      "https://avalanche-c-chain.publicnode.com",
-      "https://api.avax.network/ext/bc/C/rpc",
-      "https://rpc.ankr.com/avalanche",
-      "https://avalanche-c-chain-rpc.publicnode.com",
-      "https://avalanche.drpc.org",
-      "https://1rpc.io/avax/c",
-      "https://avalanche-mainnet.public.blastapi.io/ext/bc/C/rpc",
-      "https://endpoints.omniatech.io/v1/avax/mainnet/public",
-      "https://avalanche.blockpi.network/v1/rpc/public",
-      "https://avax.meowrpc.com",
-      "https://43114.rpc.thirdweb.com"
+      "https://avalanche-c-chain.publicnode.com/",
+      "https://avalanche-c-chain-rpc.publicnode.com/",
+      "https://avalanche.drpc.org/",
+      "https://43114.rpc.thirdweb.com/"
     ],
-    "explorer": "https://snowtrace.io",
+    "explorer": "https://snowtrace.io/",
+    "unified": true,
     "v2Factory": "0x790919e9ea6ac73595e31ad5c05db8ea5126580e",
     "v2Router": "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
     "v3Factory": "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
     "v3Router": "0xbaa02841530d89bd379f80245d3047a0537ab25b",
-    "sources": [],
+    "factories": [
+      "0x790919e9ea6ac73595e31ad5c05db8ea5126580e",
+      "0x2Fb22aE9c693C004488F82287b544bc92B8c6905",
+      "0x9Ad6C38BE94206cA50bb0d90783181662f0Cfa10",
+      "0x9e5A52f57b3038F1B8EeE45F28b3C1967e22799C",
+      "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
+      "0x740b1c1de25031C31FF4fC9A62f554A55cdC1baD"
+    ],
     "routers": [
       "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
       "0x60aE616a2155Ee3d9A68541Ba4544862310933d4",
@@ -426,9 +2391,151 @@
     "stablecoins": [
       "0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E",
       "0x9702230A8Ea53601f5Cd2dc00fDBc13d4Df4A8c7"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x77Bf212824ec5ffb645F4aBe54251dF4287bC43b",
+        "factory": "0x82cCc34A0A5004fd99f62f853cE31ae1008Aa135"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x0Bf4dB923B58f0829706010B29cEd12A206260f3",
+        "factory": "0x82cCc34A0A5004fd99f62f853cE31ae1008Aa135"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x60aE616a2155Ee3d9A68541Ba4544862310933d4"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24"
+      },
+      {
+        "id": "avalanche-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0xbb00ff08d01d300023c629e8ffffcb65a5a578ce",
+        "factory": "0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad",
+        "quoter": "0xbe0F5544EC67e9B3b2D979aaA43f18Fd87E6257F"
+      },
+      {
+        "id": "avalanche-traderjoe",
+        "name": "Trader Joe",
+        "type": "v2-guard",
+        "router": "0x60aE616a2155Ee3d9A68541Ba4544862310933d4",
+        "executionAdapter": "0x82607CCA1B79F918ee216B67c2018325e0D1e862",
+        "factory": "0x9Ad6C38BE94206cA50bb0d90783181662f0Cfa10"
+      },
+      {
+        "id": "avalanche-pangolin",
+        "name": "Pangolin",
+        "type": "v2-guard",
+        "router": "0xE54Ca86531e17Ef3616d22Ca28b0D458b6C89106",
+        "executionAdapter": "0x0Ca470ECeE6A553D2cb39A54af7C48D3c2D31aeb",
+        "factory": "0xefa94DE7a4656D787667C749f7E1223D71E9FD88"
+      },
+      {
+        "id": "avalanche-lydia",
+        "name": "Lydia Finance",
+        "type": "v2-guard",
+        "router": "0xA52aBE4676dbfd04Df42eF7755F01A3c41f28D27",
+        "executionAdapter": "0x79dfA09B1e24df162931D00A109ae098bE1febDf",
+        "factory": "0xe0C1bb6DF4851feEEdc3E14Bd509FEAF428f7655"
+      },
+      {
+        "id": "avalanche-sushi-v2",
+        "name": "Sushiswap V2",
+        "type": "v2-guard",
+        "router": "0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506",
+        "executionAdapter": "0xA0454d31bd66eE3443DbD08C18213F564C5b19cB",
+        "factory": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4"
+      },
+      {
+        "id": "avalanche-frax-v2",
+        "name": "Frax Finance V2",
+        "type": "v2-guard",
+        "router": "0x5977b16AA9aBC4D1281058C73B789C65Bf9ab3d3",
+        "executionAdapter": "0x63b8348Ff7059711f62bCdd38A493B50Bdb1D9E0",
+        "factory": "0xf77ca9B635898980fb219b4F4605C50e4ba58afF"
+      },
+      {
+        "id": "avalanche-frax-v1",
+        "name": "Frax Finance",
+        "type": "v2-guard",
+        "router": "0xc2544A32872A91F4A553b404C6950e89De901fdb",
+        "executionAdapter": "0x2290cF69EAc7d0d13EA9E0cC566Ad865a75921E6",
+        "factory": "0x5Ca135cB8527d76e932f34B5145575F9d8cbE08E"
+      },
+      {
+        "id": "avalanche-lfj-22",
+        "name": "Trader Joe V2.2",
+        "type": "lfj-lb",
+        "router": "0x18556DA13313f3532c54711497A8FedAC273220E",
+        "executionAdapter": "0xE2c980Cd561FFDD3F579AA31e3CC270164816e0F",
+        "factory": "0xb43120c4745967fa9b93E79C149E66B0f2D6Fe0c"
+      },
+      {
+        "id": "avalanche-lfj-21",
+        "name": "Trader Joe V2.1",
+        "type": "lfj-lb",
+        "router": "0xb4315e873dBcf96Ffd0acd8EA43f689D8c20fB30",
+        "executionAdapter": "0xD0d4a6AbAEF7f6101940E6b9EA640beD01c8c855",
+        "factory": "0x8e42f2F4101563bF679975178e880FD87d3eFd4e"
+      },
+      {
+        "id": "avalanche-dodo-private",
+        "name": "Dodo Private",
+        "type": "dodo-private",
+        "router": "0xb7865a5ceE051d35B09A48b624D7057d3362655a",
+        "executionAdapter": "0x9872e8eDCda393EEF657507566b5217C9e148FAc",
+        "factory": "0xb7865a5ceE051d35B09A48b624D7057d3362655a"
+      },
+      {
+        "id": "avalanche-blackhole-basic",
+        "name": "Blackhole \u00b7 Basic",
+        "type": "blackhole-basic",
+        "router": "0x9EED160D7D8253DeC1A2A512e504DE5E7ff3C111",
+        "executionAdapter": "0x08D672C26824bd50Ba16C426bae4603D7D66BA58",
+        "factory": "0xfE926062Fb99CA5653080d6C14fE945Ad68c265C"
+      },
+      {
+        "id": "avalanche-blackhole-cl",
+        "name": "Blackhole \u00b7 Concentrated",
+        "type": "blackhole-cl",
+        "router": "0xaBfc48e8BED7b26762745f3139555F320119709d",
+        "executionAdapter": "0xC68E892787bE67b4aFA2b1591160BCe0CF02DBe3",
+        "factory": "0x512eb749541B7cf294be882D636218c84a5e9E5F",
+        "quoter": "0x3e182bcf14Be6142b9217847ec1112e3c39Eb689"
+      },
+      {
+        "id": "avalanche-swapsicle",
+        "name": "Swapsicle",
+        "type": "swapsicle-pair",
+        "router": "0x9C60C867cE07a3c403E2598388673C10259EC768",
+        "executionAdapter": "0x1DE87473Bbe0d8739734012A965616848375010a",
+        "factory": "0x9C60C867cE07a3c403E2598388673C10259EC768"
+      },
+      {
+        "id": "avalanche-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0x661E93cca42AfacB172121EF892830cA3b70F08d",
+        "executionAdapter": "0xae421ff945ef9DEB98cEa21F0e3177939aa296d3",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [],
+        "factory": "0x06380C0e0912312B5150364B9DC4542BA0DbBc85",
+        "quoter": "0xf27e532878B622d6b916F524E8711880107D4eF0"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "robinhood",
     "name": "Robinhood Chain",
     "family": "evm",
@@ -436,51 +2543,191 @@
     "chainId": 4663,
     "nativeSymbol": "ETH",
     "nativeDecimals": 18,
-    "wrapped": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
-    "logo": null,
-    "rpc": "https://rpc.mainnet.chain.robinhood.com",
+    "wrapped": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/robinhood.webp?v=315532800000-2470",
+    "rpc": "https://rpc.mainnet.chain.robinhood.com/",
     "fallback": [
-      "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public",
-      "https://sequencer.mainnet.chain.robinhood.com"
+      "https://robinhood-mainnet-rpc.blockreq.com/v1/rpc/public"
     ],
-    "explorer": "https://robinhoodchain.blockscout.com",
+    "explorer": "https://robinhoodchain.blockscout.com/",
+    "unified": true,
     "v2Factory": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
     "v2Router": "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
     "v3Factory": "0x028581ea934d06cce20cc582b57b89ea1c0449d1",
     "v3Router": "0xb2ba1249710e09d21bb01c5773cabc414d1ba485",
+    "factories": [
+      "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
+      "0x8bceaa40b9acdfaedf85adf4ff01f5ad6517937f",
+      "0x028581ea934d06cce20cc582b57b89ea1c0449d1",
+      "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+      "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865"
+    ],
+    "routers": [
+      "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
+      "0x89e5DB8B5aA49aA85AC63f691524311AEB649eba"
+    ],
+    "stablecoins": [],
+    "externalSourcesManaged": true,
     "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x58e0A3b54b33Df548ea5B7e6eD64E71D535EaB0f",
+        "factory": "0x5120DD95762ce936D9915a47915EFFD4825f0661"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xDAd6802B169aCA997136982977F081fE14cf2dfc",
+        "factory": "0x5120DD95762ce936D9915a47915EFFD4825f0661"
+      },
       {
         "name": "Uniswap V2",
         "type": "v2",
-        "router": "0x89e5db8b5aa49aa85ac63f691524311aeb649eba",
-        "quoter": ""
+        "router": "0x89e5DB8B5aA49aA85AC63f691524311AEB649eba",
+        "factory": "0x8bcEaA40B9AcdfAedF85AdF4FF01F5Ad6517937f"
       },
       {
         "name": "Uniswap V3",
         "type": "v3",
         "router": "0xCaf681a66D020601342297493863E78C959E5cb2",
-        "quoter": "0x33e885ed0ec9bf04ecfb19341582aadcb4c8a9e7"
+        "feeTiers": [
+          100,
+          500,
+          1000,
+          3000,
+          10000
+        ],
+        "factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+        "quoter": "0x33e885eD0Ec9bF04EcfB19341582aADCb4c8A9E7"
       },
       {
-        "name": "Uniswap Universal Router",
-        "type": "universal",
-        "router": "0x8876789976decbfcbbbe364623c63652db8c0904",
-        "quoter": ""
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14"
       },
       {
-        "name": "PancakeSwap V3 Universal Router",
-        "type": "universal",
-        "router": "0xE28c0e44F4016b073db20cF28971CAc6ce3664D3",
-        "quoter": ""
+        "name": "Synthra V3 legacy",
+        "type": "v3",
+        "router": "0xa50eDe66a573eE5bB37E28AF5789B76aE5FEb828",
+        "feeTiers": [
+          100,
+          500,
+          1000,
+          3000,
+          10000
+        ],
+        "factory": "0x6307fc239C7964942c1BfFE51930E55606619c74",
+        "quoter": "0x9c179A7335B3fc841F59Aa6a62daf6d5c61b65D7"
+      },
+      {
+        "name": "Synthra V3.1",
+        "type": "v3",
+        "router": "0xfe5b981813c0dAC5a935E3fb9616e32ed0a57877",
+        "feeTiers": [
+          100,
+          500,
+          1000,
+          3000,
+          10000
+        ],
+        "factory": "0x8F419898DA502d3F49eF379775507210de2BfE3A",
+        "quoter": "0x062e964FeDDd43725136e5d14cAD49cCE89940cF"
+      },
+      {
+        "name": "SushiSwap V3",
+        "type": "v3",
+        "router": "0x1e406484F1F204b23cE84B9901C0171a738fd406",
+        "feeTiers": [
+          100,
+          500,
+          1000,
+          3000,
+          10000
+        ],
+        "factory": "0xE51960f1B45f1C9FB6D166E6a884F866fC70433B"
+      },
+      {
+        "name": "UP V3",
+        "type": "slipstream",
+        "router": "0xC062b870E813fcA720f1e002c234369Ab3aB9415",
+        "factory": "0x1ac9dB4a2608ba45D6127B1737949b51Bb54B7F3",
+        "quoter": "0x03983AB2C057a2eac211ff01738a1e49ff325B49"
+      },
+      {
+        "name": "UP V2",
+        "type": "solidly",
+        "router": "0xf5198743240fAC98db71868F34c70139b1eb0474",
+        "factory": "0xFA5429AEBa338BEa2BFcc1b9a889862Ee395bc28"
+      },
+      {
+        "name": "Ramses X V3",
+        "type": "slipstream",
+        "router": "0xFCBBe2Af83F94e7E2a9C35a535B3A04719aFD2Ae",
+        "factory": "0xE0c4ceb92d08CA985bB70fe0a22fEb121A9854A8",
+        "quoter": "0x4730e03EB4a58A5e20244062D5f9A99bCf5770a6"
+      },
+      {
+        "name": "GIGA V3",
+        "type": "v3",
+        "router": "0x56B2E2Ee0487223663B458Cf3492BCCbE04536f2",
+        "feeTiers": [
+          100,
+          500,
+          1000,
+          3000,
+          10000
+        ],
+        "factory": "0xEce6eCd61177336ea6Fb9b17937AC439D85EE20B",
+        "quoter": "0x78cD9561bd33e5A3Bdb6D4A92cE67CB535289655"
+      },
+      {
+        "id": "robinhood-launchpads-v4",
+        "name": "Pons V2 pools / Long.xyz / Bankr",
+        "type": "v4",
+        "router": "0x204FAca1764B154221e35c0d20aBb3c525710498",
+        "executionAdapter": "0xb8E313B31B1f2974c075c787B95C06b29432a0D8",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [],
+        "factory": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+        "quoter": "0x8Dc178eFB8111BB0973Dd9d722ebeFF267c98F94"
+      },
+      {
+        "id": "robinhood-alandale-v3",
+        "name": "Alandale V3",
+        "type": "algebra",
+        "router": "0x8971d5A8F950F021e97583855925B021bfaE2b35",
+        "executionAdapter": "0xe099D6822dFB68c86593bdF305673140D1b9151e",
+        "factory": "0x16494A80E08Bcb9285D87b67149d7b01774D82F8",
+        "quoter": "0xe099D6822dFB68c86593bdF305673140D1b9151e"
+      },
+      {
+        "name": "Orvex V2",
+        "type": "solidly",
+        "router": "0x2a59ea2b54cca40cc2c891dc5e781c46e7233d55",
+        "routeFields": 3,
+        "factory": "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09"
+      },
+      {
+        "name": "Alandale V2",
+        "type": "solidly",
+        "router": "0xb90b0e114a32a3da7b61d5eaae7d35af9b1b5582",
+        "routeFields": 3,
+        "factory": "0xe0799417eff30a12249b8c30941bc2d7c52a0339"
+      },
+      {
+        "id": "robinhood-pons-v2",
+        "name": "Pons V2 bonding curves",
+        "type": "pons-v2",
+        "router": "0x7eD598BcEf8bd9Edd8C97A195C6d13f40801EC7e",
+        "executionAdapter": "0xa8f0a8B53A4A745F3E4f9cc63DF5a974f7778150",
+        "factory": "0x7eD598BcEf8bd9Edd8C97A195C6d13f40801EC7e"
       }
-    ],
-    "routers": [
-      "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
-      "0x89e5db8b5aa49aa85ac63f691524311aeb649eba"
-    ],
-    "stablecoins": []
+    ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "cookchain",
     "name": "Cookchain",
     "family": "evm",
@@ -489,54 +2736,164 @@
     "nativeSymbol": "COOK",
     "nativeDecimals": 18,
     "wrapped": "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
-    "logo": null,
+    "nativeToken": null,
+    "logo": "https://cookscan.net/static/img/token/cook-native.webp",
     "rpc": "https://rpc.cookscan.net/evm",
     "fallback": [],
-    "explorer": "https://cookscan.net",
+    "explorer": "https://cookscan.net/",
+    "unified": true,
     "v2Factory": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v2Router": "0x086cf2482f13bfcaad24ae55ae083f02ffbd8ef4",
     "v3Factory": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
     "v3Router": "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
-    "sources": [],
+    "factories": [
+      "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
+      "0xeb812c7c1487f897321e2f3d678ca2b48c53442d"
+    ],
     "routers": [
       "0x086cf2482f13bfcaad24ae55ae083f02ffbd8ef4",
       "0x5264f98afc705042ca049fa4a83578cde9b4e3da"
     ],
-    "stablecoins": []
+    "stablecoins": [],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0xaba422D708f7fB837919a9530867214274B2A682",
+        "factory": "0x35fc2B3097A705EC0178c24330707195a6a4676b"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x499B7d0fCB90daa557795207C377bF75E4B1aD19",
+        "factory": "0x35fc2B3097A705EC0178c24330707195a6a4676b"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x5264f98afc705042ca049fa4a83578cde9b4e3da"
+      }
+    ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "arc",
     "name": "Arc",
     "family": "evm",
     "isEvm": true,
     "chainId": 5042,
     "nativeSymbol": "USDC",
-    "nativeDecimals": 18,
-    "wrapped": "",
-    "logo": null,
-    "rpc": "https://rpc.mainnet.arc.io",
+    "nativeDecimals": 6,
+    "wrapped": "0x3600000000000000000000000000000000000000",
+    "nativeToken": "0x3600000000000000000000000000000000000000",
+    "logo": "https://cookdex.net/media/chains/arc.webp?v=315532800000-4638",
+    "rpc": "https://rpc.mainnet.arc.io/",
     "fallback": [
-      "https://rpc.blockdaemon.mainnet.arc.io",
-      "https://rpc.drpc.mainnet.arc.io",
-      "https://rpc.quicknode.mainnet.arc.io",
-      "https://rpc.nodeflare.app/arc/public",
-      "https://rpc.arc-scan.org"
+      "https://rpc.blockdaemon.mainnet.arc.io/",
+      "https://rpc.drpc.mainnet.arc.io/",
+      "https://rpc.quicknode.mainnet.arc.io/",
+      "https://rpc.nodeflare.app/arc/public"
     ],
-    "explorer": "https://explorer.arc.io",
+    "explorer": "https://explorer.arc.io/",
+    "unified": true,
     "v2Factory": "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
     "v2Router": "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
     "v3Factory": "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
     "v3Router": "0xbaa02841530d89bd379f80245d3047a0537ab25b",
-    "sources": [],
+    "factories": [
+      "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
+      "0x89e5DB8B5aA49aA85AC63f691524311AEB649eba",
+      "0xf40bef79cd4cba221646ec21bb1277bccc9aab82",
+      "0xf0db7b58379503491d857dB50AC9ece64c653918"
+    ],
     "routers": [
       "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
-      "0x1f7d7550B1B028f7571e69A784071F0205fD2eFa"
+      "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA"
     ],
     "stablecoins": [
       "0x3600000000000000000000000000000000000000"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x2aa5362a38602b64f93a44D1164C2245E4D6e3f1",
+        "factory": "0xaf8FEE7cCc2b700fBf1476F9a11421B7181A33ba"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x214047841cf1821E9e44fD21863E893eA64Cf6aa",
+        "factory": "0xaf8FEE7cCc2b700fBf1476F9a11421B7181A33ba"
+      },
+      {
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x89e5DB8B5aA49aA85AC63f691524311AEB649eba"
+      },
+      {
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x53BF6B0684Ec7eF91e1387Da3D1a1769bC5A6F77",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0xf0db7b58379503491d857dB50AC9ece64c653918",
+        "quoter": "0x7DfD4F31be6814D2906BDE155c3e1B146EAc1468"
+      },
+      {
+        "name": "Synthra V3 legacy",
+        "type": "v3",
+        "router": "0xa50eDe66a573eE5bB37E28AF5789B76aE5FEb828",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x6307fc239C7964942c1BfFE51930E55606619c74",
+        "quoter": "0x9c179A7335B3fc841F59Aa6a62daf6d5c61b65D7"
+      },
+      {
+        "name": "Synthra V3.1",
+        "type": "v3",
+        "router": "0x0abd8A8F8c6188C55f7e817273FCb7d9c3699962",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x84169F9aDF4F5F0e483BfC350498a85b1d7eC638",
+        "quoter": "0x849557f9b979013Fd31C0C61e3d1edAa7Ea59a8B"
+      },
+      {
+        "id": "arc-uniswap-v4",
+        "name": "Uniswap V4 + Argus V4 / V8",
+        "type": "v4",
+        "router": "0x8702463e73f74d0b6765aBceb314Ef07aCb92650",
+        "executionAdapter": "0x2290cF69EAc7d0d13EA9E0cC566Ad865a75921E6",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [],
+        "factory": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+        "quoter": "0x8Dc178eFB8111BB0973Dd9d722ebeFF267c98F94"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
     "key": "linea",
     "name": "Linea",
     "family": "evm",
@@ -544,90 +2901,278 @@
     "chainId": 59144,
     "nativeSymbol": "ETH",
     "nativeDecimals": 18,
-    "wrapped": "0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f",
-    "logo": null,
-    "rpc": "https://rpc.linea.build",
+    "wrapped": "0xe5d7c2a44ffddf6b295a15c148167daaaf5cf34f",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/linea.webp?v=315532800000-1066",
+    "rpc": "https://rpc.linea.build/",
     "fallback": [
-      "https://linea-rpc.publicnode.com"
+      "https://linea-rpc.publicnode.com/"
     ],
-    "explorer": "https://lineascan.build",
-    "v2Factory": "",
-    "v2Router": "",
-    "v3Factory": "",
-    "v3Router": "",
-    "sources": [
-      {
-        "name": "PancakeSwap V2",
-        "type": "v2",
-        "router": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb",
-        "quoter": ""
-      },
-      {
-        "name": "PancakeSwap V3",
-        "type": "v3",
-        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
-        "quoter": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997"
-      }
+    "explorer": "https://lineascan.build/",
+    "unified": true,
+    "v2Factory": "0x42995b215c1379c7a7de8e15edb701cf42ce71f9",
+    "v2Router": "0x570055dcbf3c7ab2b21a37a8aae776719eb402c6",
+    "v3Factory": "0x0c5100f85e057f2ea46c1f829951c4052a414e32",
+    "v3Router": "0xa6753a1ea3d80b1b261a32cb0c1150925d8860f2",
+    "factories": [
+      "0x42995b215c1379c7a7de8e15edb701cf42ce71f9",
+      "0x02a84c1b3BBD7401a5f7fa98a384EBC70bB5749E",
+      "0x0c5100f85e057f2ea46c1f829951c4052a414e32",
+      "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865"
     ],
     "routers": [
+      "0x570055dcbf3c7ab2b21a37a8aae776719eb402c6",
       "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb"
     ],
     "stablecoins": [
       "0x176211869cA2b568f2A7D4EE941E073a821EE1ff"
-    ]
-  },
-  {
-    "key": "blast",
-    "name": "Blast",
-    "family": "evm",
-    "isEvm": true,
-    "chainId": 81457,
-    "nativeSymbol": "ETH",
-    "nativeDecimals": 18,
-    "wrapped": "0x4300000000000000000000000000000000000004",
-    "logo": null,
-    "rpc": "https://rpc.blast.io",
-    "fallback": [
-      "https://blast-rpc.publicnode.com",
-      "https://rpc.ankr.com/blast",
-      "https://blast.din.dev/rpc",
-      "https://blastl2-mainnet.public.blastapi.io",
-      "https://blast.blockpi.network/v1/rpc/public"
     ],
-    "explorer": "https://blastscan.io",
-    "v2Factory": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
-    "v2Router": "0x5264f98afc705042ca049fa4a83578cde9b4e3da",
-    "v3Factory": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
-    "v3Router": "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
+    "externalSourcesManaged": true,
     "sources": [
       {
-        "name": "Thruster V2 0.30%",
+        "name": "CookDEX Unified V2",
         "type": "v2",
-        "router": "0x98994a9a7a2570367554589189dc9772241650f6",
-        "quoter": ""
+        "router": "0x90fb0E289BFb5Ce3F129847C8666F267F2D7F07a",
+        "factory": "0x086cF2482F13bFCaaD24Ae55aE083f02fFbd8EF4"
       },
       {
-        "name": "Thruster V2 1.00%",
-        "type": "v2",
-        "router": "0x44889b52b71e60de6ed7de82e2939fcc52fb2b4e",
-        "quoter": ""
-      },
-      {
-        "name": "Thruster V3",
+        "name": "CookDEX Unified V3",
         "type": "v3",
-        "router": "0x337827814155ECBf24D20231fCA4444F530C0555",
-        "quoter": "0x3b299f65b47c0bfaeff715bc73077ba7a0a685be"
+        "router": "0xE078ACCcF91dA406db4cC8BEecAa9e97Dd737d57",
+        "factory": "0x086cF2482F13bFCaaD24Ae55aE083f02fFbd8EF4"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14"
+      },
+      {
+        "id": "linea-lynex-v3",
+        "name": "Lynex V3",
+        "type": "algebra",
+        "router": "0x3921e8cb45B17fC029A0a6dE958330ca4e583390",
+        "executionAdapter": "0x037f60D59Aecd174cBDBbA0D7F7888fb994Be5ED",
+        "factory": "0x622b2c98123D303ae067DB4925CD6282B3A08D0F",
+        "quoter": "0x851d97Fd7823E44193d227682e32234ef8CaC83e"
+      },
+      {
+        "id": "linea-syncswap-classic",
+        "name": "SyncSwap Classic",
+        "type": "linea-sync",
+        "router": "0x37BAc764494c8db4e54BDE72f6965beA9fa0AC2d",
+        "executionAdapter": "0x39568114E37571D87Aa3aFCC788D3784c59893fA",
+        "factory": "0x37BAc764494c8db4e54BDE72f6965beA9fa0AC2d"
+      },
+      {
+        "id": "linea-syncswap-stable",
+        "name": "SyncSwap Stable",
+        "type": "linea-sync",
+        "router": "0xE4CF807E351b56720B17A59094179e7Ed9dD3727",
+        "executionAdapter": "0x7f345ba8a1cC1f7e3155fc01A9d2b61801D195AA",
+        "factory": "0xE4CF807E351b56720B17A59094179e7Ed9dD3727"
+      },
+      {
+        "id": "linea-pancakeswap-v3",
+        "name": "PancakeSwap V3",
+        "type": "v3-guard",
+        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
+        "executionAdapter": "0x7Aa3376054715c6E8F155B30c1dE09adf5994490",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          10000
+        ],
+        "factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+        "quoter": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997"
+      },
+      {
+        "id": "linea-oku-trade",
+        "name": "Oku Trade",
+        "type": "linea-cl",
+        "router": "0x31FAfd4889FA1269F7a13A66eE0fB458f27D72A9",
+        "executionAdapter": "0xA28A968C195D71617DdAb016D7B21Cc3523fc48a",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x31FAfd4889FA1269F7a13A66eE0fB458f27D72A9"
+      },
+      {
+        "id": "linea-metavault-v3",
+        "name": "Metavault V3",
+        "type": "linea-cl",
+        "router": "0x9367c561915f9D062aFE3b57B18e30dEC62b8488",
+        "executionAdapter": "0x79DE83aD4033F7438e6A5F58537475b3C67A5eeD",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x9367c561915f9D062aFE3b57B18e30dEC62b8488"
+      },
+      {
+        "id": "linea-sushiswap-v3",
+        "name": "SushiSwap V3",
+        "type": "linea-cl",
+        "router": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4",
+        "executionAdapter": "0x7D9398aE4eED0A16c50032F201348105e694379E",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0xc35DADB65012eC5796536bD9864eD8773aBc74C4"
+      },
+      {
+        "id": "linea-secta-finance-v3",
+        "name": "Secta Finance V3",
+        "type": "linea-cl",
+        "router": "0x9BD425a416A276C72a13c13bBd8145272680Cf07",
+        "executionAdapter": "0xf4654A8c9284c9Bb2E3B44C439cEf821CCdD5982",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x9BD425a416A276C72a13c13bBd8145272680Cf07"
+      },
+      {
+        "id": "linea-iziswap",
+        "name": "iZiSwap",
+        "type": "linea-izi",
+        "router": "0x45e5F26451CDB01B0fA1f8582E0aAD9A6F27C218",
+        "executionAdapter": "0x025F6817728D992136E77cd48cBDA983Ac46306E",
+        "feeTiers": [
+          100,
+          400,
+          500,
+          2000,
+          3000,
+          10000
+        ],
+        "factory": "0x45e5F26451CDB01B0fA1f8582E0aAD9A6F27C218"
+      },
+      {
+        "id": "linea-pancakeswap-v2",
+        "name": "PancakeSwap V2",
+        "type": "v2-guard",
+        "router": "0x8cFe327CEc66d1C090Dd72bd0FF11d690C33a2Eb",
+        "executionAdapter": "0x00413Ad4C66143F5c728C10fDAfD87dcD66E17f3",
+        "factory": "0x02a84c1b3BBD7401a5f7fa98a384EBC70bB5749E"
+      },
+      {
+        "id": "linea-dodo-vendor-machine",
+        "name": "Dodo Vendor Machine",
+        "type": "linea-dvm",
+        "router": "0xc0F9553Df63De5a97Fe64422c8578D0657C360f7",
+        "executionAdapter": "0x69c5Ae0FfEFe2Ec1C4B118140689CD68408722Ba",
+        "factory": "0xc0F9553Df63De5a97Fe64422c8578D0657C360f7"
+      },
+      {
+        "id": "linea-pheasantswap",
+        "name": "PheasantSwap",
+        "type": "linea-v2-pair",
+        "router": "0x7bf960B15Cbd9976042257Be3F6Bb2361E107384",
+        "executionAdapter": "0x0daac26EeBFFDc2B6cA58dC352E8fD0320D7CD36",
+        "factory": "0x7bf960B15Cbd9976042257Be3F6Bb2361E107384"
       }
-    ],
-    "routers": [
-      "0x5264f98afc705042ca049fa4a83578cde9b4e3da",
-      "0x98994a9A7a2570367554589189dC9772241650f6"
-    ],
-    "stablecoins": [
-      "0x4300000000000000000000000000000000000003"
     ]
   },
   {
+    "cookSwapEnabled": true,
+    "key": "kaia",
+    "name": "Kaia",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 8217,
+    "nativeSymbol": "KAIA",
+    "nativeDecimals": 18,
+    "wrapped": "0x19aac5f612f524b754ca7e7c41cbfa2e981a4432",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/kaia.webp?v=1795728247503-5850",
+    "rpc": "https://public-en.node.kaia.io/",
+    "fallback": [
+      "https://archive-en.node.kaia.io/"
+    ],
+    "explorer": "https://kaiascan.io/",
+    "unified": true,
+    "v2Factory": "0x1Bc619B7F70D2537DaeeB30D4098Cc9b7E32E9AA",
+    "v2Router": "0x48362Fc32A774CefBbC61fD3c33FA23419ad9d7f",
+    "v3Factory": "0x1Bc619B7F70D2537DaeeB30D4098Cc9b7E32E9AA",
+    "v3Router": "0xF7c7080A9a389c650DcCf6AD2Da5414a1DD937ED",
+    "factories": [
+      "0x224302153096e3ba16c4423d9ba102d365a94b2b",
+      "0x36fae766e51f17f8218c735f58426e293498db2b",
+      "0x93fa0e1dee99ac4158a617a6ec79cb941bd9a39f",
+      "0x7431a23897eca6913d5c81666345d39f27d946a4"
+    ],
+    "routers": [
+      "0x48362Fc32A774CefBbC61fD3c33FA23419ad9d7f",
+      "0x8203cbc504ce43c3cad07be0e057f25b1d4db578",
+      "0x9e987e5e9ab872598f601be4acc5ac23f484845e",
+      "0x5086273d9c8a79b7d2466aacc52a6e43e22152a5"
+    ],
+    "stablecoins": [
+      "0xd077a400968890eacc75cdc901f0356c943e4fdb"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x48362Fc32A774CefBbC61fD3c33FA23419ad9d7f",
+        "factory": "0x1Bc619B7F70D2537DaeeB30D4098Cc9b7E32E9AA"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xF7c7080A9a389c650DcCf6AD2Da5414a1DD937ED",
+        "factory": "0x1Bc619B7F70D2537DaeeB30D4098Cc9b7E32E9AA"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x8203cbc504ce43c3cad07be0e057f25b1d4db578"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x9e987e5e9ab872598f601be4acc5ac23f484845e"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x5086273d9c8a79b7d2466aacc52a6e43e22152a5"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x5ea3e22c41b08dd7dc7217549939d987ed410354"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0xa324880f884036e3d21a09b90269e1ac57c7ec8a"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
     "key": "monad",
     "name": "Monad",
     "family": "evm",
@@ -635,44 +3180,28 @@
     "chainId": 143,
     "nativeSymbol": "MON",
     "nativeDecimals": 18,
-    "wrapped": "0x3bd359C1119dA7Da1D913D1C4D2B7c461115433A",
-    "logo": null,
-    "rpc": "https://rpc.monad.xyz",
+    "wrapped": "0x3bd359c1119da7da1d913d1c4d2b7c461115433a",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/monad.webp?v=1790032825997-9138",
+    "rpc": "https://rpc.monad.xyz/",
     "fallback": [
-      "https://rpc1.monad.xyz",
-      "https://rpc2.monad.xyz",
-      "https://rpc-mainnet.monadinfra.com"
+      "https://rpc1.monad.xyz/",
+      "https://rpc2.monad.xyz/",
+      "https://rpc-mainnet.monadinfra.com/"
     ],
-    "explorer": "https://monadscan.com",
+    "explorer": "https://monadscan.com/",
+    "unified": true,
     "v2Factory": "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
     "v2Router": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v3Factory": "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
     "v3Router": "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
-    "sources": [
-      {
-        "name": "Uniswap V2",
-        "type": "v2",
-        "router": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
-        "quoter": ""
-      },
-      {
-        "name": "PancakeSwap V2",
-        "type": "v2",
-        "router": "0xB1Bc24c34e88f7D43D5923034E3a14B24DaACfF9",
-        "quoter": ""
-      },
-      {
-        "name": "Uniswap V3",
-        "type": "v3",
-        "router": "0xfE31F71C1b106EAc32F1A19239c9a9A72ddfb900",
-        "quoter": "0x661e93cca42afacb172121ef892830ca3b70f08d"
-      },
-      {
-        "name": "PancakeSwap V3",
-        "type": "v3",
-        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
-        "quoter": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997"
-      }
+    "factories": [
+      "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
+      "0x182a927119D56008d921126764bF884221b10f59",
+      "0x02a84c1b3BBD7401a5f7fa98a384EBC70bB5749E",
+      "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
+      "0x204FAca1764B154221e35c0d20aBb3c525710498",
+      "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865"
     ],
     "routers": [
       "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
@@ -682,9 +3211,342 @@
     "stablecoins": [
       "0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
       "0xe7cd86e13AC4309349F30B3435a9d337750fC82D"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x6a61843bF3169533942341C7e07537072e8Ad9A0",
+        "factory": "0xbDe538674Ed0b08489022592F951E8e3D24db138"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x28F1d678bb7250eE602AE98642c99cE379EE9b05",
+        "factory": "0xbDe538674Ed0b08489022592F951E8e3D24db138"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0xB1Bc24c34e88f7D43D5923034E3a14B24DaACfF9"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0xfE31F71C1b106EAc32F1A19239c9a9A72ddfb900"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14"
+      },
+      {
+        "id": "monad-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0xa6CE4F10d83dBdDAc17E68e1837ca9cE6a1b596e",
+        "executionAdapter": "0x7fAF06cc41B81a52Cec1435BA8e084d7D280e6FA",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+            "fee": 500,
+            "tickSpacing": 10,
+            "hooks": "0x0000000000000000000000000000000000000000"
+          }
+        ],
+        "factory": "0x188d586Ddcf52439676Ca21A244753fA19F9Ea8e",
+        "quoter": "0xa222Dd357A9076d1091Ed6Aa2e16C9742dD26891"
+      },
+      {
+        "id": "monad-pancakeswap-v3",
+        "name": "PancakeSwap V3",
+        "type": "v3-guard",
+        "router": "0x1b81D678ffb9C0263b24A97847620C99d213eB14",
+        "executionAdapter": "0x58aC93faE3C128f9F3f153718ca11d5cb2a2f514",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x0BFbCF9fa4f9C56B0F40a671Ad40E0805A091865",
+        "quoter": "0xB048Bbc1Ee6b733FFfCFb9e9CeF7375518e25997"
+      },
+      {
+        "id": "monad-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3-guard",
+        "router": "0xd6145b2D3F379919E8CdEda7B97e37c4b2Ca9c40",
+        "executionAdapter": "0x6c15f20937213b6e2C3E1976812067DbB2CAFc8E",
+        "feeTiers": [
+          100,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x204FAca1764B154221e35c0d20aBb3c525710498",
+        "quoter": "0x661E93cca42AfacB172121EF892830cA3b70F08d"
+      },
+      {
+        "id": "monad-nad-fun-amm",
+        "name": "Nad.fun AMM",
+        "type": "monad-cl",
+        "router": "0x6B5F564339DbAD6b780249827f2198a841FEB7F3",
+        "executionAdapter": "0xaD7a12f9629bE1c6924fD95D8De511CA8E92bF52",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x6B5F564339DbAD6b780249827f2198a841FEB7F3"
+      },
+      {
+        "id": "monad-lfj-2-2",
+        "name": "LFJ 2.2",
+        "type": "monad-lb",
+        "router": "0x18556DA13313f3532c54711497A8FedAC273220E",
+        "executionAdapter": "0x660Aa6691CAad894EBB264bcC0566FEaACeAa528",
+        "factory": "0xb43120c4745967fa9b93E79C149E66B0f2D6Fe0c",
+        "quoter": "0x9A550a522BBaDFB69019b0432800Ed17855A51C3"
+      },
+      {
+        "id": "monad-atlantis",
+        "name": "Atlantis",
+        "type": "algebra-integral",
+        "router": "0x3012E9049d05B4B5369D690114D5A5861EbB85cb",
+        "executionAdapter": "0xCEd11dc78DEba3fB1F1e93713DB27f7c059B389C",
+        "factory": "0x10253594A832f967994b44f33411940533302ACb",
+        "quoter": "0xa77aD9f635a3FB3bCCC5E6d1A87cB269746Aba17"
+      },
+      {
+        "id": "monad-uniswap-v2",
+        "name": "Uniswap V2",
+        "type": "v2-guard",
+        "router": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+        "executionAdapter": "0x1D3Bf8CDbeD2fBf4375BaaDf3b4b59d2305e2f21",
+        "factory": "0x182a927119D56008d921126764bF884221b10f59"
+      },
+      {
+        "id": "monad-lfj",
+        "name": "LFJ",
+        "type": "v2-guard",
+        "router": "0x4faCe5b0EF2757Ceb9151D14C036A1135931C70E",
+        "executionAdapter": "0xCE66Ce0180618A75CB11CfD37A27E3c1506Ace65",
+        "factory": "0xe32D45C2B1c17a0fE0De76f1ebFA7c44B7810034"
+      },
+      {
+        "id": "monad-dyorswap",
+        "name": "DYORSwap",
+        "type": "v2-guard",
+        "router": "0x26CEb692410c4b3C12D63e01CFc03eEA103fc474",
+        "executionAdapter": "0xCF8172F7653e44212ffFCA57C6D05a789d38A3d0",
+        "factory": "0xE78B9c8F3e9f46CEDC204309E9F387f736d0d278"
+      },
+      {
+        "id": "monad-pancakeswap-v2",
+        "name": "PancakeSwap V2",
+        "type": "v2-guard",
+        "router": "0xB1Bc24c34e88f7D43D5923034E3a14B24DaACfF9",
+        "executionAdapter": "0xCd75eAeff426b12C75C7FB9C48189356e29A4f2F",
+        "factory": "0x02a84c1b3BBD7401a5f7fa98a384EBC70bB5749E"
+      },
+      {
+        "id": "monad-zkswap-finance",
+        "name": "ZkSwap Finance",
+        "type": "v2-guard",
+        "router": "0x68225b5ba7cE309fD0d3f0C9A74b947c7d7e03dA",
+        "executionAdapter": "0x960286a559f5803e75599529F720655a6f493a3d",
+        "factory": "0x0ff16867BcaC3C5fdc2dc73558e3F8e2ed89EEA2"
+      },
+      {
+        "id": "monad-noxa-v2",
+        "name": "NOXA V2",
+        "type": "v2-guard",
+        "router": "0x5D844081dB84219F9cC351E91c933e3b6C7CC06f",
+        "executionAdapter": "0x24B1859d190185703650d8d5A5a13A3A94F57bC8",
+        "factory": "0x8361060eD5F4E8789F1442FB4284eca9b4305985"
+      },
+      {
+        "id": "monad-monday-trade",
+        "name": "Monday Trade",
+        "type": "monad-cl",
+        "router": "0xC1e98D0A2a58fB8aBd10ccc30a58efff4080Aa21",
+        "executionAdapter": "0x102a7aE0Dd9d6757806395272535e4A6649Ec34e",
+        "feeTiers": [
+          100,
+          300,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0xC1e98D0A2a58fB8aBd10ccc30a58efff4080Aa21",
+        "quoter": "0xB97eCD41Aef0F842E773C8F9905919cDE49880C9"
+      },
+      {
+        "id": "monad-noxa-v3",
+        "name": "NOXA V3",
+        "type": "monad-cl",
+        "router": "0x35af92183701E54f751f8b0376da7F9b151bf5A5",
+        "executionAdapter": "0xCF179B57d9743f40F7E4E2e0Cde34e796e02CE28",
+        "feeTiers": [
+          100,
+          300,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x35af92183701E54f751f8b0376da7F9b151bf5A5"
+      },
+      {
+        "id": "monad-zkswap-finance-v3",
+        "name": "zkSwap Finance V3",
+        "type": "monad-cl",
+        "router": "0xf5Cf2b71B8B368c84C4C4903AF453E790d392285",
+        "executionAdapter": "0x8CE5D09516B56744a0023cefCa24e543ED4db1E8",
+        "feeTiers": [
+          100,
+          300,
+          500,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0xf5Cf2b71B8B368c84C4C4903AF453E790d392285"
+      },
+      {
+        "id": "monad-flap",
+        "name": "Flap",
+        "type": "flap",
+        "router": "0x30e8ee7b5881bf2E158A0514f2150aabe2c68b23",
+        "executionAdapter": "0x08caa3c1EC846099f36A046e06ab30968276164f",
+        "factory": "0x30e8ee7b5881bf2E158A0514f2150aabe2c68b23"
+      }
     ]
   },
   {
+    "cookSwapEnabled": true,
+    "key": "unichain",
+    "name": "Unichain",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 130,
+    "nativeSymbol": "ETH",
+    "nativeDecimals": 18,
+    "wrapped": "0x4200000000000000000000000000000000000006",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/unichain.webp?v=315532800000-2964",
+    "rpc": "https://mainnet.unichain.org/",
+    "fallback": [
+      "https://unichain-rpc.publicnode.com/",
+      "https://unichain.drpc.org/"
+    ],
+    "explorer": "https://uniscan.xyz/",
+    "unified": true,
+    "v2Factory": "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
+    "v2Router": "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
+    "v3Factory": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
+    "v3Router": "0x1ef53b37a0913834498b640f4b626a2c2e5be0f5",
+    "factories": [
+      "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
+      "0x1F98400000000000000000000000000000000002",
+      "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
+      "0x1F98400000000000000000000000000000000003"
+    ],
+    "routers": [
+      "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
+      "0x284F11109359a7e1306C3e447ef14D38400063FF",
+      "0x284F11109359a7e1306C3e447ef14D38400063FF"
+    ],
+    "stablecoins": [
+      "0x078D782b760474a361dDA0AF3839290b0EF57AD6"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x0560939E571C0400F38D3FaDDD0bcA948E5895b6",
+        "factory": "0x8754648d85844C1C91F97A1A8bc9BfE5cbf6974e"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0x8B2f5D1a6AFCF8E12E17f1Ca1d53E1528a0F7304",
+        "factory": "0x8754648d85844C1C91F97A1A8bc9BfE5cbf6974e"
+      },
+      {
+        "id": "unichain-uniswap-v2",
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0x284F11109359a7e1306C3e447ef14D38400063FF",
+        "factory": "0x1F98400000000000000000000000000000000002"
+      },
+      {
+        "id": "unichain-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x73855d06DE49d0fe4A9c42636Ba96c62da12FF9C",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x1F98400000000000000000000000000000000003",
+        "quoter": "0x385A5cf5F83e99f7BB2852b6A19C3538b9FA7658"
+      },
+      {
+        "id": "unichain-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0xD1b797D92d87B688193A2B976eFc8D577D204343",
+        "executionAdapter": "0x7D9398aE4eED0A16c50032F201348105e694379E",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x078d782b760474a361dda0af3839290b0ef57ad6",
+            "fee": 500,
+            "tickSpacing": 10,
+            "hooks": "0x0000000000000000000000000000000000000000"
+          }
+        ],
+        "factory": "0x1F98400000000000000000000000000000000004",
+        "quoter": "0xF885781cB68A0BE66AA2AC7eDa5Fe72Bde7dA907"
+      },
+      {
+        "id": "unichain-dyorswap",
+        "name": "DyorSwap",
+        "type": "v2-guard",
+        "router": "0x8270282Ec808bE95642048eF02B4028E6eA98Af8",
+        "executionAdapter": "0x025F6817728D992136E77cd48cBDA983Ac46306E",
+        "factory": "0x6c86ab200661512fDBd27Da4Bb87dF15609A2806"
+      },
+      {
+        "id": "unichain-unichain-swap",
+        "name": "Unichain Swap",
+        "type": "v2-guard",
+        "router": "0x0b929B809c5485BaA13aebb491e31AF1F0Aa4228",
+        "executionAdapter": "0x00413Ad4C66143F5c728C10fDAfD87dcD66E17f3",
+        "factory": "0x1ee365b3230Cd52c17A7a40633A0C53b2f11411B"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
     "key": "fantom",
     "name": "Fantom Opera",
     "family": "evm",
@@ -692,30 +3554,24 @@
     "chainId": 250,
     "nativeSymbol": "FTM",
     "nativeDecimals": 18,
-    "wrapped": "0x21be370D5312f44cB42ce377BC9b8a0cEF1A4C83",
-    "logo": null,
-    "rpc": "https://rpcapi.fantom.network",
+    "wrapped": "0x21be370d5312f44cb42ce377bc9b8a0cef1a4c83",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/fantom.webp?v=315532800000-4472",
+    "rpc": "https://rpcapi.fantom.network/",
     "fallback": [
-      "https://fantom.drpc.org"
+      "https://fantom.drpc.org/"
     ],
-    "explorer": "https://explorer.fantom.network",
+    "explorer": "https://explorer.fantom.network/",
+    "unified": true,
     "v2Factory": "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
     "v2Router": "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
     "v3Factory": "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
     "v3Router": "0xeb812c7c1487f897321e2f3d678ca2b48c53442d",
-    "sources": [
-      {
-        "name": "SpookySwap V2",
-        "type": "v2",
-        "router": "0xF491e7B69E4244ad4002BC14e878a34207E38c29",
-        "quoter": ""
-      },
-      {
-        "name": "SpookySwap V3 Router02",
-        "type": "v3",
-        "router": "0x40F70B72796C30f355dF859B2c8F94f18c38AdF8",
-        "quoter": "0xB9507f2ED171D52c5c2EFaeAbdE440d264504A92"
-      }
+    "factories": [
+      "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
+      "0x152eE697f2E276fA89E96742e9bB9aB1F2E61bE3",
+      "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
+      "0x7928a2c48754501f3a8064765ECaE541daE5c3E6"
     ],
     "routers": [
       "0x1bc619b7f70d2537daeeb30d4098cc9b7e32e9aa",
@@ -723,6 +3579,1024 @@
     ],
     "stablecoins": [
       "0x1B6382DBDEa11d97f24495C9A90b7c88469134a4"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x037f60D59Aecd174cBDBbA0D7F7888fb994Be5ED",
+        "factory": "0xf4654A8c9284c9Bb2E3B44C439cEf821CCdD5982"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xcad4DC6B9FD27F43CDC098F087F2180755df30b3",
+        "factory": "0xf4654A8c9284c9Bb2E3B44C439cEf821CCdD5982"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0xF491e7B69E4244ad4002BC14e878a34207E38c29"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x40F70B72796C30f355dF859B2c8F94f18c38AdF8"
+      },
+      {
+        "id": "fantom-spookyswap-v2",
+        "name": "SpookySwap V2",
+        "type": "v2-guard",
+        "router": "0xF491e7B69E4244ad4002BC14e878a34207E38c29",
+        "executionAdapter": "0x6a61843bF3169533942341C7e07537072e8Ad9A0",
+        "factory": "0x152eE697f2E276fA89E96742e9bB9aB1F2E61bE3"
+      },
+      {
+        "id": "fantom-spookyswap-v3",
+        "name": "SpookySwap V3",
+        "type": "fantom-cl",
+        "router": "0x7928a2c48754501f3a8064765ECaE541daE5c3E6",
+        "executionAdapter": "0xa439218F0387fbd333D5d87055b47beF1faa1b93",
+        "feeTiers": [
+          100,
+          250,
+          500,
+          1000,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0x7928a2c48754501f3a8064765ECaE541daE5c3E6"
+      },
+      {
+        "id": "fantom-lif3-swap-v3",
+        "name": "Lif3 Swap V3",
+        "type": "fantom-cl",
+        "router": "0x5Af34712aE630b7754764a81D815A56963e6214a",
+        "executionAdapter": "0xbbb0E053D62f0679A8EE6D91ad6aF4e38A80A920",
+        "feeTiers": [
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x5Af34712aE630b7754764a81D815A56963e6214a"
+      },
+      {
+        "id": "fantom-equalizer-thick",
+        "name": "Equalizer THICK",
+        "type": "fantom-cl",
+        "router": "0xE6dA85feb3B4E0d6AEd95c41a125fba859bB9d24",
+        "executionAdapter": "0x05e1BaFb96595E8a5085be16091aB7A6309FFED8",
+        "feeTiers": [
+          100,
+          250,
+          500,
+          1000,
+          2500,
+          3000,
+          10000
+        ],
+        "factory": "0xE6dA85feb3B4E0d6AEd95c41a125fba859bB9d24"
+      },
+      {
+        "id": "fantom-lif3-swap-v2",
+        "name": "Lif3 Swap V2",
+        "type": "v2-guard",
+        "router": "0x6D0176C5ea1e44b08D3dd001b0784cE42F47a3A7",
+        "executionAdapter": "0x28F1d678bb7250eE602AE98642c99cE379EE9b05",
+        "factory": "0xE236f6890F1824fa0a7ffc39b1597A5A6077Cfe9"
+      },
+      {
+        "id": "fantom-equalizer",
+        "name": "Equalizer",
+        "type": "fantom-solidly",
+        "router": "0xc6366EFD0AF1d09171fe0EBF32c7943BB310832a",
+        "executionAdapter": "0x0bAf88bA16D73bCC024292065B54a7962B161177",
+        "factory": "0xc6366EFD0AF1d09171fe0EBF32c7943BB310832a"
+      },
+      {
+        "id": "fantom-beethoven-x",
+        "name": "Beethoven X",
+        "type": "fantom-vault-v2",
+        "router": "0x20dd72Ed959b6147912C2e529F0a0C651c33c9ce",
+        "executionAdapter": "0x39568114E37571D87Aa3aFCC788D3784c59893fA",
+        "factory": "0x20dd72Ed959b6147912C2e529F0a0C651c33c9ce"
+      },
+      {
+        "id": "fantom-curve-stableswap",
+        "name": "Curve StableSwap",
+        "type": "fantom-curve",
+        "router": "0x686d67265703D1f124c45E33d47d794c566889Ba",
+        "executionAdapter": "0x7f345ba8a1cC1f7e3155fc01A9d2b61801D195AA",
+        "factory": "0x686d67265703D1f124c45E33d47d794c566889Ba"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "hyperevm",
+    "name": "HyperEVM",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 999,
+    "nativeSymbol": "HYPE",
+    "nativeDecimals": 18,
+    "wrapped": "0x5555555555555555555555555555555555555555",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/hyperevm.webp?v=315532800000-4542",
+    "rpc": "https://rpc.hyperliquid.xyz/evm",
+    "fallback": [
+      "https://hyperliquid-json-rpc.stakely.io/"
+    ],
+    "explorer": "https://hyperevmscan.io/",
+    "unified": true,
+    "v2Factory": "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
+    "v2Router": "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
+    "v3Factory": "0x028581ea934d06cce20cc582b57b89ea1c0449d1",
+    "v3Router": "0xb2ba1249710e09d21bb01c5773cabc414d1ba485",
+    "factories": [
+      "0x0ab828aa68499b56e9a47df9c4f1f5da703ff751",
+      "0x724412C00059bf7d6ee7d4a1d0D5cd4de3ea1C48",
+      "0x028581ea934d06cce20cc582b57b89ea1c0449d1",
+      "0xB1c0fa0B789320044A6F623cFe5eBda9562602E3"
+    ],
+    "routers": [
+      "0x3d4e8c0e5ccc479f2ac5e499d3c5805a52273430",
+      "0xb4a9C4e6Ea8E2191d2FA5B380452a634Fb21240A"
+    ],
+    "stablecoins": [
+      "0xb88339CB7199b77E23DB6E890353E22632Ba630f"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x1D36F69c7DEEf72b09526e8C00df3Ed17c18AAd0",
+        "factory": "0x539193F83fAf1a529e88e2E19E40305F796D8ee5"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xeFAb4A476E39dF8ff1be1Bb9cf27BF7247B800B1",
+        "factory": "0x539193F83fAf1a529e88e2E19E40305F796D8ee5"
+      },
+      {
+        "name": "Configured V2",
+        "type": "v2",
+        "router": "0xb4a9C4e6Ea8E2191d2FA5B380452a634Fb21240A"
+      },
+      {
+        "id": "hyperevm-hyperswap-v3",
+        "name": "HyperSwap V3",
+        "type": "v3",
+        "router": "0x6D99e7f6747AF2cDbB5164b6DD50e40D4fDe1e77",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0xB1c0fa0B789320044A6F623cFe5eBda9562602E3",
+        "quoter": "0x03A918028f22D9E1473B7959C927AD7425A45C7C"
+      },
+      {
+        "name": "Configured external V3",
+        "type": "v3",
+        "router": "0x4E2960a8cd19B467b82d26D83fAcb0fAE26b094D"
+      },
+      {
+        "id": "hyperevm-hyperswap-v2",
+        "name": "HyperSwap V2",
+        "type": "v2-guard",
+        "router": "0xb4a9C4e6Ea8E2191d2FA5B380452a634Fb21240A",
+        "executionAdapter": "0x05e1BaFb96595E8a5085be16091aB7A6309FFED8",
+        "factory": "0x724412C00059bf7d6ee7d4a1d0D5cd4de3ea1C48"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "xlayer",
+    "name": "X Layer",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 196,
+    "nativeSymbol": "OKB",
+    "nativeDecimals": 18,
+    "wrapped": "0xe538905cf8410324e03a5a23c1c177a474d59b2b",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/xlayer.webp?v=1795728247869-5782",
+    "rpc": "https://rpc.xlayer.tech/",
+    "fallback": [
+      "https://xlayerrpc.okx.com/",
+      "https://xlayer.drpc.org/"
+    ],
+    "explorer": "https://www.okx.com/web3/explorer/xlayer",
+    "unified": true,
+    "v2Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v2Router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+    "v3Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v3Router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+    "factories": [
+      "0xDf38F24fE153761634Be942F9d859f3DBA857E95",
+      "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804"
+    ],
+    "routers": [
+      "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+      "0x182a927119D56008d921126764bF884221b10f59",
+      "0x182a927119D56008d921126764bF884221b10f59"
+    ],
+    "stablecoins": [
+      "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+      "0x74b7f16337b8972027f6196a17a631ac6de26d22"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "id": "xlayer-uniswap-v2",
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0x182a927119D56008d921126764bF884221b10f59",
+        "factory": "0xDf38F24fE153761634Be942F9d859f3DBA857E95"
+      },
+      {
+        "id": "xlayer-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x4f0C28f5926AFDA16bf2506D5D9e57Ea190f9bcA",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x4B2ab38DBF28D31D467aA8993f6c2585981D6804",
+        "quoter": "0xD1b797D92d87B688193A2B976eFc8D577D204343"
+      },
+      {
+        "id": "xlayer-uniswap-v4",
+        "name": "Uniswap V4",
+        "type": "v4",
+        "router": "0xDa00aE15d3A71466517129255255db7c0c0956d3",
+        "executionAdapter": "0x6EC2CA0fc70bE45FeD83FF9662485E9FEe0AE15F",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+            "fee": 500,
+            "tickSpacing": 10,
+            "hooks": "0x0000000000000000000000000000000000000000"
+          }
+        ],
+        "factory": "0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32",
+        "quoter": "0x8928074CA1b241D8Ec02815881c1Af11E8bC5219"
+      },
+      {
+        "id": "xlayer-quickswap-v3",
+        "name": "QuickSwap V3",
+        "type": "algebra",
+        "router": "0x4B9f4d2435Ef65559567e5DbFC1BbB37abC43B57",
+        "executionAdapter": "0x7Ad0229e231e9168c618CbC31B7C22F00d44e24B",
+        "factory": "0xd2480162Aa7F02Ead7BF4C127465446150D58452",
+        "quoter": "0x7Ad0229e231e9168c618CbC31B7C22F00d44e24B"
+      },
+      {
+        "id": "xlayer-potatoswap-v2",
+        "name": "PotatoSwap V2",
+        "type": "xlayer-v2-pair",
+        "router": "0x630DB8E822805c82Ca40a54daE02dd5aC31f7fcF",
+        "executionAdapter": "0x69160216c165663274dd3Bea215cC17Fa9eB0616",
+        "factory": "0x630DB8E822805c82Ca40a54daE02dd5aC31f7fcF"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "xdc",
+    "name": "XDC Network",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 50,
+    "nativeSymbol": "XDC",
+    "nativeDecimals": 18,
+    "wrapped": "0x951857744785e80e2de051c32ee7b25f9c458c42",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/xdc.webp?v=1795728247995-11718",
+    "rpc": "https://rpc.ankr.com/xdc",
+    "fallback": [
+      "https://erpc.xinfin.network/",
+      "https://rpc.xinfin.network/"
+    ],
+    "explorer": "https://xdcscan.com/",
+    "unified": true,
+    "v2Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v2Router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+    "v3Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v3Router": "0xC70AbfCB74B7680Aa7e9846410d59A2Bb1f78F96",
+    "factories": [],
+    "routers": [
+      "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5"
+    ],
+    "stablecoins": [
+      "0xfa2958cb79b0491cc627c1557f441ef849ca8eb1"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xC70AbfCB74B7680Aa7e9846410d59A2Bb1f78F96",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "id": "xdc-xswap-v2",
+        "name": "XSwap V2",
+        "type": "v2-guard",
+        "router": "0xf9c5E4f6E627201aB2d6FB6391239738Cf4bDcf9",
+        "executionAdapter": "0x028581EA934d06CcE20CC582b57B89ea1C0449d1",
+        "factory": "0x347D14b13a68457186b2450bb2a6c2Fd7B38352f"
+      },
+      {
+        "id": "xdc-xswap-v3",
+        "name": "XSwap V3",
+        "type": "v3-guard",
+        "router": "0xeCF4ea7907e779b8A7D0F90CB95Fe06F43b610FB",
+        "executionAdapter": "0x85Dde7Cd5825296556fd71Bc4e55748ab94AcedA",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x30F317A9EC0f0D06d5de0f8D248Ec3506b7E4a8A",
+        "quoter": "0x4d8A32353c9c25903e771C47E258C051931c2EF5"
+      },
+      {
+        "id": "xdc-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0xaa52bB8110fE38D0d2d2AF0B85C3A3eE622CA455",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0xcb2436774C3e191c85056d248EF4260ce5f27A9D",
+        "quoter": "0x5911cB3633e764939edc2d92b7e1ad375Bb57649"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "shibarium",
+    "name": "Shibarium",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 109,
+    "nativeSymbol": "BONE",
+    "nativeDecimals": 18,
+    "wrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/shibarium.webp?v=1794050765603-21666",
+    "rpc": "https://rpc.shibarium.shib.io/",
+    "fallback": [],
+    "explorer": "https://shibariumscan.io/",
+    "unified": true,
+    "v2Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v2Router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+    "v3Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v3Router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+    "factories": [],
+    "routers": [
+      "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5"
+    ],
+    "stablecoins": [
+      "0xf010f12dcA0b96D2d6685bf4dB3dbB4Ad500B6Ad",
+      "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB",
+      "0x0726959d22361B79e4D50A5D157b044A83eC870d"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "id": "shibarium-shibaswap",
+        "name": "ShibaSwap V1",
+        "type": "shibarium-v2",
+        "router": "0xEF83bbB63E8A7442E3a4a5d28d9bBf32D7c813c8",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0xfED19c0a975fFcf12F9D3c2412A487DD16710282",
+        "factory": "0xc2b4218F137e3A5A9B98ab3AE804108F0D312CBC"
+      },
+      {
+        "id": "shibarium-chewyswap",
+        "name": "ChewySwap",
+        "type": "shibarium-v2",
+        "router": "0x2875F2D86d83635A859029872e745581530cEec7",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0xE63d91dA8B7BD6280B64948D1a45003e573DB1bb",
+        "factory": "0xEDedDbde5ffA62545eDF97054edC11013ED72125"
+      },
+      {
+        "id": "shibarium-leetswap-legacy-a2899c",
+        "name": "LeetSwap \u00b7 legacy WBONE 0xa2899c",
+        "type": "shibarium-v2",
+        "router": "0x3613F73F2eaf7B359571F4c346E5c6D526E70eC1",
+        "nativeWrapped": "0xa2899c776bAAF9925d432F83C950D5054A6CF59C",
+        "executionAdapter": "0x44FD7f6cce29e9831696461ad1446187824ae978",
+        "factory": "0xd3Ea3BC1F5A3F881bD6cE9761cbA5A0833a5d737"
+      },
+      {
+        "id": "shibarium-ricswap",
+        "name": "RicSwap",
+        "type": "shibarium-v2",
+        "router": "0x652875c0F607CB392C0F9E5FB957A7055c2deD2e",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0x42995b215C1379c7A7DE8E15edB701Cf42ce71f9",
+        "factory": "0xD8fFEECfDE1698a70A26a094afBE917bA58E2F70"
+      },
+      {
+        "id": "shibarium-ballexchange",
+        "name": "Ball Exchange",
+        "type": "shibarium-v2",
+        "router": "0x1bDEEF3283547fFe86D3f8dD07504256ca9705B8",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0x570055dCBf3c7ab2b21A37a8aAE776719Eb402c6",
+        "factory": "0x6D17c4d4524de46e33A09DEb37Ad6E7e87780137"
+      },
+      {
+        "id": "shibarium-chewyswap-legacy-26cb86",
+        "name": "ChewySwap \u00b7 legacy WBONE 0x26cb86",
+        "type": "shibarium-v2",
+        "router": "0xA4029b74FBA366c926eDFA7Dd10B21C621170a4c",
+        "nativeWrapped": "0x26cB8660EeFCB2F7652e7796ed713c9fB8373f8e",
+        "executionAdapter": "0x2729cB4Ae1503483e27F85ddB877715bD962C888",
+        "factory": "0xEDedDbde5ffA62545eDF97054edC11013ED72125"
+      },
+      {
+        "id": "shibarium-dogswap-legacy-213c25",
+        "name": "DogSwap \u00b7 legacy WBONE 0x213c25",
+        "type": "shibarium-v2",
+        "router": "0x52bfe8fE06c8197a8e3dCcE57cE012e13a7315EB",
+        "nativeWrapped": "0x213c25900f365F1BE338Df478CD82beF7Fd43F85",
+        "executionAdapter": "0x0c5100f85e057f2eA46c1f829951c4052A414E32",
+        "factory": "0xA780FcBFF7c5232FDbEF4fc67313bEcFfdf64172"
+      },
+      {
+        "id": "shibarium-dalmatiandex",
+        "name": "Dalmatian",
+        "type": "shibarium-v2",
+        "router": "0x02430b4251463Dd0BFfE0D287E1a0EbC1AB70814",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0x121A7E130da6403743ae514a9a093FE8e716e549",
+        "factory": "0x80108b858e04d5a35EF7dA7A67Cf45eeD18abf27"
+      },
+      {
+        "id": "shibarium-punkswap-legacy-26cb86",
+        "name": "PunkSwap \u00b7 legacy WBONE 0x26cb86",
+        "type": "shibarium-v2",
+        "router": "0xDdEB23905F6987d5f786A93C00bBED3d97Af1ccc",
+        "nativeWrapped": "0x26cB8660EeFCB2F7652e7796ed713c9fB8373f8e",
+        "executionAdapter": "0x7486da6c227081F805605091E35209DfD61b0eb5",
+        "factory": "0x5640113EA7F369E6DAFbe54cBb1406E5BF153E90"
+      },
+      {
+        "id": "shibarium-punkswap",
+        "name": "PunkSwap",
+        "type": "shibarium-v2",
+        "router": "0x561Ef19238646Bbeb5f374E402892BfE5Ead1567",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0x59cAeCcb99fd400C0CeCb32F1aC684F1772E5507",
+        "factory": "0x5640113EA7F369E6DAFbe54cBb1406E5BF153E90"
+      },
+      {
+        "id": "shibarium-shibbex-legacy-0ebb68",
+        "name": "Shibex \u00b7 legacy WBONE 0x0ebb68",
+        "type": "shibarium-v2",
+        "router": "0x0A115001cddac5395028570542B8742A9db0809d",
+        "nativeWrapped": "0x0ebB68c9D101b8d445A652070775D962f68CBDd8",
+        "executionAdapter": "0xeDF36E8aD12f88D159Aa8ABaC7783910a2981d64",
+        "factory": "0x6369e8dFaD8DB8378179D74C187f1D5DEa47Fa9F"
+      },
+      {
+        "id": "shibarium-shibbex-legacy-213c25",
+        "name": "Shibex \u00b7 legacy WBONE 0x213c25",
+        "type": "shibarium-v2",
+        "router": "0xfe525D777D81dd298C36E3a928d94E8F440bDb99",
+        "nativeWrapped": "0x213c25900f365F1BE338Df478CD82beF7Fd43F85",
+        "executionAdapter": "0x19A8a30527F4faFD359952ff42b528211948Fb92",
+        "factory": "0x6369e8dFaD8DB8378179D74C187f1D5DEa47Fa9F"
+      },
+      {
+        "id": "shibarium-woof-legacy-1b2f36",
+        "name": "Woof Finance \u00b7 legacy WBONE 0x1b2f36",
+        "type": "shibarium-v2",
+        "router": "0xdA43fbb6804d241a075FD4a089d98641B3beD5DA",
+        "nativeWrapped": "0x1b2F364032f12BD8a4c89E672e6272De03ae2680",
+        "executionAdapter": "0x9256d90dCbC64d0bD7CD1662A9135639b2a638f7",
+        "factory": "0x42D6041342021Bc317796C6A0F10Ce39346E9167"
+      },
+      {
+        "id": "shibarium-woofswap-v1",
+        "name": "WoofSwap V1",
+        "type": "shibarium-solidly",
+        "router": "0x96b16aBD53Bfd765F4CD118590C1d0be8B57DE24",
+        "nativeWrapped": "0x839FdB6cc98342B428E074C1573ADF6D48CA3bFd",
+        "executionAdapter": "0x267121901a9100C7E950DD71bdea3BcB34cc9E2C",
+        "factory": "0xB9fbdFA27B7ba8BB2d4bB4aB399e4c55F0F7F83a"
+      },
+      {
+        "id": "shibarium-woofswap-pro",
+        "name": "WoofSwap Pro",
+        "type": "shibarium-v2",
+        "router": "0xA1fcDc3707E6c0Ad617d440560818793994A294F",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0xcB902D115b95E18b8F72bf339145E0fC7afD1E1c",
+        "factory": "0x5c6C40CAe6f57b782D8Ff445258989aaC73D5074"
+      },
+      {
+        "id": "shibarium-shibaswap-v2",
+        "name": "ShibaSwap V2 \u00b7 concentrated liquidity",
+        "type": "shibarium-v3",
+        "router": "0xd0d020fd91aB1Ab2CbbdbfBde2Fd9C5e4D5896b8",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0x5770B2A9b539dc7EFdADA3fa1811a253775eBCD2",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x2996B636663ddeBaE28742368ed47b57539C9600",
+        "quoter": "0x9dab43E3DbEF5241f491818077E12E21b02D7035"
+      },
+      {
+        "id": "shibarium-bonedex-legacy-831f13",
+        "name": "bonedex \u00b7 legacy WBONE 0x831f13",
+        "type": "shibarium-v2",
+        "router": "0xD3EC82b248143C29848Cb4b72e1ff9087885091c",
+        "nativeWrapped": "0x831F13bD4bD95AC83B3FAF94C681acbf097C6115",
+        "executionAdapter": "0x03f0177936A3118883a4b039bBB778600d929bCc",
+        "factory": "0x907599886DeBF90CCB1e9B446b31D52bDD25926D"
+      },
+      {
+        "id": "shibarium-marswap-v2-legacy-6c19a3",
+        "name": "MARSWAP V2 \u00b7 legacy WBONE 0x6c19a3",
+        "type": "shibarium-v2",
+        "router": "0xeE42fe6d6Be1eF43701DDAbc417AD22d82C5ecC3",
+        "nativeWrapped": "0x6c19A35875217b134e963ca9e61b005b855CAD21",
+        "executionAdapter": "0x5d17c3a66A9E3AAd4Ff968b2567833254A097914",
+        "factory": "0xBe0223f65813C7c82E195B48F8AAaAcb304FbAe7"
+      },
+      {
+        "id": "shibarium-marswap-solidly",
+        "name": "MARSWAP V2 \u00b7 second factory",
+        "type": "shibarium-v2",
+        "router": "0xf3b3cDFb3c057BC2cB6fD949851Ae9C9af65C828",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0x086cF2482F13bFCaaD24Ae55aE083f02fFbd8EF4",
+        "factory": "0xd871a3f5d3bB9c00DDB0cC772690351B9712968D"
+      },
+      {
+        "id": "shibarium-marswap-v2",
+        "name": "MARSWAP V2",
+        "type": "shibarium-v2",
+        "router": "0x59D4dDaB6a1d9A0A84e3f8C06a720dE2404AA58a",
+        "nativeWrapped": "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "executionAdapter": "0x6303bfBc668cE916c7C9B40d6B67889D28A6Cf4c",
+        "factory": "0xBe0223f65813C7c82E195B48F8AAaAcb304FbAe7"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "stable",
+    "name": "Stable Mainnet",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 988,
+    "nativeSymbol": "USDT0",
+    "nativeDecimals": 18,
+    "wrapped": "0x817997ca8394e26cce3de3a076a4889b27dbf9de",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/stable.webp?v=1793892448267-4810",
+    "rpc": "https://rpc.stable.xyz/",
+    "fallback": [],
+    "explorer": "https://stablescan.xyz/",
+    "unified": true,
+    "v2Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v2Router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+    "v3Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v3Router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+    "factories": [],
+    "routers": [
+      "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5"
+    ],
+    "stablecoins": [
+      "0x779Ded0c9e1022225f8E0630b35a9b54bE713736"
+    ],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x510FdbF48eE9e66F6c8c06331c1E5e1ac88CdbC3",
+        "factory": "0x7Ad0229e231e9168c618CbC31B7C22F00d44e24B"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xCF179B57d9743f40F7E4E2e0Cde34e796e02CE28",
+        "factory": "0x7Ad0229e231e9168c618CbC31B7C22F00d44e24B"
+      },
+      {
+        "id": "stable-stableswap-v3",
+        "name": "StableSwap V3",
+        "type": "v3-guard",
+        "router": "0x32eaf9B5d5F2CD7361c5012890C943D7de84C22a",
+        "executionAdapter": "0x03f0177936A3118883a4b039bBB778600d929bCc",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x88F0a512eF09175D456bc9547f914f48C013E4aA",
+        "quoter": "0xb070179E7032CdA868b53e6C1742F80c9e940d1A"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "xrplevm",
+    "name": "XRPL EVM Sidechain",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 1440000,
+    "nativeSymbol": "XRP",
+    "nativeDecimals": 18,
+    "wrapped": "0x7c21a90e3ecd3215d16c3bbe76a491f8f792d4bf",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/xrplevm.webp?v=1795728247622-4660",
+    "rpc": "https://rpc.xrplevm.org/",
+    "fallback": [
+      "https://xrpl.drpc.org/",
+      "https://xrpevm-rpc.polkachu.com/",
+      "https://json-rpc.xrpl.cumulo.org.es/",
+      "https://xrplevm-mainnet-evm.itrocket.net/"
+    ],
+    "explorer": "https://explorer.xrplevm.org/",
+    "unified": true,
+    "v2Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v2Router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+    "v3Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v3Router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+    "factories": [],
+    "routers": [
+      "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5"
+    ],
+    "stablecoins": [],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "id": "xrplevm-moai-v2",
+        "name": "Moai Finance V2",
+        "type": "xrplevm-moai-v2",
+        "router": "0x645541A2e2fb655fd7765898DFfbc7dd051E5B67",
+        "executionAdapter": "0x1662dbfF4C53e3636fd760c276BcE5D0683953cb",
+        "factory": "0x645541A2e2fb655fd7765898DFfbc7dd051E5B67"
+      },
+      {
+        "id": "xrplevm-moai-v3",
+        "name": "Moai Finance V3",
+        "type": "xrplevm-moai-v3",
+        "router": "0x678100B9095848FCD4AE6C79A7D29c11815D07fe",
+        "executionAdapter": "0x6506FF52aF9Bca654D21976ef8c31a3A23B9ef49",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x678100B9095848FCD4AE6C79A7D29c11815D07fe"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "elysium",
+    "name": "Elysium Mainnet (Kinetiq)",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 99901,
+    "nativeSymbol": "HYPE",
+    "nativeDecimals": 18,
+    "wrapped": "0xba876237b0f021a6c6d852d6c26e107997cc5e81",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/elysium.webp?v=1795728247744-15386",
+    "rpc": "https://rpc.elysium.kinetiq.xyz/",
+    "fallback": [
+      "https://node.eleos.fun/",
+      "https://elysium-rpc.pangea.trade/"
+    ],
+    "explorer": "https://elysium.kinetiq.xyz/explorer",
+    "unified": true,
+    "v2Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v2Router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+    "v3Factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296",
+    "v3Router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+    "factories": [],
+    "routers": [
+      "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+      "0xE783DE89a7F0408687f051e3E6D0BEb62719EbAd"
+    ],
+    "stablecoins": [],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "CookDEX Unified V2",
+        "type": "v2",
+        "router": "0x1Ef53B37A0913834498B640f4b626a2c2E5be0F5",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "name": "CookDEX Unified V3",
+        "type": "v3",
+        "router": "0xb2BA1249710E09D21Bb01C5773cAbc414d1bA485",
+        "factory": "0xaE3DDc1f04C0b007DDF44245fad7d60A58770296"
+      },
+      {
+        "id": "elysium-uniswap-v2",
+        "name": "Uniswap V2",
+        "type": "v2",
+        "router": "0xE783DE89a7F0408687f051e3E6D0BEb62719EbAd",
+        "factory": "0xBbBcC62853a5fA27b93d6Bab3E6F7ce841E25Df2"
+      },
+      {
+        "id": "elysium-uniswap-v3",
+        "name": "Uniswap V3",
+        "type": "v3",
+        "router": "0x2d01411773c8C24805306E89A41F7855C3c4Fe65",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x1707327F626496A7b5b3872e7E4d2879Df7d7a9f",
+        "quoter": "0x204FAca1764B154221e35c0d20aBb3c525710498"
+      },
+      {
+        "id": "elysium-synthra-v3",
+        "name": "Synthra V3.1",
+        "type": "v3",
+        "router": "0xa50eDe66a573eE5bB37E28AF5789B76aE5FEb828",
+        "feeTiers": [
+          100,
+          500,
+          3000,
+          10000
+        ],
+        "factory": "0x6307fc239C7964942c1BfFE51930E55606619c74",
+        "quoter": "0x9c179A7335B3fc841F59Aa6a62daf6d5c61b65D7"
+      },
+      {
+        "id": "elysium-montra",
+        "name": "Montra",
+        "type": "v4",
+        "router": "0xA13f7611115752DEB2B13813BDDE16A5073e4b45",
+        "executionAdapter": "0xE078ACCcF91dA406db4cC8BEecAa9e97Dd737d57",
+        "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+        "poolKeys": [
+          {
+            "currency0": "0x063F7Cc5339f92a5FD7BaF3D22233044FdA1F327",
+            "currency1": "0xe45a355d9e9cAd2aD85F2d03E3eE3102A036acF0",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x71C346C90Fc54aa6EA07F41087665F30b4A6AaFd",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x236FeEcD909FF562E775318c77781f4946c33b3b",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xf3aa02bb4299ec5092c059Bf8BaEd5942B4a09ED",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x5dCFb191f0cDB853BAc3A6A4385e160E779e377F",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xe19AB007f4252dEEe3CdA8FDbf2d7654C4c5c237",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x7e7384E8c7E622e0BBF5813c399fFA4AdB22DC44",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x6661a46767394e3122a3F3C78E638241Ac2c1AC9",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xd0DD0bF62D5B10adC4360634253b4251B2F7db6c",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x1286DfEB1302260A546fF41f749eA03dE4cabD06",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x405cAa914FD1c1408EA526c90A6CFD429EE57ebe",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x43B95975F5b12e9e37DFeFA5c162EDC14a34dCBD",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x751823aaA4439239374801f77198D29C99F4b34b",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0xc192A252D368b74b715796feb04c2047bD57f00B",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          },
+          {
+            "currency0": "0x0000000000000000000000000000000000000000",
+            "currency1": "0x1395e1d82A45294D66873d15810e382699a6848d",
+            "fee": 8388608,
+            "tickSpacing": 200,
+            "hooks": "0x6b1216A40B65c83e9c9e18a562C446697B8cf8EC"
+          }
+        ],
+        "factory": "0xE2e105d3F7209A9DA11f83cCf3E7398a753823F1",
+        "quoter": "0x379F556c5a748BD7Cc9baF0F7A344094Ac1814f5"
+      },
+      {
+        "id": "elysium-aero-slipstream",
+        "name": "Aero Slipstream",
+        "type": "elysium-cl",
+        "router": "0xEfd7A089D3057F05189B05f74Ffcf30610c42891",
+        "executionAdapter": "0x69160216c165663274dd3Bea215cC17Fa9eB0616",
+        "feeTiers": [
+          1,
+          10,
+          50,
+          100,
+          200,
+          500,
+          2000
+        ],
+        "factory": "0xEfd7A089D3057F05189B05f74Ffcf30610c42891"
+      },
+      {
+        "id": "elysium-ramses-v3",
+        "name": "Ramses V3",
+        "type": "elysium-cl",
+        "router": "0x29cd8852FF040CfE74fb20277A121eD1293AFb41",
+        "executionAdapter": "0x04B456F41DaF49e3f21Cb514AD0c35Fe2Ada70E0",
+        "feeTiers": [
+          1,
+          10,
+          50,
+          100,
+          200,
+          500,
+          2000
+        ],
+        "factory": "0x29cd8852FF040CfE74fb20277A121eD1293AFb41"
+      }
+    ]
+  },
+  {
+    "cookSwapEnabled": true,
+    "key": "mintme",
+    "name": "MintMe.com Coin",
+    "family": "evm",
+    "isEvm": true,
+    "chainId": 24734,
+    "nativeSymbol": "MINTME",
+    "nativeDecimals": 18,
+    "wrapped": "0x76c1bce2316b2ebaacc74ccce9368d5fbff43746",
+    "nativeToken": null,
+    "logo": "https://cookdex.net/media/chains/mintme.webp?v=1796666061882-5236",
+    "rpc": "https://node1.mintme.com/",
+    "fallback": [
+      "https://node.1000x.ch/"
+    ],
+    "explorer": "https://www.mintme.com/explorer",
+    "unified": false,
+    "v2Factory": "0x055977E1BBaf6b629da1d4744fDAE39ffa7133F4",
+    "v2Router": "0x61a2375EfC7Cc6A8E33E5D5E0c3bb6bd51104761",
+    "v3Factory": "0x055977E1BBaf6b629da1d4744fDAE39ffa7133F4",
+    "v3Router": "0xf0EA6927e0e48591c800052ABBc1Cd11F5CFb065",
+    "factories": [
+      "0x055977E1BBaf6b629da1d4744fDAE39ffa7133F4",
+      "0x86818C666b90F6F4706560AFc72C2C2fa7B9C74a",
+      "0x055977E1BBaf6b629da1d4744fDAE39ffa7133F4"
+    ],
+    "routers": [
+      "0x61a2375EfC7Cc6A8E33E5D5E0c3bb6bd51104761",
+      "0xa6c72da53025c5291d326fadc5a1277aa21fef2c"
+    ],
+    "stablecoins": [],
+    "externalSourcesManaged": true,
+    "sources": [
+      {
+        "name": "MintMe V2 (1000X / MINTME)",
+        "type": "v2",
+        "router": "0xa6c72da53025c5291d326fadc5a1277aa21fef2c",
+        "factory": "0x86818c666b90f6f4706560afc72c2c2fa7b9c74a"
+      }
     ]
   }
 ]

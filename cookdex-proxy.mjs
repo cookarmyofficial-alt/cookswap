@@ -1,6 +1,6 @@
 import {COOKDEX_ORIGIN} from './settings.mjs';
 // Only public trading and wallet-authorized pool endpoints are exposed here.
-const allowed = /^(?:\/api\/public\/(?:token-navigator|updated-tokens|swap-token-catalog|token-logos|wallet-chains)|\/api\/public\/native-market\/[a-z]+|\/api\/public\/token\/[a-z]+\/[A-Za-z0-9]+\/market|\/api\/public\/meme-easy-launch|\/api\/pools(?:\/(?:catalog(?:\/remove)?|config|routers|quote|liquidity-quote|auto-buy-quote|build|claim|manage\/(?:build|released)|drafts))?|\/api\/user\/(?:challenge|login|logout|session)|\/api\/limit-orders\/[a-z]+(?:\/mine|\/0x[0-9a-fA-F]{64}\/cancel)?|\/api\/swap\/[a-z]+\/(?:build|token\/[A-Za-z0-9]+))$/;
+const allowed = /^(?:\/api\/public\/(?:token-navigator|updated-tokens|swap-token-catalog|token-logos|wallet-chains|unified-quote|unified-markets|unified-deployments|v5-config|v5-read)|\/api\/public\/native-market\/[a-z]+|\/api\/public\/token\/[a-z]+\/[A-Za-z0-9]+\/market|\/api\/public\/meme-easy-launch|\/api\/pools(?:\/(?:catalog(?:\/remove)?|config|routers|quote|liquidity-quote|auto-buy-quote|build|claim|manage\/(?:build|released)|drafts))?|\/api\/user\/(?:challenge|login|logout|session)|\/api\/limit-orders\/[a-z]+(?:\/mine|\/0x[0-9a-fA-F]{64}\/cancel)?|\/api\/swap\/[a-z]+\/(?:build|token\/[A-Za-z0-9]+))$/;
 export function installCookdexProxy(app) {
  const publicCache=new Map(),pending=new Map();
  app.use('/api/cookdex', async (req,res,next)=>{

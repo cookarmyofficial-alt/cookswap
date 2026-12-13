@@ -7,7 +7,22 @@ test('amounts preserve small USDC and native amounts without truncation',()=>{as
 test('minimum received always rounds down and never accepts zero protection',()=>{assert.equal(minimum(10001n,50),9950n);assert.throws(()=>minimum(1n,500));for(const v of [0,501,1.5])assert.throws(()=>minimum(10000n,v));});
 test('V3 bitmap respects negative compressed ticks and word boundaries',()=>{assert.deepEqual(nextTick(1n<<255n,-1,true,10),[-10,true]);assert.deepEqual(nextTick(1n,-1,false,10),[0,true]);assert.deepEqual(nextTick(0n,0,false,10),[2550,false]);assert.deepEqual(nextTick(0n,-1,true,10),[-2560,false]);assert.deepEqual(nextTick((1n<<5n)|(1n<<8n),60,true,10),[50,true]);assert.deepEqual(nextTick((1n<<5n)|(1n<<8n),60,false,10),[80,true]);});
 test('V3 path encodes token ordering and fee with exactly three bytes',()=>{assert.equal(packedPath([WRAPPED,USDC],[3000]),'0x'+WRAPPED.slice(2)+'000bb8'+USDC.slice(2));});
-test('Factory custom fee tiers are scanned in bounded ranges and then incrementally',async()=>{const abi=new Interface(['event FeeAmountEnabled(uint24 indexed fee,int24 indexed tickSpacing)']),event=abi.encodeEventLog(abi.getEvent('FeeAmountEnabled'),[1000,20]),ranges=[];const provider={async getLogs(filter){assert.ok(filter.toBlock-filter.fromBlock<1000);ranges.push([filter.fromBlock,filter.toBlock]);return filter.fromBlock<=1100&&filter.toBlock>=1100?[event]:[];}};assert.deepEqual(await enabledFees(provider,2501),[1000]);assert.deepEqual(ranges,[[0,999],[1000,1999],[2000,2501]]);assert.deepEqual(await enabledFees(provider,2600),[1000]);assert.deepEqual(ranges.at(-1),[2502,2600]);});
+test('V3 fee discovery starts after the seed and only scans new blocks',async()=>{
+ const abi=new Interface(['event FeeAmountEnabled(uint24 indexed fee,int24 indexed tickSpacing)']);
+ const event=abi.encodeEventLog(abi.getEvent('FeeAmountEnabled'),[1234,20]),ranges=[];
+ const provider={async getLogs(filter){
+   assert.ok(filter.toBlock-filter.fromBlock<1000);
+   ranges.push([filter.fromBlock,filter.toBlock]);
+   return filter.fromBlock<=679210&&filter.toBlock>=679210?[event]:[];
+ }};
+ const initial=[100,500,1000,3000,10000];
+ assert.deepEqual(await enabledFees(provider,678110),initial);
+ assert.deepEqual(ranges,[]);
+ assert.deepEqual(await enabledFees(provider,680611),[...initial,1234]);
+ assert.deepEqual(ranges,[[678111,679110],[679111,680110],[680111,680611]]);
+ assert.deepEqual(await enabledFees(provider,680710),[...initial,1234]);
+ assert.deepEqual(ranges.at(-1),[680612,680710]);
+});
 test('Arc native USDC uses six decimals for ERC20 swap execution, ordinary gas coins use eighteen',async()=>{const arc={swapContext:{nativeToken:'0x3600000000000000000000000000000000000000',name:'Arc',nativeSymbol:'USDC'}};assert.equal((await metadata(arc,'native')).decimals,6);assert.equal(amountRaw('0.000001',(await metadata(arc,'native')).decimals),1n);assert.equal((await metadata({swapContext:{name:'Base',nativeSymbol:'ETH'}},'native')).decimals,18);assert.equal((await metadata({},'native')).symbol,'COOK');});
 test('Router02 and legacy V3 payloads use their respective deadline interfaces',()=>{const path=packedPath([WRAPPED,USDC],[1000]),recipient='0x0000000000000000000000000000000000000001',deadline=2000000000;
  const legacy=new Interface(['function exactInput((bytes,address,uint256,uint256,uint256)) payable returns(uint256)','function multicall(bytes[]) payable returns(bytes[])']);

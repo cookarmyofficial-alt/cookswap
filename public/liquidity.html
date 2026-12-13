@@ -1,17 +1,17 @@
-<!doctype html><html lang="en"><head><script src="/wallet-session.js?v=1"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CookSwap — Liquidity</title><link rel="stylesheet" href="/style.css?v=3"><link rel="stylesheet" href="/liquidity.css?v=5"><script src="/api/vendor/ethers-6.15.0.js" defer></script><script src="/liquidity-wallet.js?v=wallet4" defer></script><script src="/liquidity.js?v=5" defer></script></head><body><header><a href="/" class="brand"><img src="/assets/token-default.svg" alt="" width="36" height="36">CookSwap</a><nav><a href="https://cookscan.net">Explorer ↗</a><a href="/bridge.html">Bridge</a><a href="/liquidity.html">Liquidity</a></nav><div class="header-actions"><select id="theme" aria-label="Theme"><option value="dim">Dim</option><option value="day">Day</option><option value="night">Night</option></select><button id="connect">Connect wallet</button></div></header><main class="liquidity-main"><section class="account-page">
+<!doctype html><html lang="en"><head><script src="/wallet-session.js?v=metamask-status-20261116"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CookSwap — Liquidity</title><link rel="stylesheet" href="/style.css?v=3"><link rel="stylesheet" href="/liquidity.css?v=locked-catalog-20261030-2"><script src="/api/vendor/ethers-6.15.0.js" defer></script><script src="/liquidity-wallet.js?v=shared-provider-20261026" defer></script><script src="/liquidity.js?v=wallet-logo-catalog-20261030-4" defer></script></head><body><header><a href="/" class="brand"><img src="/assets/wcook.webp" alt="" width="36" height="36">CookSwap</a><nav><a href="https://cookscan.net">Explorer ↗</a><a href="/bridge.html">Bridge</a><a href="/liquidity.html">Liquidity</a></nav><div class="header-actions"><select id="theme" aria-label="Theme"><option value="dim">Dim</option><option value="day">Day</option><option value="night">Night</option></select><button id="launch-register">Register</button><button id="launch-login">CookLaunch login</button><select id="wallet-mode" hidden aria-label="Swap trading wallet"><option value="internal">CookLaunch wallet</option><option value="external">External wallet</option></select><button id="connect">Connect wallet</button></div></header><main class="liquidity-main"><section class="account-page">
   <div class="intro"><span class="eyebrow">COOKDEX LIQUIDITY</span><h1>Make room for liquidity.</h1><p>The same pools. Across Cookdex and CookSwap.</p></div>
   
   
   <details class="pool-create-toggle"><summary>Create a pool <span>+</span></summary><section class="account-section pool-create-section"><div class="pool-section-heading"><div><p class="eyebrow">Create Pool</p><h2>New liquidity pool</h2></div></div>
-  <form id="poolDraftForm" class="pool-form">
+  <form id="poolDraftForm" class="pool-form" onsubmit="if(!this.dataset.submissionReady){document.getElementById('poolStatus').textContent='Pool form is not ready. Reload this page before continuing.';}return false;">
     <label>Network<select name="chain" aria-label="Liquidity network"></select></label>
     <label id="solanaPoolProviderField" class="hidden">Pool provider<select name="solanaProvider"><option value="meteora">Meteora DAMM</option><option value="raydium">Raydium CPMM</option><option value="orca">Orca Splash Pool</option></select><small>The official provider creates and owns the Solana pool program.</small></label>
     <label>Protocol<select name="protocolVersion" id="poolProtocolVersion"></select></label>
-    <label><span id="poolTokenContractLabel">Token A contract</span><span class="pool-token-input"><img id="poolTokenLogo" src="/assets/token-default.svg" alt="" /><input name="tokenA" required placeholder="0x token A contract" autocomplete="off" spellcheck="false" /></span></label>
+    <label><span id="poolTokenContractLabel">Token A contract</span><span class="pool-token-input"><img id="poolTokenLogo" src="/assets/wcook.webp" alt="" /><input name="tokenA" required placeholder="0x token A contract" autocomplete="off" spellcheck="false" /></span></label>
     <label id="poolTokenBField">Token B contract<input name="tokenB" placeholder="0x token B contract (e.g. USDC)" autocomplete="off" spellcheck="false" /><small>Choose any ERC20 pair partner. Leave blank to use the native coin.</small></label>
     <div id="poolTokenBIdentity" class="pool-token-identity" aria-live="polite"></div>
     <div id="poolTokenIdentity" class="pool-token-identity" aria-live="polite"><strong>Token not loaded</strong><span>Enter a contract to resolve the token.</span></div>
-    <label>Target token price (USD)<input name="priceUsd" type="number" min="0" step="any" required placeholder="0.378" /></label>
+    <label id="poolStartPriceField"><span id="poolStartPriceLabel">Starting price · USD per token</span><input name="priceUsd" type="text" inputmode="decimal" required placeholder="e.g. 0.025" autocomplete="off" /><small id="poolStartPriceHint">Enter a USD price and either token amount. The quote asset amount is calculated using its current USD price.</small></label><input name="priceMode" type="hidden" value="usd" />
     <button type="button" id="poolMarketPrice" class="pool-market-price hidden"></button>
     <label>Pool fee<select name="poolFeeBps" id="poolFeeBps" required></select></label>
     <div class="pool-amount-grid">
@@ -26,11 +26,11 @@
       <label>Token amount<input name="tokenAmount" type="number" min="0" step="any" required placeholder="1000" /><small id="poolTokenBalance" class="pool-balance">Connect wallet to check balance</small></label>
       <label><span id="poolNativeAmountLabel">Native amount</span><input name="nativeAmount" type="number" min="0" step="any" required placeholder="0" /><small id="poolNativeBalance" class="pool-balance">Connect wallet to check balance</small></label>
     </div>
-    <div class="pool-result-price"><span>Resulting pool price</span><strong id="poolResultPrice">--</strong><small id="poolResultRatio">Enter both liquidity amounts</small></div>
+    <div class="pool-result-price"><span>Resulting pool price</span><strong id="poolResultPrice">--</strong><small id="poolResultRatio">Enter a starting price and either amount</small></div>
     <input name="nativePriceUsd" type="hidden" value="" /><input name="draftId" type="hidden" value="" />
-    <div id="poolQuote" class="pool-quote">Enter a token, target price and either amount. The other side is calculated from the native market price.</div>
+    <div id="poolQuote" class="pool-quote">Enter a starting price and either amount. The other amount is calculated automatically.</div>
     <p id="solanaPoolNotice" class="pool-integration-status hidden">CookDEX opens the selected official Solana pool creator. Review pool type, fee and starting liquidity there before confirming in your wallet.</p>
-    <button type="submit">Create pool in wallet</button><p id="poolStatus" class="status-text"></p>
+    <button type="submit" class="pool-create-button--blocked" disabled>Check price and balances</button><p id="poolStatus" class="status-text"></p>
   </form>
   </section></details>
   <section class="account-section pool-manager-section">
@@ -47,7 +47,7 @@
   <dialog id="addLiquidityDialog" class="pool-dialog">
     <form id="addLiquidityForm" class="pool-dialog-form">
       <header class="pool-dialog-header">
-        <div class="pool-dialog-identity"><img id="addLiquidityLogo" src="/assets/token-default.svg" alt="" /><div><span>Add liquidity</span><strong id="addLiquidityPair">TOKEN / NATIVE</strong><small id="addLiquidityMeta"></small></div></div>
+        <div class="pool-dialog-identity"><img id="addLiquidityLogo" src="/assets/wcook.webp" alt="" /><div><span>Add liquidity</span><strong id="addLiquidityPair">TOKEN / NATIVE</strong><small id="addLiquidityMeta"></small></div></div>
         <button type="button" class="pool-dialog-close" data-close-pool-dialog aria-label="Close">&times;</button>
       </header>
       <div id="addLiquidityRatio" class="pool-dialog-ratio">Loading current pool balance...</div>
@@ -66,7 +66,7 @@
   <dialog id="removeLiquidityDialog" class="pool-dialog">
     <form id="removeLiquidityForm" class="pool-dialog-form">
       <header class="pool-dialog-header">
-        <div class="pool-dialog-identity"><img id="removeLiquidityLogo" src="/assets/token-default.svg" alt="" /><div><span>Remove liquidity</span><strong id="removeLiquidityPair">TOKEN / NATIVE</strong><small id="removeLiquidityMeta"></small></div></div>
+        <div class="pool-dialog-identity"><img id="removeLiquidityLogo" src="/assets/wcook.webp" alt="" /><div><span>Remove liquidity</span><strong id="removeLiquidityPair">TOKEN / NATIVE</strong><small id="removeLiquidityMeta"></small></div></div>
         <button type="button" class="pool-dialog-close" data-close-pool-dialog aria-label="Close">&times;</button>
       </header>
       <label class="pool-remove-range"><span>Amount to remove</span><input name="percent" id="removeLiquidityPercent" type="range" min="0" max="100" step="1" value="100" /><output id="removeLiquidityPercentValue" for="removeLiquidityPercent">100%</output></label>
@@ -79,4 +79,4 @@
   </dialog>
   
   
-</section></main><footer><span>CookSwap · Liquidity</span><span>Powered by Cookdex V2 &amp; V3</span><a href="https://cookdex.net/pools">View on Cookdex ↗</a></footer></body></html>
+</section></main><footer><span>CookSwap · Liquidity</span><span>Powered by Cookdex V2 &amp; V3</span><a href="https://cookdex.net/pools">View on Cookdex ↗</a></footer><dialog id="launch-account-modal" style="max-width:540px;width:calc(100% - 40px)"></dialog><style>#launch-account-modal{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:18px;padding:24px}#launch-account-modal input{width:100%;box-sizing:border-box;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:inherit;padding:10px 12px}#launch-account-modal code{display:block;overflow-wrap:anywhere;user-select:all;padding:10px}#launch-account-modal label{display:grid;gap:8px}#launch-account-modal section>div{margin:10px 0;padding-top:8px;border-top:1px solid var(--line)}#launch-account-modal small{display:block;margin-top:5px}#launch-account-modal form{display:grid;gap:16px}#launch-account-modal section{display:grid;gap:8px;margin:18px 0}#launch-account-modal code{overflow-wrap:anywhere}#launch-account-modal::backdrop{background:#0009}.header-actions{flex-wrap:wrap}</style><script src="/internal-wallet.js?v=shared-provider-20261026" defer></script><script src="/launch-account.js?v=wallet-logo-catalog-20261030-4" defer></script><script src="/v5-pool-form.js?v=active-v5-form-4" defer></script></body></html>

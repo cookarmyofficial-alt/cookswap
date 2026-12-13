@@ -1,5 +1,12 @@
 # CookSwap
 
+## Version 0.2.0
+
+This release includes the responsive chain picker, animated solar system, mobile wallet links, updated bridge controls, balance caching and external DEX transaction tracking. The EVM snapshot includes 24 networks, including MintMe (24734). Each network has its own available pools and supported routes.
+
+[Download the source package](https://github.com/cookarmyofficial-alt/cookswap/releases/download/v0.2.0/cookswap-v0.2.0.zip) and [verify SHA-256](https://github.com/cookarmyofficial-alt/cookswap/releases/download/v0.2.0/cookswap-v0.2.0.sha256) before installing.
+
+
 A self-hosted EVM swap application extracted from the current CookSwap implementation. Use it as a starting point for your own swap interface. The application code is MIT licensed. This repository does not contain production credentials, wallet keys, databases, private configurations, relayers or the complete CookDEX backend.
 
 You are welcome to use the existing CookDEX router and factory deployments in your own interface. The public network configuration retains their addresses, so your frontend can route swaps through the existing CookDEX pools. Deploying new routers or factories is not required. Verify the selected chain and addresses before use.
@@ -46,6 +53,8 @@ These require additional services and are not complete standalone products insid
 | DEX statistics | A compatible statistics API; optional matching CookDEX MySQL schemas |
 | Bridge | Compatible Cookscan bridge APIs, artifacts, contracts and relayer infrastructure |
 
+CookLaunch login requires a trusted CookDEX backend and an exact APP_ORIGIN. The adapter passes the CookLaunch session cookie to the configured backend. External statistics cover tracked transactions on this installation, without importing production history.
+
 Set `COOKDEX_ORIGIN`, `CHART_ORIGIN` and `BRIDGE_ORIGIN` explicitly to enable adapters. They default to disabled. Public CookDEX services may be used for evaluation where available; availability, permission to operate third-party frontends, service limits and compatibility are not guaranteed. Hosting the interface does not grant access to CookDEX databases or deploy contracts, orders or a bridge.
 
 Solana was excluded from the independent default distribution: its production integrations use additional vendor bundles and service infrastructure. This release supports EVM trading. Solana wallet helper references remain in the upstream-derived UI but no Solana network is offered by the default configuration.
@@ -66,7 +75,7 @@ The container serves both the UI and API. Port 5012 binds to host loopback. Put 
 
 ## Rebranding and publishing
 
-Customize HTML/CSS, the title and navigation, network configuration, token lists and service endpoints. Generic placeholder assets are included; production logos and third-party logos are omitted. The source license does not grant trademark rights or imply affiliation with Cookchain, CookDEX or wallet/DEX providers. Review routes, contracts, dependencies and your deployment before handling real funds. This repository is a reusable starting point, not a completed security audit.
+Customize HTML/CSS, the title and navigation, network configuration, token lists and service endpoints. Local logo requests use a generic fallback. Public network metadata and UI components can load remote icons. The source license does not grant trademark rights or imply affiliation with Cookchain, CookDEX or wallet/DEX providers. Review routes, contracts, dependencies and your deployment before handling real funds. This repository is a reusable starting point, not a completed security audit.
 
 ## Verification and release status
 

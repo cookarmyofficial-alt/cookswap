@@ -1,3 +1,6 @@
+import {installExternalStatistics} from './external-statistics.mjs';
+import {installAntiScam} from './anti-scam.mjs';
+import {installLaunchpadProxy} from './launchpad-proxy.mjs';
 import express from 'express';
 import {JsonRpcProvider,FetchRequest} from 'ethers';
 import {readFileSync} from 'node:fs';
@@ -28,15 +31,21 @@ export async function createApp({provider,checkNetwork=true}={}){
  app.get('/api/vendor/ethers-6.15.0.js',(req,res)=>res.type('application/javascript').send(vendor));
  app.get('/api/client-config.js',(req,res)=>res.type('application/javascript').send('window.cookSwapConfig='+JSON.stringify({defaultNetwork:PRIMARY.key,cookdexOrigin:COOKDEX_ORIGIN,chartOrigin:CHART_ORIGIN,features:{cookdex:!!COOKDEX_ORIGIN,bridge:!!BRIDGE_ORIGIN}})+';'));
  installAdmin(app);
+ const externalStatistics=installExternalStatistics(app);
+ installLaunchpadProxy(app,externalStatistics);
+ installAntiScam(app,{networks:discoveredNetworks,directory:process.env.SWAP_ADMIN_DATA||'./data/admin'});
+
  app.get('/api/admin/balance-cache',(req,res)=>res.json(walletBalanceCache.status()));
  installCookdexProxy(app);installBridgeProxy(app);
  app.get('/api/networks',async(req,res,next)=>{try{res.json(await discoveredNetworks());}catch(e){next(e);}});
  app.get('/api/dex-statistics',async(req,res,next)=>{try{if(!COOKDEX_ORIGIN)return res.status(503).json({error:'Statistics service is not configured.'});const r=await fetch(COOKDEX_ORIGIN+'/api/public/dex-statistics',{signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error('Statistics unavailable');let value=await r.json();try{value=await applyDatabaseStatistics(structuredClone(value));}catch{}res.json(value);}catch(e){next(e);}});
- installMultichain(app,provider,{chainId:CHAIN,genesis,wrapped:WRAPPED,deployments:DEPLOY,tokens});
+ installMultichain(app,provider,{chainId:CHAIN,genesis,wrapped:WRAPPED,deployments:DEPLOY,tokens},externalStatistics);
  app.get('/api/health',async(req,res,next)=>{try{res.json({ok:true,chainId:CHAIN,block:await provider.getBlockNumber()});}catch(e){next(e);}});
  app.get('/api/config',(req,res)=>res.json({chainId:CHAIN,genesis,wrapped:WRAPPED,deployments:DEPLOY,tokens}));
  app.use(express.static(fileURLToPath(new URL('./public/',import.meta.url))));
  app.use((error,req,res,next)=>{console.error(error.shortMessage||error.message);res.status(400).json({error:error.code==='CALL_EXCEPTION'?'Token or pool query failed.':error.shortMessage||error.message||'Request failed.'});});
+ app.get(/^\/assets\/[a-zA-Z0-9_-]+\.(webp|png)$/, (req,res)=>res.redirect('/assets/token-default.svg'));
+ app.get(/^\/bridge-assets\/bridge-(chain|token)-logos\/[a-z]+\.webp$/, (req,res)=>res.redirect(BRIDGE_ORIGIN?'/api'+req.path:'/assets/token-default.svg'));
  return {app,provider};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){

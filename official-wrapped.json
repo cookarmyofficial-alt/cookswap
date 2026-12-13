@@ -1,0 +1,61 @@
+{
+  "base": [
+    "0xfad5552b3bc8c62d66745e69485f33b81673fd6c"
+  ],
+  "cookchain": [
+    "0xf800bf07394e8290807b4ce579f4e9f99c3da869",
+    "0x26af958cd7a09fef420795e7d68b19a0dc89a9e6",
+    "0xd321b16f6501db36537a5718062425fe52d82ea8",
+    "0xb9fc593cd988a25ab1b51e1398d3207ac78103e9",
+    "0x694423d43fee72223ef90bf3413bc75ca1d56988",
+    "0x5c2e5dec72280f2ad5bb7f9befc0ef877aedf62d",
+    "0xa8c69e1b3dba07717bbe7db9a03e3581f57fc4f7",
+    "0x3ab4db8ecb9f1139e156ff94ed630155e057166e",
+    "0x91d50ae88ff486fe67f3a7dcd3c5d0873181bede"
+  ],
+  "bsc": [
+    "0x85dec769279e1303a6c4479beb3a578397024f44"
+  ],
+  "arc": [
+    "0xf1df4d18da9d31cbed16a7b1ef6846f77cf69ce0"
+  ],
+  "robinhood": [
+    "0xbe602d85593638894bd492cac1591afe7d92919d"
+  ],
+  "sonic": [
+    "0x14f68f3753d179a8da17d85e2f54445a416e925e"
+  ],
+  "blast": [
+    "0xfad5552b3bc8c62d66745e69485f33b81673fd6c"
+  ],
+  "fantom": [
+    "0xa2b11f59be5b81970b21a76b657b60708c0dc905"
+  ],
+  "avalanche": [
+    "0x130890d3fa866392edd99976e8f86bad9da6aff8"
+  ],
+  "polygon": [
+    "0xf62df06e93340c8f632b0691f444a159d0cddcaa"
+  ],
+  "monad": [
+    "0x56df9df1c148e5a146640965a0fd372c40faf2ad"
+  ],
+  "linea": [
+    "0x3cd633981b01a8341f59a015b3d5f00ee25af53d"
+  ],
+  "arbitrum": [
+    "0xf62df06e93340c8f632b0691f444a159d0cddcaa"
+  ],
+  "hyperevm": [
+    "0x327f195c268aa3910c6b4c15360b92b924724d0a"
+  ],
+  "unichain": [
+    "0x87c9c5dd1e8c6e64343ee7136a028a2a22b4a845"
+  ],
+  "optimism": [
+    "0xf1df4d18da9d31cbed16a7b1ef6846f77cf69ce0"
+  ],
+  "solana": [
+    "GQVUG86aJ3ShkAZJDuXHbtV7tdLcVePCECZzDQpGjtGS"
+  ]
+}

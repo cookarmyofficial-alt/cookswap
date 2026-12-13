@@ -1,0 +1,2897 @@
+{
+  "base": [
+    {
+      "name": "Uniswap V3",
+      "type": "v3",
+      "kind": 2,
+      "factory": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
+      "router": "0x2626664c2603336e57b271c5c0b26f421741e481",
+      "quoter": "0x3d4e44eb1374240ce5f1b871ab261cd16335b76a",
+      "reference": "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-base-deployments"
+    },
+    {
+      "name": "PancakeSwap V3",
+      "type": "v3",
+      "kind": 2,
+      "factory": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "router": "0x1b81d678ffb9c0263b24a97847620c99d213eb14",
+      "quoter": "0xb048bbc1ee6b733fffcfb9e9cef7375518e25997",
+      "reference": "https://developer.pancakeswap.finance/contracts/v3/addresses"
+    },
+    {
+      "name": "Aerodrome Slipstream V1",
+      "type": "slipstream",
+      "kind": 4,
+      "factory": "0x5e7bb104d84c7cb9b682aac2f3d509f5f406809a",
+      "router": "0xbe6d8f0d05cc4be24d5167a3ef062215be6d18a5",
+      "quoter": "0x254cf9e1e6e233aa1ac962cb9b05b2cfeaae15b0",
+      "reference": "https://github.com/aerodrome-finance/slipstream#deployments"
+    },
+    {
+      "name": "Aerodrome Slipstream V2",
+      "type": "slipstream",
+      "kind": 4,
+      "factory": "0xade65c38cd4849adba595a4323a8c7ddfe89716a",
+      "router": "0xcbbb8035cac7d4b3ca7abb74cf7bdf900215ce0d",
+      "quoter": "0x3d4c22254f86f64b7ec90ab8f7aec1fbfd271c6c",
+      "reference": "https://github.com/aerodrome-finance/slipstream#deployments"
+    },
+    {
+      "name": "Aerodrome Slipstream V3",
+      "type": "slipstream",
+      "kind": 4,
+      "factory": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+      "router": "0x698cb2b6dd822994581fea6ea4fc755d1363a92f",
+      "quoter": "0x514c8b5f54112481e28028f1166bd78501089259",
+      "reference": "https://github.com/aerodrome-finance/slipstream#deployments"
+    },
+    {
+      "name": "Aerodrome V2",
+      "type": "solidly",
+      "kind": 3,
+      "factory": "0x420dd381b31aef6683db6b902084cb0ffece40da",
+      "router": "0xcf77a3ba9a5ca399b7c97c74d54e5b1beb874e43",
+      "quoter": "0x0000000000000000000000000000000000000000",
+      "reference": "https://github.com/aerodrome-finance/contracts"
+    },
+    {
+      "name": "Alien Base V2",
+      "type": "v2",
+      "kind": 1,
+      "factory": "0x3e84d913803b02a4a7f027165e8ca42c14c0fde7",
+      "router": "0x8c1a3cf8f83074169fe5d7ad50b978e1cd6b37c7",
+      "quoter": "0x0000000000000000000000000000000000000000",
+      "reference": "https://github.com/alienbase-xyz/docs/blob/main/contracts.md"
+    },
+    {
+      "name": "Alien Base V3",
+      "type": "v3",
+      "kind": 2,
+      "factory": "0x0fd83557b2be93617c9c1c1b6fd549401c74558c",
+      "router": "0xb20c411fc84fbb27e78608c24d0056d974ea9411",
+      "quoter": "0x0000000000000000000000000000000000000000",
+      "feeTiers": [
+        100,
+        200,
+        300,
+        400,
+        750,
+        3000,
+        10000
+      ],
+      "reference": "https://github.com/alienbase-xyz/docs/blob/main/contracts.md"
+    },
+    {
+      "name": "BaseSwap V2",
+      "type": "v2",
+      "kind": 1,
+      "factory": "0xfda619b6d20975be80a10332cd39b9a4b0faa8bb",
+      "router": "0x327df1e6de05895d2ab08513aadd9313fe505d86",
+      "quoter": "0x0000000000000000000000000000000000000000",
+      "reference": "https://github.com/baseswapfi/sdk-core/blob/main/src/sdk-core/addresses.ts"
+    },
+    {
+      "name": "BaseSwap V3",
+      "type": "v3",
+      "kind": 2,
+      "factory": "0x38015d05f4fec8afe15d7cc0386a126574e8077b",
+      "router": "0x1b8eea9315be495187d873da7773a874545d9d48",
+      "quoter": "0x4fdbd73ad4b1ddde594bf05497c15f76308effb9",
+      "feeTiers": [
+        1,
+        50,
+        60,
+        70,
+        80,
+        350,
+        450,
+        2000,
+        2500,
+        8500,
+        10000,
+        20000
+      ],
+      "reference": "https://github.com/baseswapfi/sdk-core/blob/main/src/sdk-core/addresses.ts"
+    },
+    {
+      "name": "Equalizer / Scale Base",
+      "type": "solidly",
+      "kind": 5,
+      "routeFields": 3,
+      "factory": "0xed8db60acc29e14bc867a497d94ca6e3ceb5ec04",
+      "router": "0x2f87bf58d5a9b2efade55cdbd46153a0902be6fa",
+      "quoter": "0x0000000000000000000000000000000000000000",
+      "reference": "https://docs.equalizer.exchange/scale-base/contracts/"
+    },
+    {
+      "name": "SushiSwap V2",
+      "type": "v2",
+      "kind": 1,
+      "factory": "0x71524b4f93c58fcbf659783284e38825f0622859",
+      "router": "0x6bded42c6da8fbf0d2ba55b2fa120c5e0c8d7891",
+      "quoter": "0x0000000000000000000000000000000000000000",
+      "reference": "https://github.com/sushiswap/v2-core/tree/master/deployments/base"
+    },
+    {
+      "name": "SushiSwap V3",
+      "type": "v3",
+      "kind": 2,
+      "factory": "0xc35dadb65012ec5796536bd9864ed8773abc74c4",
+      "router": "0xfb7ef66a7e61224dd6fcd0d7d9c3be5c8b049b9f",
+      "quoter": "0xb1e835dc2785b52265711e17fccb0fd018226a6e",
+      "reference": "https://github.com/sushiswap/v3-periphery/tree/master/deployments/base"
+    }
+  ],
+  "bsc": [
+    {
+      "name": "PancakeSwap V3",
+      "type": "v3",
+      "router": "0x1b81d678ffb9c0263b24a97847620c99d213eb14",
+      "factory": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "kind": 2,
+      "quoter": "0xb048bbc1ee6b733fffcfb9e9cef7375518e25997",
+      "feeTiers": [
+        100,
+        500,
+        2500,
+        10000
+      ],
+      "reference": "https://developer.pancakeswap.finance/contracts/v3/addresses"
+    },
+    {
+      "name": "PancakeSwap V2",
+      "type": "v2",
+      "router": "0x10ed43c718714eb63d5aa57b78b54704e256024e",
+      "factory": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "kind": 1,
+      "reference": "https://bscscan.com/address/0x10ed43c718714eb63d5aa57b78b54704e256024e#code"
+    },
+    {
+      "name": "PancakeSwap Infinity CL",
+      "type": "infinity-cl",
+      "id": "bsc-pancakeswap-infinity",
+      "factory": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "router": "0xd9c500dff816a1da21a48a732d3498bf09dc9aeb",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://www.npmjs.com/package/@pancakeswap/infinity-sdk",
+      "quoter": "0xd0737c9762912dd34c3271197e362aa736df0926",
+      "permit2": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      "poolKeys": [
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x904567252d8f48555b7447c67dca23f0372e16be",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x5ce033b2bfca3af30b3e8c8457deaf776a8b695a",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 26104,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691",
+          "currency1": "0xca750ef65f295bbecd685abf54e82caf297bdb61",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x595deaad1eb5476ff1e649fdb7efc36f1e4679cc",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xc69b16cf18cea1e5d0bb6a1a9db802097790ddd2",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xfeb339236d25d3e415f280189bc7c2fbab6ae9ef",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
+          "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xb0ad9c2313b9719ea0ccd43d7e7e1fd07e7cbd90",
+          "hooks": "0x26f251a46d15f396d2095738ad19869a13d4c9fd",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010cc0"
+        },
+        {
+          "currency0": "0x46f2564e0fa8248d15125e7e54173cfbdef91be7",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000020045"
+        },
+        {
+          "currency0": "0x87acfa3fd7a6e0d48677d070644d76905c2bdc00",
+          "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x277add739c6e0477616948357af9e79fe1ec9b80",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0xfb93ee8152dd0a0e6f4b49c66c06d800cf1db72d",
+          "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0xcef087962544b5c08bf2d03c065d813b02507777",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 957242,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x8105743e8a19c915a604d7d9e7aa3a060a4c2c32",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x5a8ed806634ae3ba32a0e3100b85cfa90619ea9a",
+          "hooks": "0x11243a9bc8a5f3780ee8eccbee07f36e08392147",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0cc1"
+        },
+        {
+          "currency0": "0x747dc14ec8b21bd9137dac9148d61a084c18c2a2",
+          "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "hooks": "0xabfb955e4582f49dc741dcf5354fbb0edad0a7c5",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 100,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x7765a659c5b0cfbfd9fbc2ef2298b75a598f2d2d",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "currency1": "0xd2e7c636094758a09a0518f0922fdfcd4891a342",
+          "hooks": "0xf8e68cc4aad809fcb2b0c6dcfdfa599e42f1e691",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 0,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xcf3232b85b43bca90e51d38cc06cc8bb8c8a3e36",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xff7f8f301f7a706e3cfd3d2275f5dc0b9ee8009b",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 1,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xc2bd425a63800731e3ae42b6596bdd783299fcb1",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xb0b92de23baa85fb06208277e925ced53edab482",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xb305e6954e4e0cd021c06ec355681abc8a00dbd7",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x6ef2ffb38d64afe18ce782da280b300e358cfeaf",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x98749bff659b863404097a227bec7123f7d6d7d4",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 1,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80000"
+        },
+        {
+          "currency0": "0x0a092e544da31150b439a1aaa1a3a2214a867f46",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x99991c6aabba5a096f24f250b73580f5179b9999",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x4c9027e10c5271efca82379d3123917ae3f2374e",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x97693439ea2f0ecdeb9135881e49f354656a911c",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x97693439ea2f0ecdeb9135881e49f354656a911c",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000460000"
+        },
+        {
+          "currency0": "0xa7c6f2ff65fea380589ec11abe7c695fea941246",
+          "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "hooks": "0xabfb955e4582f49dc741dcf5354fbb0edad0a7c5",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 100,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x66661c7229901f568f16bd1551b3ba826f83ce49",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xcf3232b85b43bca90e51d38cc06cc8bb8c8a3e36",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x70f2eadf1ca1969ff42b0c78e9da519e8937cbaf",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+          "hooks": "0x6adc560af85377f9a73d17c658d798c9b39186e8",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 100,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000100c3"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x000ae314e2a2172a039b26378814c252734f556a",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 335,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x66661c7229901f568f16bd1551b3ba826f83ce49",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+        },
+        {
+          "currency0": "0x000ae314e2a2172a039b26378814c252734f556a",
+          "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+          "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000100c2"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xd20fb09a49a8e75fef536a2dbc68222900287bac",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000004d0000"
+        },
+        {
+          "currency0": "0x4902c5ebc598265ed2212b559b042de8a5eeec3f",
+          "currency1": "0x999980fb8dff1799c7e9d7f71bca899e43d39999",
+          "hooks": "0x62271ecc70d7bbf355a2fc9421848f52ac3db333",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c82ce9"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x000008d2175f9aeaddb2430c26f8a6f73c5a0000",
+          "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x5f6f05786340b08b75aaed99c11e46431837da75",
+          "hooks": "0x89e7c6624e9fddaf4a14b902b62ff524efc3d0f0",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 6722,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010440"
+        },
+        {
+          "currency0": "0x31138562aeb9706c7612e85d789581a21b5980a2",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xa5c8e1513b6a08334b479fe4d71f1253259469be",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x91152b4ef635403efbae860edd0f8c321d7c035d",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x5fca51aff213bfbeab0b711b93c3374252fd6ac3",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+          "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x23214ccbffb6ef479da64d1842b10b5525997777",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 958618,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+          "hooks": "0xdfdfb2c5a717ab00b370e883021f20c2fbaed277",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000320040"
+        },
+        {
+          "currency0": "0x61a10e8556bed032ea176330e7f17d6a12a10000",
+          "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 7,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x96e562b76905b3892f847776ba1a54883cde02bf",
+          "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "hooks": "0xf8e68cc4aad809fcb2b0c6dcfdfa599e42f1e691",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 0,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80cc1"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0xfec80c1c164d26d887e16511309abda52eaa3ad8",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 100,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x3ea64578738a633c2315d64473b8cfd692f97777",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 951201,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x94f952c2de8ef50aa2cefa5ce8df2f0fb5057777",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 957318,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xeec6574eabba52bac3f0277f2cd5ac7e67197886",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+        },
+        {
+          "currency0": "0x2e376841069a3a3f8abce9bd2fc7a6e037141319",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 2500,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000320000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x9a8284c2cec196478f01ef4446a0222dd4def00e",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 335,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x8fd0d741e09a98e82256c63f25f90301ea71a83e",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "currency1": "0x9d1a7a3191102e9f900faa10540837ba84dcbae7",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 19648,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x44428c6ce391915d51f963c0dd395cd0f95fdfd2",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 61,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000108c0"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xc968f1c545f2714c3140208e1e0adbf1958f2ff7",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 46184,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x1f12b85aac097e43aa1555b2881e98a51090e9a6",
+          "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xa7bef5abd9265ab97ee43d2fc4a56e0ba25aca25",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xc12efb9e4a1a753e7f6523482c569793c2271dbb",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xc3ab9c26bc44776f3fc770afd90a27cfb826965c",
+          "hooks": "0x7b2f7e241388e69f1ce74256dfc7cfb5d1e9a74b",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000003c04c0"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 2,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000090000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xd5f6ef5deabe61e6d5cdb49bfb6f156f2c1ca715",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000020045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x8a27363dd26f78b09014338e106b16055fcb9799",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x7ddc52c4de30e94be3a6a0a2b259b2850f421989",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 335,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x097acf27503753e77bca940277806156c5925b81",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000020045"
+        },
+        {
+          "currency0": "0x365de036a1f7dccb621530d517133521debb2013",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xa37eded373c5cdf88644db7c6b89f222e756afb2",
+          "hooks": "0xb0bb171d333569cfd28a37f5c5dddaaa90ad46af",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xcafdbce93477261db8250e42bdae6e66733f9e20",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 3355,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 335,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xf61e7a7d008b04ea9e2b0e167a6b69483e83e557",
+          "hooks": "0x11243a9bc8a5f3780ee8eccbee07f36e08392147",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x924fa68a0fc644485b8df8abfa0a41c2e7744444",
+          "currency1": "0xa9b54868089235cf5cf2969d9ada8dbf5d964444",
+          "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+        },
+        {
+          "currency0": "0x7083609fce4d1d8dc0c979aab8c869ea2c873402",
+          "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x838e51adddad2013cfad3a8c3a18701cfa7dedd1",
+          "hooks": "0xd4f0a0a87b386aa3aa05fea2823cc99234084807",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 5000,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 4,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x0810c5eb5d86d1b8d408f75bd1f5abefb6d79999",
+          "hooks": "0x4cd8cf93e931c4da92275cff20ef1718747d1116",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c82ce9"
+        },
+        {
+          "currency0": "0x5feccd17c393caf1001d18164236a37e731fcb9d",
+          "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x39f18904fccde8174381d245d09398b10fd6986d",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0xcd8b2d983ec910063f6785061d37c0a7a5985986",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0040"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x0e9739ccfdeac4626c98bdcef730b1e6e14f7777",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 746700,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000c80000"
+        },
+        {
+          "currency0": "0x02bcc4c181b83a8c0a342bc003389cbecb4bc54d",
+          "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+          "hooks": "0x9a9b5331ce8d74b2b721291d57de696e878353fd",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000f0055"
+        },
+        {
+          "currency0": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "currency1": "0xce24439f2d9c6a2289f741120fe202248b666666",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 14,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000060000"
+        },
+        {
+          "currency0": "0x0dcd05357b83bf100e668f152bf14bf96b679cd1",
+          "currency1": "0xcaae2a2f939f51d97cdfa9a86e79e3f085b799f3",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 335,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xce24439f2d9c6a2289f741120fe202248b666666",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 15,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+          "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x6bc3855827fa6ee1229c937a26bb9fca1a0ffbf0",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xea37a8de1de2d9d10772eeb569e28bfa5cb17707",
+          "hooks": "0x72e09ebd9b24f47730b651889a4ed984cba53d90",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0055"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+          "hooks": "0x44428c6ce391915d51f963c0dd395cd0f95fdfd2",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 35,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000108c0"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x7c8d5502b544ddaf8852fc46d1174e34876d545c",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 1609,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+          "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
+          "currency1": "0xddb3594baab6564f723fb0ec4073420b8ccf3606",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0xa754740dbaf8c116a2c351dd64462dfaf58d7777",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 950366,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+          "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+        },
+        {
+          "currency0": "0x3e17ee3b1895dd1a7cf993a89769c5e029584444",
+          "currency1": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 9120,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000b60000"
+        },
+        {
+          "currency0": "0x6ced5c6d3f913b48d59fa07abbfe9060c409087c",
+          "currency1": "0xd6b7e188782b7694f276408dfbe4b5d8d3354666",
+          "hooks": "0xd4f0a0a87b386aa3aa05fea2823cc99234084807",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 5000,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3",
+          "hooks": "0x32c59d556b16db81dfc32525efb3cb257f7e493d",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a00c2"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xca891a9fb2807028b68a2c853fc796c812aab6c9",
+          "hooks": "0x11243a9bc8a5f3780ee8eccbee07f36e08392147",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 8388608,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000003c0cc1"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0x61a10e8556bed032ea176330e7f17d6a12a10000",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 7,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0x6adc560af85377f9a73d17c658d798c9b39186e8",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 100,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000100c3"
+        },
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 335,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000640000"
+        },
+        {
+          "currency0": "0x55d398326f99059ff775485246999027b3197955",
+          "currency1": "0xca18ff41e63539e67ace684e90e36d04dcf74e72",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x167b8ae379c597ee06413c44b49c241b454b071b",
+          "currency1": "0x9678e42cebeb63f23197d726b29b1cb20d0064e5",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 670,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000010000"
+        },
+        {
+          "currency0": "0x5506599c722389a60580b5213ea1da60d64754a1",
+          "currency1": "0x55d398326f99059ff775485246999027b3197955",
+          "hooks": "0xb0baa371b899950b4ef6a27c21baf5ef7c434d0f",
+          "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+          "fee": 67,
+          "parameters": "0x00000000000000000000000000000000000000000000000000000000000a0045"
+        }
+      ],
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "Uniswap V4",
+      "type": "v4",
+      "id": "bsc-uniswap-v4",
+      "factory": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "router": "0xdc264714f68d84cf29bc605589405e78bdbe7c9f",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://developers.uniswap.org/deployments.json",
+      "quoter": "0x95c086d7fe28add842ee220fef225a777474d781",
+      "permit2": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "Uniswap V3",
+      "type": "v3",
+      "router": "0xb971ef87ede563556b2ed4b1c0b0019111dd85d2",
+      "factory": "0xdb1d10011ad0ff90774d0c6bb92e5c5c8b4461f7",
+      "kind": 2,
+      "quoter": "0x78d78e420da98ad378d7799be8f4af69033eb077",
+      "reference": "https://developers.uniswap.org/deployments.json"
+    },
+    {
+      "name": "Flap.sh",
+      "type": "flap",
+      "id": "bsc-flapsh",
+      "factory": "0xe2ce6ab80874fa9fa2aae65d277dd6b8e65c9de0",
+      "router": "0xe2ce6ab80874fa9fa2aae65d277dd6b8e65c9de0",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://docs.flap.sh/flap/developers/wallet-and-terminal-and-bot-developers/trade-tokens",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "Topaz Slipstream",
+      "type": "slipstream",
+      "router": "0x9b63ca87919617d042a89663492db3c8686e0cae",
+      "factory": "0x73dc984d9490286e735548f61dfccec67af82ed9",
+      "kind": 4,
+      "quoter": "0x7ccb89bb9bdef68688f39a2c22d249fd1d9759f1",
+      "reference": "https://www.topazdex.com/docs/contracts"
+    },
+    {
+      "name": "Fstswap",
+      "type": "v2-guard",
+      "id": "bsc-fstswap",
+      "factory": "0x9a272d734c5a0d7d84e0a892e891a553e8066dce",
+      "router": "0x1b6c9c20693afde803b27f8782156c0f892abc2d",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://bscscan.com/address/0x1b6c9c20693afde803b27f8782156c0f892abc2d#code",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "PancakeSwap V1",
+      "type": "v2",
+      "kind": 1,
+      "router": "0x05ff2b0db69458a0750badebc4f9e13add608c7f",
+      "factory": "0xbcfccbde45ce874adcb698cc183debcf17952812",
+      "reference": "https://bscscan.com/address/0x05ff2b0db69458a0750badebc4f9e13add608c7f#code"
+    },
+    {
+      "name": "FourMeme V2",
+      "type": "fourmeme",
+      "id": "bsc-fourmeme-v2",
+      "factory": "0x5c952063c7fc8610ffdb798152d69f0b9550762b",
+      "router": "0x5c952063c7fc8610ffdb798152d69f0b9550762b",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://github.com/four-meme-community/fourmeme-docs/blob/main/docs/trade-guide.md",
+      "quoter": "0xf251f83e40a78868fcfa3fa4599dad6494e46034",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "Thena V3",
+      "type": "algebra-integral",
+      "id": "bsc-thena-v3",
+      "factory": "0x30055f87716d3dfd0e5198c27024481099fb4a98",
+      "router": "0xb85fdbb78a735584592df49ed7cd061b01a2e6b7",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://www.fairyproof.com/doc/Launchpad_audit_report.pdf",
+      "quoter": "",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "Biswap",
+      "type": "v2",
+      "router": "0x3a6d8ca21d1cf76f653a67577fa0d27453350dd8",
+      "factory": "0x858e3312ed3a876947ea49d572a7c42de08af7ee",
+      "kind": 1,
+      "reference": "https://bscscan.com/address/0x3a6d8ca21d1cf76f653a67577fa0d27453350dd8#code"
+    },
+    {
+      "name": "Nomiswap V3 (DEXTools label)",
+      "type": "v2-guard",
+      "id": "bsc-nomiswap-v3",
+      "factory": "0xc6b7ee49d386bae4fd501f2d2f8d18828f1f6285",
+      "router": "0x4ec3432d9443f05022e2ff4e54fc7514be2359e0",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://www.npmjs.com/package/@nominex/nomiswap-sdk",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "ApeSwap",
+      "type": "v2",
+      "router": "0xc0788a3ad43d79aa53b09c2eacc313a787d1d607",
+      "factory": "0x0841bd0b734e4f5853f0dd8d7ea041c241fb0da6",
+      "kind": 1,
+      "reference": "https://bscscan.com/address/0xc0788a3ad43d79aa53b09c2eacc313a787d1d607#code"
+    },
+    {
+      "name": "Uniswap V2",
+      "type": "v2",
+      "router": "0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24",
+      "factory": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
+      "kind": 1,
+      "reference": "https://bscscan.com/address/0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24#code"
+    },
+    {
+      "name": "SquadSwap V3",
+      "type": "v3-guard",
+      "id": "bsc-squadswap-v3",
+      "factory": "0x10d8612d9d8269e322ab551c18a307cb4d6bc07b",
+      "router": "0x56956af389c6bc07f4c57837b49dd03b4238ef70",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://docs.squadswap.com/platform/developers/smart-contracts/bsc-contracts",
+      "quoter": "0xaf78c3c4100070337dba8c79065339cfb77cfe7f",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "Nomiswap",
+      "type": "v2",
+      "router": "0xd654953d746f0b114d1f85332dc43446ac79413d",
+      "factory": "0xd6715a8be3944ec72738f0bfdc739d48c3c29349",
+      "kind": 1,
+      "reference": "https://bscscan.com/address/0xd654953d746f0b114d1f85332dc43446ac79413d#code"
+    },
+    {
+      "name": "Thena V2",
+      "type": "algebra",
+      "id": "bsc-thena-v2",
+      "factory": "0x306f06c147f064a010530292a1eb6737c3e378e4",
+      "router": "0x327dd3208f0bcf590a66110acb6e5e6941a4efa0",
+      "enabled": false,
+      "adapterPending": true,
+      "statusReason": "Execution adapter deployment and endpoint checks required.",
+      "reference": "https://www.npmjs.com/package/thena-sdk-core",
+      "quoter": "0xea68020d6a9532eec42d4db0f92b83580c39b2ca",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01"
+    },
+    {
+      "name": "PancakeSwap Infinity Bin",
+      "type": "infinity-bin",
+      "router": "0xd9c500dff816a1da21a48a732d3498bf09dc9aeb",
+      "factory": "0xc697d2898e0d09264376196696c51d7abbbaa4a9",
+      "quoter": "0xc631f4b0fc2dd68ad45f74b2942628db117dd359",
+      "permit2": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      "reference": "https://www.npmjs.com/package/@pancakeswap/infinity-sdk",
+      "poolKeys": [
+        {
+          "currency0": "0x0000000000000000000000000000000000000000",
+          "currency1": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+          "hooks": "0x0000000000000000000000000000000000000000",
+          "poolManager": "0xc697d2898e0d09264376196696c51d7abbbaa4a9",
+          "fee": 335,
+          "parameters": "0x0000000000000000000000000000000000000000000000000000000000310000"
+        }
+      ],
+      "id": "bsc-pancakeswap-infinity-bin",
+      "executionTested": true,
+      "executionTest": "Isolated BSC fork: 2026-11-01",
+      "adapterPending": true,
+      "enabled": false,
+      "statusReason": "Execution adapter deployment and endpoint checks required."
+    }
+  ],
+  "sonic": [
+    {
+      "id": "sonic-shadow-v3",
+      "name": "Shadow Exchange V3",
+      "type": "sonic-cl",
+      "factory": "0xcd2d0637c94fe77c2896bbcbb174ceffb08de6d7",
+      "router": "0xcd2d0637c94fe77c2896bbcbb174ceffb08de6d7",
+      "adapterArtifact": "CookSonicDexAdapter.json",
+      "reference": "https://docs.shadow.so/pages/contract-addresses",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-solidly",
+      "name": "Solidly",
+      "type": "sonic-cl",
+      "factory": "0x777faca731b17e8847ebf175c94dbe9d81a8f630",
+      "router": "0x777faca731b17e8847ebf175c94dbe9d81a8f630",
+      "adapterArtifact": "CookSonicDexAdapter.json",
+      "reference": "https://docs.solidly.com/resources/contract-addresses.html",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-swapx-v3",
+      "name": "SwapX V3",
+      "type": "algebra",
+      "factory": "0x8121a3f8c4176e9765deea0b95fa2bdfd3016794",
+      "router": "0xe6e9f79e551dd3faef8abe035896fc65a9eeb26c",
+      "quoter": "0x05270FBbB6db1d8da76bBF70509eFa57971a7Ae5",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "reference": "https://docs.algebra.finance/algebra-integral-documentation/overview-faq/partners/integral-1.0/swapx",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-wagmi",
+      "name": "Wagmi",
+      "type": "v3",
+      "factory": "0x56cfc796bc88c9c7e1b38c2b0af9b7120b079aef",
+      "router": "0x1ac569879ef7eacb17cc373ef801cdce4accded5",
+      "quoter": "0xDb51CffFf3B989d0cB6b58AbF173371b6F2d0D24",
+      "reference": "https://docs.wagmi.com/wagmi/contracts"
+    },
+    {
+      "id": "sonic-beets",
+      "name": "Beets",
+      "type": "beets-v2",
+      "factory": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "router": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "adapterArtifact": "CookSonicDexAdapter.json",
+      "reference": "https://docs.beets.fi/technicals/deployments",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-equalizer",
+      "name": "Equalizer Sonic",
+      "type": "solidly",
+      "factory": "0xddd9845ba0d8f38d3045f804f67a1a8b9a528fcc",
+      "router": "0x7635cd591cfe965be8bec60da6ea69b6dcd27e4b",
+      "routeFields": 3
+    },
+    {
+      "id": "sonic-shadow-v2",
+      "name": "Shadow Exchange V2",
+      "type": "solidly",
+      "factory": "0x2da25e7446a70d7be65fd4c053948becaa6374c8",
+      "router": "0x1d368773735ee1e678950b7a97bca2cafb330cdc",
+      "routeFields": 3,
+      "reference": "https://docs.shadow.so/pages/contract-addresses"
+    },
+    {
+      "id": "sonic-metropolis-v2",
+      "name": "Metropolis V2",
+      "type": "v2-guard",
+      "factory": "0x1570300e9cfec66c9fb0c8bc14366c86eb170ad0",
+      "router": "0x95a7e403d7cf20f675ff9273d66e94d35ba49fa3",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "reference": "https://docs.metropolis.exchange/general-information/or-smart-contracts",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-spooky-v3",
+      "name": "SpookySwap V3",
+      "type": "v3",
+      "factory": "0x3d91b700252e0e3ee7805d12e048a988ab69c8ad",
+      "router": "0x0c2bc01d435cfeb2dc6ad7cec0e473e2dbabdd87",
+      "quoter": "0x3F2026Cae76b987C4002e62B9dF70988b4388234",
+      "reference": "https://docs.spooky.fi/resources/contracts/sonic-mainnet"
+    },
+    {
+      "id": "sonic-spooky-v2",
+      "name": "Spookyswap",
+      "type": "v2-guard",
+      "factory": "0xee4bc42157cf65291ba2fe839ae127e3cc76f741",
+      "router": "0xa6ad18c2ac47803e193f75c3677b14bf19b94883",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "reference": "https://docs.spooky.fi/resources/contracts/sonic-mainnet",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-swapx-v2",
+      "name": "SwapX",
+      "type": "swapx-basic",
+      "factory": "0x05c1be79d3ac21cc4b727eed58c9b2ff757f5663",
+      "router": "0x05c1be79d3ac21cc4b727eed58c9b2ff757f5663",
+      "reference": "https://github.com/SwapX-Exchange/contracts-rb",
+      "adapterArtifact": "CookSonicDexAdapter.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-silver",
+      "name": "SilverSwap",
+      "type": "algebra",
+      "factory": "0xb860200bd68dc39ceafd6ebb82883f189f4cda76",
+      "router": "0x2e6b9c8d4a0972f87f21437a3ac7e4a1810f5438",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "reference": "https://docs.algebra.finance/algebra-integral-documentation/overview-faq/partners/integral-1.0/silverswap-sonic",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "sonic-mdex",
+      "name": "MDEX",
+      "type": "mdex-pair",
+      "factory": "0x475f2ddfa1a5da19f4a3f282f1305f285e742c45",
+      "router": "0x475f2ddfa1a5da19f4a3f282f1305f285e742c45",
+      "adapterArtifact": "CookSonicDexAdapter.json",
+      "reference": "https://www.dextools.io/app/sonic/pairs/MDEX",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Sonic native buy/sell simulation. Deploy this adapter in MetaMask."
+    }
+  ],
+  "arc": [
+    {
+      "name": "Uniswap V2",
+      "type": "v2",
+      "factory": "0x89e5DB8B5aA49aA85AC63f691524311AEB649eba",
+      "router": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+      "reference": "https://developers.uniswap.org/deployments",
+      "feeTiers": [
+        100,
+        500,
+        3000,
+        10000
+      ]
+    },
+    {
+      "name": "Uniswap V3",
+      "type": "v3",
+      "factory": "0xf0db7b58379503491d857dB50AC9ece64c653918",
+      "router": "0x53BF6B0684Ec7eF91e1387Da3D1a1769bC5A6F77",
+      "quoter": "0x7DfD4F31be6814D2906BDE155c3e1B146EAc1468",
+      "reference": "https://developers.uniswap.org/deployments",
+      "feeTiers": [
+        100,
+        500,
+        3000,
+        10000
+      ]
+    },
+    {
+      "name": "Synthra V3 legacy",
+      "type": "v3",
+      "factory": "0x6307fc239C7964942c1BfFE51930E55606619c74",
+      "router": "0xa50eDe66a573eE5bB37E28AF5789B76aE5FEb828",
+      "quoter": "0x9c179A7335B3fc841F59Aa6a62daf6d5c61b65D7",
+      "reference": "https://docs.synthra.org/docs/contract-addresses",
+      "feeTiers": [
+        100,
+        500,
+        3000,
+        10000
+      ]
+    },
+    {
+      "name": "Synthra V3.1",
+      "type": "v3",
+      "factory": "0x84169F9aDF4F5F0e483BfC350498a85b1d7eC638",
+      "router": "0x0abd8A8F8c6188C55f7e817273FCb7d9c3699962",
+      "quoter": "0x849557f9b979013Fd31C0C61e3d1edAa7Ea59a8B",
+      "reference": "https://docs.synthra.org/docs/contract-addresses",
+      "feeTiers": [
+        100,
+        500,
+        3000,
+        10000
+      ]
+    },
+    {
+      "id": "arc-uniswap-v4",
+      "name": "Uniswap V4 + Argus V4 / V8",
+      "type": "v4",
+      "router": "0x8702463e73f74d0b6765aBceb314Ef07aCb92650",
+      "factory": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+      "quoter": "0x8Dc178eFB8111BB0973Dd9d722ebeFF267c98F94",
+      "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+      "reference": "https://developers.uniswap.org/deployments",
+      "poolKeys": [],
+      "executionTested": true,
+      "adapterPending": true,
+      "statusReason": "Deploy the tested Arc adapter in MetaMask. Covers standard Uniswap V4 pools and verified Argus hooked pools; native USDC is used as ERC20 with 6 decimals."
+    }
+  ],
+  "robinhood": [
+    {
+      "name": "Uniswap V2",
+      "type": "v2",
+      "factory": "0x8bcEaA40B9AcdfAedF85AdF4FF01F5Ad6517937f",
+      "router": "0x89e5DB8B5aA49aA85AC63f691524311AEB649eba",
+      "reference": "https://developers.uniswap.org/deployments",
+      "kind": 1
+    },
+    {
+      "name": "Uniswap V3",
+      "type": "v3",
+      "factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+      "router": "0xCaf681a66D020601342297493863E78C959E5cb2",
+      "quoter": "0x33e885eD0Ec9bF04EcfB19341582aADCb4c8A9E7",
+      "reference": "https://developers.uniswap.org/deployments",
+      "feeTiers": [
+        100,
+        500,
+        1000,
+        3000,
+        10000
+      ],
+      "kind": 2
+    },
+    {
+      "name": "Synthra V3 legacy",
+      "type": "v3",
+      "factory": "0x6307fc239C7964942c1BfFE51930E55606619c74",
+      "router": "0xa50eDe66a573eE5bB37E28AF5789B76aE5FEb828",
+      "quoter": "0x9c179A7335B3fc841F59Aa6a62daf6d5c61b65D7",
+      "reference": "https://docs.synthra.org/docs/contract-addresses",
+      "feeTiers": [
+        100,
+        500,
+        1000,
+        3000,
+        10000
+      ],
+      "kind": 2
+    },
+    {
+      "name": "Synthra V3.1",
+      "type": "v3",
+      "factory": "0x8F419898DA502d3F49eF379775507210de2BfE3A",
+      "router": "0xfe5b981813c0dAC5a935E3fb9616e32ed0a57877",
+      "quoter": "0x062e964FeDDd43725136e5d14cAD49cCE89940cF",
+      "reference": "https://docs.synthra.org/docs/contract-addresses",
+      "feeTiers": [
+        100,
+        500,
+        1000,
+        3000,
+        10000
+      ],
+      "kind": 2
+    },
+    {
+      "name": "SushiSwap V3",
+      "type": "v3",
+      "factory": "0xE51960f1B45f1C9FB6D166E6a884F866fC70433B",
+      "router": "0x1e406484F1F204b23cE84B9901C0171a738fd406",
+      "reference": "https://hood.dev/docs/chain",
+      "feeTiers": [
+        100,
+        500,
+        1000,
+        3000,
+        10000
+      ],
+      "kind": 2
+    },
+    {
+      "name": "UP V3",
+      "type": "slipstream",
+      "factory": "0x1ac9dB4a2608ba45D6127B1737949b51Bb54B7F3",
+      "router": "0xC062b870E813fcA720f1e002c234369Ab3aB9415",
+      "quoter": "0x03983AB2C057a2eac211ff01738a1e49ff325B49",
+      "reference": "https://www.up33.io/docs/security",
+      "kind": 4
+    },
+    {
+      "name": "UP V2",
+      "type": "solidly",
+      "kind": 3,
+      "routeFields": 4,
+      "factory": "0xFA5429AEBa338BEa2BFcc1b9a889862Ee395bc28",
+      "router": "0xf5198743240fAC98db71868F34c70139b1eb0474",
+      "reference": "https://www.up33.io/docs/security"
+    },
+    {
+      "name": "Ramses X V3",
+      "type": "slipstream",
+      "kind": 4,
+      "factory": "0xE0c4ceb92d08CA985bB70fe0a22fEb121A9854A8",
+      "router": "0xFCBBe2Af83F94e7E2a9C35a535B3A04719aFD2Ae",
+      "quoter": "0x4730e03EB4a58A5e20244062D5f9A99bCf5770a6",
+      "reference": "https://docs.ramses.exchange/pages/contract-addresses"
+    },
+    {
+      "name": "GIGA V3",
+      "type": "v3",
+      "factory": "0xEce6eCd61177336ea6Fb9b17937AC439D85EE20B",
+      "router": "0x56B2E2Ee0487223663B458Cf3492BCCbE04536f2",
+      "quoter": "0x78cD9561bd33e5A3Bdb6D4A92cE67CB535289655",
+      "reference": "https://docs.gigadex.fi/security/contracts",
+      "feeTiers": [
+        100,
+        500,
+        1000,
+        3000,
+        10000
+      ],
+      "kind": 2
+    },
+    {
+      "id": "robinhood-uniswap-v4",
+      "name": "Uniswap V4",
+      "type": "v4",
+      "router": "0x204FAca1764B154221e35c0d20aBb3c525710498",
+      "factory": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+      "quoter": "0x8Dc178eFB8111BB0973Dd9d722ebeFF267c98F94",
+      "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+      "reference": "https://developers.uniswap.org/deployments",
+      "poolKeys": [],
+      "adapterPending": true,
+      "executionTested": true,
+      "executionTest": "Live Robinhood eth_call: native buy and native sell; no broadcast",
+      "statusReason": "Deploy the tested Robinhood adapter in MetaMask."
+    },
+    {
+      "id": "robinhood-alandale-v3",
+      "name": "Alandale V3",
+      "type": "algebra",
+      "router": "0x8971d5A8F950F021e97583855925B021bfaE2b35",
+      "factory": "0x16494A80E08Bcb9285D87b67149d7b01774D82F8",
+      "quoter": "",
+      "reference": "https://alandale.gitbook.io/alandale/reference/contracts",
+      "adapterPending": true,
+      "executionTested": true,
+      "executionTest": "Live Robinhood eth_call: native buy and native sell; no broadcast",
+      "statusReason": "Deploy the tested Robinhood adapter in MetaMask."
+    },
+    {
+      "name": "Orvex V2",
+      "type": "solidly",
+      "kind": 3,
+      "routeFields": 3,
+      "router": "0x2a59ea2b54cca40cc2c891dc5e781c46e7233d55",
+      "factory": "0x5c98b2d892b37c9a1d3b69472bddc172a64cdc09",
+      "reference": "https://docs.orvex.fi/developer-resources/contract-addresses"
+    },
+    {
+      "name": "Alandale V2",
+      "type": "solidly",
+      "kind": 3,
+      "routeFields": 3,
+      "router": "0xb90b0e114a32a3da7b61d5eaae7d35af9b1b5582",
+      "factory": "0xe0799417eff30a12249b8c30941bc2d7c52a0339",
+      "reference": "https://alandale.gitbook.io/alandale/reference/contracts"
+    },
+    {
+      "id": "robinhood-launchpads-v4",
+      "name": "Pons V2 pools / Long.xyz / Bankr",
+      "type": "v4",
+      "router": "0x204FAca1764B154221e35c0d20aBb3c525710498",
+      "factory": "0x8366a39CC670B4001A1121B8F6A443A643e40951",
+      "quoter": "0x8Dc178eFB8111BB0973Dd9d722ebeFF267c98F94",
+      "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+      "reference": "https://docs.doppler.lol/",
+      "poolKeys": [],
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Deploy this Robinhood-only adapter. Includes verified dynamic V4 keys and Solady fixed Permit2 support."
+    },
+    {
+      "id": "robinhood-pons-v2",
+      "name": "Pons V2 bonding curves",
+      "type": "pons-v2",
+      "router": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
+      "factory": "0x7ed598bcef8bd9edd8c97a195c6d13f40801ec7e",
+      "quoter": "",
+      "reference": "https://docs.ponsfamily.com/v2",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Deploy for Pons before graduation. Enforces net minimum output, exact approvals and partial-fill refunds."
+    }
+  ],
+  "avalanche": [
+    {
+      "id": "avalanche-uniswap-v3",
+      "name": "Uniswap V3",
+      "type": "v3",
+      "factory": "0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad",
+      "router": "0xbb00ff08d01d300023c629e8ffffcb65a5a578ce",
+      "quoter": "0xbe0F5544EC67e9B3b2D979aaA43f18Fd87E6257F",
+      "reference": "https://developers.uniswap.org/deployments.json"
+    },
+    {
+      "id": "avalanche-traderjoe",
+      "name": "Trader Joe",
+      "type": "v2-guard",
+      "factory": "0x9ad6c38be94206ca50bb0d90783181662f0cfa10",
+      "router": "0x60ae616a2155ee3d9a68541ba4544862310933d4",
+      "reference": "https://developers.lfj.gg/deployment-addresses/avalanche",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-pangolin",
+      "name": "Pangolin",
+      "type": "v2-guard",
+      "factory": "0xefa94de7a4656d787667c749f7e1223d71e9fd88",
+      "router": "0xe54ca86531e17ef3616d22ca28b0d458b6c89106",
+      "reference": "https://github.com/pangolindex/exchange-contracts",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-lydia",
+      "name": "Lydia Finance",
+      "type": "v2-guard",
+      "factory": "0xe0c1bb6df4851feeedc3e14bd509feaf428f7655",
+      "router": "0xa52abe4676dbfd04df42ef7755f01a3c41f28d27",
+      "reference": "https://github.com/lydiafinance/lydia-farm",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-sushi-v2",
+      "name": "Sushiswap V2",
+      "type": "v2-guard",
+      "factory": "0xc35dadb65012ec5796536bd9864ed8773abc74c4",
+      "router": "0x1b02da8cb0d097eb8d57a175b88c7d8b47997506",
+      "reference": "https://github.com/sushiswap/v2-core",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-frax-v2",
+      "name": "Frax Finance V2",
+      "type": "v2-guard",
+      "factory": "0xf77ca9b635898980fb219b4f4605c50e4ba58aff",
+      "router": "0x5977b16aa9abc4d1281058c73b789c65bf9ab3d3",
+      "reference": "https://docs.frax.finance/fraxswap/fraxswap-contract-addresses",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-frax-v1",
+      "name": "Frax Finance",
+      "type": "v2-guard",
+      "factory": "0x5ca135cb8527d76e932f34b5145575f9d8cbe08e",
+      "router": "0xc2544a32872a91f4a553b404c6950e89de901fdb",
+      "reference": "https://docs.frax.finance/fraxswap/fraxswap-contract-addresses",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-lfj-22",
+      "name": "Trader Joe V2.2",
+      "type": "lfj-lb",
+      "factory": "0xb43120c4745967fa9b93e79c149e66b0f2d6fe0c",
+      "router": "0x18556da13313f3532c54711497a8fedac273220e",
+      "reference": "https://developers.lfj.gg/deployment-addresses/avalanche",
+      "adapterArtifact": "CookAvalancheDexAdapter.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-lfj-21",
+      "name": "Trader Joe V2.1",
+      "type": "lfj-lb",
+      "factory": "0x8e42f2f4101563bf679975178e880fd87d3efd4e",
+      "router": "0xb4315e873dbcf96ffd0acd8ea43f689d8c20fb30",
+      "reference": "https://developers.lfj.gg/deployment-addresses/avalanche",
+      "adapterArtifact": "CookAvalancheDexAdapter.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-dodo-private",
+      "name": "Dodo Private",
+      "type": "dodo-private",
+      "factory": "0xb7865a5cee051d35b09a48b624d7057d3362655a",
+      "router": "0xb7865a5cee051d35b09a48b624d7057d3362655a",
+      "reference": "https://docs.dodoex.io/en/developer/contracts/dodo-v1-v2/contracts-address/avalanche",
+      "adapterArtifact": "CookAvalancheDexAdapter.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-blackhole-basic",
+      "name": "Blackhole \u00b7 Basic",
+      "type": "blackhole-basic",
+      "factory": "0xfe926062fb99ca5653080d6c14fe945ad68c265c",
+      "router": "0x9eed160d7d8253dec1a2a512e504de5e7ff3c111",
+      "reference": "https://docs.blackhole.xyz/technical-amm-documentation",
+      "adapterArtifact": "CookAvalancheDexAdapter.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-blackhole-cl",
+      "name": "Blackhole \u00b7 Concentrated",
+      "type": "blackhole-cl",
+      "factory": "0x512eb749541b7cf294be882d636218c84a5e9e5f",
+      "router": "0xabfc48e8bed7b26762745f3139555f320119709d",
+      "reference": "https://docs.blackhole.xyz/technical-amm-documentation",
+      "adapterArtifact": "CookAvalancheDexAdapter.json",
+      "quoter": "0x3e182bcf14be6142b9217847ec1112e3c39eb689",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-swapsicle",
+      "name": "Swapsicle",
+      "type": "swapsicle-pair",
+      "factory": "0x9c60c867ce07a3c403e2598388673c10259ec768",
+      "router": "0x9c60c867ce07a3c403e2598388673c10259ec768",
+      "reference": "https://sourcify.dev/server/v2/contract/43114/0x9C60C867cE07a3c403E2598388673C10259EC768",
+      "adapterArtifact": "CookAvalancheDexAdapter.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested on Avalanche by native buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "avalanche-uniswap-v4",
+      "name": "Uniswap V4",
+      "type": "v4",
+      "factory": "0x06380c0e0912312b5150364b9dc4542ba0dbbc85",
+      "router": "0x661e93cca42afacb172121ef892830ca3b70f08d",
+      "quoter": "0xf27e532878b622d6b916f524e8711880107d4ef0",
+      "permit2": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      "reference": "https://developers.uniswap.org/deployments.json",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Uniswap V4 native buy/sell on Avalanche. Deploy this adapter in MetaMask."
+    }
+  ],
+  "optimism": [
+    {
+      "id": "optimism-uniswap-v3",
+      "name": "Uniswap V3",
+      "factory": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "type": "v3",
+      "router": "0x68b3465833fb72a70ecdf485e0e4c7bd8665fc45",
+      "quoter": "0x61ffe014ba17989e743c5f6cb21bf9697530b21e",
+      "feeTiers": [
+        100,
+        500,
+        3000,
+        10000
+      ],
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x1f98431c8ad98523631ae4a59f267346ea31f984?fields=abi,sources,compilation",
+      "executionTested": true
+    },
+    {
+      "id": "optimism-uniswap-v4",
+      "name": "Uniswap V4",
+      "factory": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "type": "v4",
+      "router": "0x851116d9223fabed8e56c0e6b8ad0c31d98b3507",
+      "quoter": "0xd673f731edfe5aaf1bda7fd43d13bbb5150b87ca",
+      "permit2": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      "adapterArtifact": "CookExternalDexAdapterV2.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x9a13f98cb987694c9f086b1f5eb990eea8264ec3?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-velodrome-v3",
+      "name": "Velodrome V3",
+      "factory": "0xcc0bddb707055e04e497ab22a59c2af4391cd12f",
+      "type": "op-cl",
+      "router": "0xcc0bddb707055e04e497ab22a59c2af4391cd12f",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xcc0bddb707055e04e497ab22a59c2af4391cd12f?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-velodrome-v2",
+      "name": "Velodrome V2",
+      "factory": "0xf1046053aa5682b4f9a81b5481394da16be5ff5a",
+      "type": "solidly",
+      "router": "0xa062ae8a9c5e11aaa026fc2670b0d65ccc8b2858",
+      "routeFields": 4,
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xf1046053aa5682b4f9a81b5481394da16be5ff5a?fields=abi,sources,compilation",
+      "executionTested": true
+    },
+    {
+      "id": "optimism-velodrome",
+      "name": "Velodrome",
+      "factory": "0x25cbddb98b35ab1ff77413456b31ec81a6b6b746",
+      "type": "solidly",
+      "router": "0xa132dab612db5cb9fc9ac426a0cc215a3423f9c9",
+      "routeFields": 3,
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x25cbddb98b35ab1ff77413456b31ec81a6b6b746?fields=abi,sources,compilation",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": false,
+      "statusReason": "Factory and router verified. No executable funded test route confirmed; kept disabled."
+    },
+    {
+      "id": "optimism-solidly-v3",
+      "name": "Solidly V3",
+      "factory": "0x70fe4a44ea505cfa3a57b95cf2862d4fd5f0f687",
+      "type": "op-cl",
+      "router": "0x70fe4a44ea505cfa3a57b95cf2862d4fd5f0f687",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x70fe4a44ea505cfa3a57b95cf2862d4fd5f0f687?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-beethoven-x",
+      "name": "Beethoven X",
+      "factory": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "type": "op-vault-v2",
+      "router": "0xba12222222228d8ba445958a75a0704d566bf2c8",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xba12222222228d8ba445958a75a0704d566bf2c8?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-uniswap-v2",
+      "name": "Uniswap V2",
+      "factory": "0x0c3c1c532f1e39edf36be9fe0be1410313e074bf",
+      "type": "v2",
+      "router": "0x4a7b5da61326a6379179b40d00f57e5bbdc962c2",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x0c3c1c532f1e39edf36be9fe0be1410313e074bf?fields=abi,sources,compilation",
+      "executionTested": true
+    },
+    {
+      "id": "optimism-curve",
+      "name": "Curve",
+      "factory": "0xc5cfada84e902ad92dd40194f0883ad49639b023",
+      "type": "op-curve",
+      "router": "0xc5cfada84e902ad92dd40194f0883ad49639b023",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xc5cfada84e902ad92dd40194f0883ad49639b023?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-sushiswap-v3",
+      "name": "Sushiswap V3",
+      "factory": "0x9c6522117e2ed1fe5bdb72bb0ed5e3f2bde7dbe0",
+      "type": "op-cl",
+      "router": "0x9c6522117e2ed1fe5bdb72bb0ed5e3f2bde7dbe0",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x9c6522117e2ed1fe5bdb72bb0ed5e3f2bde7dbe0?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-kyberswap-elastic-legacy",
+      "name": "KyberSwap Elastic Legacy",
+      "factory": "0x5f1dddbf348ac2fbe22a163e30f99f9ece3dd50a",
+      "type": "op-kyber-elastic",
+      "router": "0x5f1dddbf348ac2fbe22a163e30f99f9ece3dd50a",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x5f1dddbf348ac2fbe22a163e30f99f9ece3dd50a?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-sushi-trident",
+      "name": "Sushi Trident",
+      "factory": "0xcaabdd9cf4b61813d4a52f980d6bc1b713fe66f5",
+      "type": "op-trident",
+      "router": "0xcaabdd9cf4b61813d4a52f980d6bc1b713fe66f5",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xcaabdd9cf4b61813d4a52f980d6bc1b713fe66f5?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-zipswap",
+      "name": "ZipSwap",
+      "factory": "0x8bcedd62dd46f1a76f8a1633d4f5b76e0cda521e",
+      "type": "op-v2-pair",
+      "router": "0x8bcedd62dd46f1a76f8a1633d4f5b76e0cda521e",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x8bcedd62dd46f1a76f8a1633d4f5b76e0cda521e?fields=abi,sources,compilation",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-elk-finance",
+      "name": "Elk Finance",
+      "factory": "0xedfad3a0f42a8920b011bb0332ade632e552d846",
+      "type": "v2",
+      "router": "0xeade97afc8f79a8e5ba85d57c4a4e629b1160c6a",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xedfad3a0f42a8920b011bb0332ade632e552d846?fields=abi,sources,compilation",
+      "executionTested": true
+    },
+    {
+      "id": "optimism-squadswap",
+      "name": "SquadSwap",
+      "factory": "0xba34aa640b8be02a439221bcbea1f48c1035eef9",
+      "type": "op-v2-pair",
+      "router": "0xba34aa640b8be02a439221bcbea1f48c1035eef9",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xba34aa640b8be02a439221bcbea1f48c1035eef9?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-dodo-vendor-machine",
+      "name": "Dodo Vendor Machine",
+      "factory": "0x2b800dc6270726f7e2266ce8cd5a3f8436fe0b40",
+      "type": "op-dvm",
+      "router": "0x2b800dc6270726f7e2266ce8cd5a3f8436fe0b40",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x2b800dc6270726f7e2266ce8cd5a3f8436fe0b40?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-velodrome-v3-second-factory",
+      "name": "Velodrome V3 (second factory)",
+      "factory": "0x548118c7e0b865c2cfa94d15ec86b666468ac758",
+      "type": "op-cl",
+      "router": "0x548118c7e0b865c2cfa94d15ec86b666468ac758",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x548118c7e0b865c2cfa94d15ec86b666468ac758?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-swapsicle",
+      "name": "Swapsicle",
+      "factory": "0x2f0c7c98462651bb2102f6cd05acdad333e031b0",
+      "type": "op-v2-pair",
+      "router": "0x2f0c7c98462651bb2102f6cd05acdad333e031b0",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x2f0c7c98462651bb2102f6cd05acdad333e031b0?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-kyberswap-elastic",
+      "name": "KyberSwap Elastic",
+      "factory": "0xc7a590291e07b9fe9e64b86c58fd8fc764308c4a",
+      "type": "op-kyber-elastic",
+      "router": "0xc7a590291e07b9fe9e64b86c58fd8fc764308c4a",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xc7a590291e07b9fe9e64b86c58fd8fc764308c4a?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-curve-factory",
+      "name": "Curve Factory",
+      "factory": "0x2db0e83599a91b508ac268a6197b8b14f5e72840",
+      "type": "op-curve",
+      "router": "0x2db0e83599a91b508ac268a6197b8b14f5e72840",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x2db0e83599a91b508ac268a6197b8b14f5e72840?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-openxswap",
+      "name": "OpenXSwap",
+      "factory": "0xf3c7978ddd70b4158b53e897f980093183ca5c52",
+      "type": "v2",
+      "router": "0x744776f27080b584d447a780ba260c435f3ae7d5",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xf3c7978ddd70b4158b53e897f980093183ca5c52?fields=abi,sources,compilation",
+      "executionTested": true
+    },
+    {
+      "id": "optimism-squadswap-v3",
+      "name": "SquadSwap V3",
+      "factory": "0xa1288b64f2378276d0cc56f08397f70becf7c0ea",
+      "type": "op-cl",
+      "router": "0xa1288b64f2378276d0cc56f08397f70becf7c0ea",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0xa1288b64f2378276d0cc56f08397f70becf7c0ea?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    },
+    {
+      "id": "optimism-frax-finance",
+      "name": "Frax Finance",
+      "factory": "0x67a1412d2d6cbf211bb71f8e851b4393b491b10f",
+      "type": "v2",
+      "router": "0xb9a55f455e46e8d717eea5e47d2c449416a0437f",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x67a1412d2d6cbf211bb71f8e851b4393b491b10f?fields=abi,sources,compilation",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": false,
+      "statusReason": "Factory and router verified. No executable funded test route confirmed; kept disabled."
+    },
+    {
+      "id": "optimism-kyberswap-classic",
+      "name": "KyberSwap Classic",
+      "factory": "0x1c758af0688502e49140230f6b0ebd376d429be5",
+      "type": "op-kyber-classic",
+      "router": "0x1c758af0688502e49140230f6b0ebd376d429be5",
+      "adapterArtifact": "CookOptimismDexAdapter.json",
+      "reference": "https://sourcify.dev/server/v2/contract/10/0x1c758af0688502e49140230f6b0ebd376d429be5?fields=abi,sources,compilation",
+      "adapterPending": true,
+      "executionTested": true,
+      "statusReason": "Tested Optimism buy/sell simulation. Deploy this adapter in MetaMask."
+    }
+  ],
+  "shibarium": [
+    {
+      "id": "shibarium-shibaswap",
+      "chain": "shibarium",
+      "name": "ShibaSwap V1",
+      "type": "shibarium-v2",
+      "factory": "0xc2b4218f137e3a5a9b98ab3ae804108f0d312cbc",
+      "router": "0xef83bbb63e8a7442e3a4a5d28d9bbf32d7c813c8",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0xf010f12dcA0b96D2d6685bf4dB3dbB4Ad500B6Ad",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB",
+        "0x0726959d22361B79e4D50A5D157b044A83eC870d",
+        "0x495eea66B0f8b636D441dC6a98d8F5C3D455C4c0",
+        "0x65218A41Fb92637254B4f8c97448d3dF343A3064",
+        "0x71052BAe71C25C78E37fD12E5ff1101A71d9018F",
+        "0x15DD0588Dc6C75783B28905d416aE24fa234Fb60"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0xEF83bbB63E8A7442E3a4a5d28d9bBf32D7c813c8",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-chewyswap",
+      "chain": "shibarium",
+      "name": "ChewySwap",
+      "type": "shibarium-v2",
+      "factory": "0xededdbde5ffa62545edf97054edc11013ed72125",
+      "router": "0x2875f2d86d83635a859029872e745581530ceec7",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0x8Fbc5bFcA9a9368E829E35e0e2688a44c3F2543a",
+        "0x26cB8660EeFCB2F7652e7796ed713c9fB8373f8e",
+        "0xbE7eDd8C8991770348D94506FbbA7E3B44644419",
+        "0x1c69C69411479B95a81169bAa0C69d6d1C4B96D8",
+        "0x265f8A2C2B25cD7dE5d73f633CcBa68B1E95bce1",
+        "0xe6E116b413D92D99B0950563529EA38dcb735563",
+        "0x8deD008ABB59d99ec03cde65008f06D5247BDd45",
+        "0x9B805f3FacA05C505C84D82D46121A861587C37B",
+        "0xA373074Df19E233115E6A42FB761659DeE7a7686",
+        "0x047B0C62fEbCeafa0Ea05bBceccbF0d68c166183",
+        "0x2C4cF39F129F3eBC5162801e05F9a04b594b28e4",
+        "0x15DD0588Dc6C75783B28905d416aE24fa234Fb60",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB",
+        "0x2237cc56926709cd392061e4cC505841f7a321aB",
+        "0xF3990A79D343e97F02a48F876f21b544ee6A7a99",
+        "0x3358FCA51d7C0408750FBbE7777012E0b67C027F",
+        "0x91fbB2503AC69702061f1AC6885759Fc853e6EaE",
+        "0xD2e9e1a41E97912F3f966A3553E4C9Bb6861f0a6",
+        "0xee70777C4649B7937A86343F5a54718892572859",
+        "0xEC4b5f25A7Aa5E0Aae0E759C9770a3F6D5227309"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x2875F2D86d83635A859029872e745581530cEec7",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-leetswap-legacy-a2899c",
+      "chain": "shibarium",
+      "name": "LeetSwap \u00b7 legacy WBONE 0xa2899c",
+      "type": "shibarium-v2",
+      "factory": "0xd3ea3bc1f5a3f881bd6ce9761cba5a0833a5d737",
+      "router": "0x3613f73f2eaf7b359571f4c346e5c6d526e70ec1",
+      "nativeWrapped": "0xa2899c776baaf9925d432f83c950d5054a6cf59c",
+      "tokens": [
+        "0x0eD3632a342551044f4D6A2Af1Db4B17885e8636",
+        "0x58CdaaB6f1B6A4D7F02059d06A6a6F22cfb38dD2",
+        "0xd3Ea3BC1F5A3F881bD6cE9761cbA5A0833a5d737",
+        "0x2355e1b1b9040cC2e7664d1292D7F755a9592601",
+        "0x0568D7bF7e18E14354A80108f04286eD524934d3",
+        "0x83A5322521A0900F8C6dc65170eC666De2fC1f34",
+        "0x7Fcb986859C7BCd6A9c531ebb66aD1AB869702f3",
+        "0xb8C4cE359990FF3a8090234e003493a4875bD14D",
+        "0x8D943B1d5D6C54d3fb95997EcA8Ac8F8a35B41e7",
+        "0xCFaE253af8E40A3B48eDFc53c54A211fc6cC6931",
+        "0x92775Ce00c38E443Cd4988a0844090f846d6B449",
+        "0x3Df8414753433B009f464c2808E7514d72521BeF",
+        "0x4d06c9a8130aF40911ccc6C29b85F78EA40678b7",
+        "0x292212ff4ACe76D89f35A979b7279Bdb1F7dB079",
+        "0x12BF2B3Fc26ebFbB37192E35b79Fce145dED2E62",
+        "0xdF3c2c2fDE908a4e1d6A22E8A59222c05a4Db48b",
+        "0x2955C81FfECE040E0F46fe734fa3e7bBCCaBc897"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x3613F73F2eaf7B359571F4c346E5c6D526E70eC1",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-ricswap",
+      "chain": "shibarium",
+      "name": "RicSwap",
+      "type": "shibarium-v2",
+      "factory": "0xd8ffeecfde1698a70a26a094afbe917ba58e2f70",
+      "router": "0x652875c0f607cb392c0f9e5fb957a7055c2ded2e",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0x12C94d3A30daa09f81Ea6c037004E6e99A4A3dfc",
+        "0xE40545F5093556F260c0f2390E19314b6BC93EE5",
+        "0xB1a9586ed0144f6135fF8c4217240616656Fc075"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x652875c0F607CB392C0F9E5FB957A7055c2deD2e",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-ballexchange",
+      "chain": "shibarium",
+      "name": "Ball Exchange",
+      "type": "shibarium-v2",
+      "factory": "0x6d17c4d4524de46e33a09deb37ad6e7e87780137",
+      "router": "0x1bdeef3283547ffe86d3f8dd07504256ca9705b8",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0x9cA9687CFC3A28Bb01E6d5faE7fEf38D4039C786",
+        "0x4812C126438cb28717CC8951aFCEC63adB409558",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB",
+        "0x75bf6c010Ff232A1035668f0A83B10c68CFfFbDD",
+        "0xB6BAB8fd80683740484142e1Fdc360eE362f5c4D",
+        "0xD7e1889932f23008EcED0Ac91c81497528ADB125",
+        "0x28124B32886Ad61a364BCba42b1B1270fbbaBCeb",
+        "0x3751D1A5e0CdDD08BF91A8e115E44BA5359e52B1",
+        "0x3C7e2180B7976187EB0fc5d50A923fc6aBF65063",
+        "0xa50a5370f4799AA8Af72531bC400B87f6fC5b37a",
+        "0xE7c530BA2b0a3168ba6f6dDf5747B2bd49fEE71e",
+        "0x0FBfAA4d7EeD438996B6584083c356fE66fDe879",
+        "0x4839F07ce9B3D08dC7EFBa9D86Da8a964F208A2C",
+        "0x96565fd8E991B4aD3Cc57d1302548c7186927655",
+        "0x983D55a19EC257A8b1ea80e891510B78588Dc53A"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x1bdeef3283547ffe86d3f8dd07504256ca9705b8",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-chewyswap-legacy-26cb86",
+      "chain": "shibarium",
+      "name": "ChewySwap \u00b7 legacy WBONE 0x26cb86",
+      "type": "shibarium-v2",
+      "factory": "0xededdbde5ffa62545edf97054edc11013ed72125",
+      "router": "0xa4029b74fba366c926edfa7dd10b21c621170a4c",
+      "nativeWrapped": "0x26cb8660eefcb2f7652e7796ed713c9fb8373f8e",
+      "tokens": [
+        "0xbE7eDd8C8991770348D94506FbbA7E3B44644419",
+        "0x1c69C69411479B95a81169bAa0C69d6d1C4B96D8",
+        "0x265f8A2C2B25cD7dE5d73f633CcBa68B1E95bce1",
+        "0xe6E116b413D92D99B0950563529EA38dcb735563",
+        "0x8deD008ABB59d99ec03cde65008f06D5247BDd45",
+        "0x9B805f3FacA05C505C84D82D46121A861587C37B",
+        "0xA373074Df19E233115E6A42FB761659DeE7a7686",
+        "0x047B0C62fEbCeafa0Ea05bBceccbF0d68c166183",
+        "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "0x2C4cF39F129F3eBC5162801e05F9a04b594b28e4",
+        "0x8Fbc5bFcA9a9368E829E35e0e2688a44c3F2543a",
+        "0x15DD0588Dc6C75783B28905d416aE24fa234Fb60",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB",
+        "0x2237cc56926709cd392061e4cC505841f7a321aB",
+        "0xF3990A79D343e97F02a48F876f21b544ee6A7a99",
+        "0x3358FCA51d7C0408750FBbE7777012E0b67C027F",
+        "0x91fbB2503AC69702061f1AC6885759Fc853e6EaE",
+        "0xD2e9e1a41E97912F3f966A3553E4C9Bb6861f0a6",
+        "0xee70777C4649B7937A86343F5a54718892572859",
+        "0xEC4b5f25A7Aa5E0Aae0E759C9770a3F6D5227309"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0xa4029b74fba366c926edfa7dd10b21c621170a4c",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-dogswap-legacy-213c25",
+      "chain": "shibarium",
+      "name": "DogSwap \u00b7 legacy WBONE 0x213c25",
+      "type": "shibarium-v2",
+      "factory": "0xa780fcbff7c5232fdbef4fc67313becffdf64172",
+      "router": "0x52bfe8fe06c8197a8e3dcce57ce012e13a7315eb",
+      "nativeWrapped": "0x213c25900f365f1be338df478cd82bef7fd43f85",
+      "tokens": [
+        "0x49190572Fd3Afb6CdA10FE6F3e5457D0ddF225Bb",
+        "0x7509bDBf6824c0a0ca514C205410E23a648C264A",
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0x045CdC348092f46B04EAc91b97b3d60353C817cf",
+        "0xfF06939212f83763b3b2586401928FE9F34c24D8",
+        "0x965805De21f78823D7A54D9d28Ee56041b61aBBb",
+        "0xAd460780916D571D2f601E6CA63c583747B85fb5",
+        "0xCFDe4e2aDa140a36b1eF6cF9dCFf2276d811BCd2",
+        "0x056d2c51143bf4491272f01CE8169397890f6Dd5",
+        "0x6b6E7C5F93B974e8C8d8071B6A9737EEBF3c39cB",
+        "0x0d41Fd166a6DcC22917FA803C70afdb98d92016e",
+        "0x442ED5A1E34AEEe5aF714B6A4fb17037Be319db3",
+        "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "0xbceCb92f23C362b2F272CAFc9AabdC4DC6FCbb14",
+        "0x4B5b18B43F6e10A170B7b711312345c41D73509A",
+        "0x61CFA29261d8151D39244b8FfCf8DFd2f9DF3839",
+        "0xd68bE0109C915939B9a4031Bac8A75031B5CAc47",
+        "0xE7ab2a98d179D6f8e0d9a5fed1027a9378C6D10D"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x52bfe8fe06c8197a8e3dcce57ce012e13a7315eb",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-dalmatiandex",
+      "chain": "shibarium",
+      "name": "Dalmatian",
+      "type": "shibarium-v2",
+      "factory": "0x80108b858e04d5a35ef7da7a67cf45eed18abf27",
+      "router": "0x02430b4251463dd0bffe0d287e1a0ebc1ab70814",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0xcD99ea9574b07167Acd5f376f2a52DF0c09f5700",
+        "0x3eC440de85518fA270274bf6a5E84466E3090779",
+        "0xaCC9c8a6581be160c86f0Ea6D96EA45d875d0ef6",
+        "0xD7b9a20Bc60e024A0DEa3F31b7d0168ABb6d050e"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x02430b4251463dd0bffe0d287e1a0ebc1ab70814",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-punkswap-legacy-26cb86",
+      "chain": "shibarium",
+      "name": "PunkSwap \u00b7 legacy WBONE 0x26cb86",
+      "type": "shibarium-v2",
+      "factory": "0x5640113ea7f369e6dafbe54cbb1406e5bf153e90",
+      "router": "0xddeb23905f6987d5f786a93c00bbed3d97af1ccc",
+      "nativeWrapped": "0x26cb8660eefcb2f7652e7796ed713c9fb8373f8e",
+      "tokens": [
+        "0x7509bDBf6824c0a0ca514C205410E23a648C264A",
+        "0xDe3Ac6a0055ae2Ae8a7C50315f27Dac424CA4808",
+        "0xeB02E6CBb3A3A8c742E4a0D92dC1b4Dd4c32c27D",
+        "0xb91F72D2283A2Ec9725b72ffAEd80450CD454aF3",
+        "0xa1879Fb2B9D88886B9EF33C8703d4e754d0a4c40",
+        "0x46481ED0712983506dff3563EF56D280EB8aa334",
+        "0xC8aF8D84D7C6dC9306559537A55732ECaEa87E4F",
+        "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "0x11199AE1a79422F19aFF4b2592B0cC8ecF3C2a0A",
+        "0x7b63e6C96fa41C23B56E19c6dcb5068cd0bD08EC",
+        "0xBd405061F68486c7Bca3203Ab28A53e1b8A5B74F",
+        "0x14999594BBb18a9C623DE22a4d4565128F2aDF30",
+        "0x7Ba1dD676E8407B42c3F2721E9D27fA9274F8135",
+        "0x495eea66B0f8b636D441dC6a98d8F5C3D455C4c0",
+        "0x82D29EfF3f6F4B2E1458CA28Bb88661C6D9D75DC",
+        "0x1Bf3f5b633800E6047dEb14cF14C4b49118a3570",
+        "0x89dc93C6c12CaE47aCAf4aD9305d7A442C30dBB2",
+        "0xdDC2aC5E42Ea5fcad1D3D4a82f11d68aB838dA11",
+        "0xbb532c1e6B6279FE9b56b1469Be24B0D64a51490"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0xddeb23905f6987d5f786a93c00bbed3d97af1ccc",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-punkswap",
+      "chain": "shibarium",
+      "name": "PunkSwap",
+      "type": "shibarium-v2",
+      "factory": "0x5640113ea7f369e6dafbe54cbb1406e5bf153e90",
+      "router": "0x561ef19238646bbeb5f374e402892bfe5ead1567",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0xDe3Ac6a0055ae2Ae8a7C50315f27Dac424CA4808",
+        "0xeB02E6CBb3A3A8c742E4a0D92dC1b4Dd4c32c27D",
+        "0x26cB8660EeFCB2F7652e7796ed713c9fB8373f8e",
+        "0xb91F72D2283A2Ec9725b72ffAEd80450CD454aF3",
+        "0xa1879Fb2B9D88886B9EF33C8703d4e754d0a4c40",
+        "0x46481ED0712983506dff3563EF56D280EB8aa334",
+        "0x7509bDBf6824c0a0ca514C205410E23a648C264A",
+        "0xC8aF8D84D7C6dC9306559537A55732ECaEa87E4F",
+        "0x11199AE1a79422F19aFF4b2592B0cC8ecF3C2a0A",
+        "0x7b63e6C96fa41C23B56E19c6dcb5068cd0bD08EC",
+        "0xBd405061F68486c7Bca3203Ab28A53e1b8A5B74F",
+        "0x14999594BBb18a9C623DE22a4d4565128F2aDF30",
+        "0x7Ba1dD676E8407B42c3F2721E9D27fA9274F8135",
+        "0x495eea66B0f8b636D441dC6a98d8F5C3D455C4c0",
+        "0x82D29EfF3f6F4B2E1458CA28Bb88661C6D9D75DC",
+        "0x1Bf3f5b633800E6047dEb14cF14C4b49118a3570",
+        "0x89dc93C6c12CaE47aCAf4aD9305d7A442C30dBB2",
+        "0xdDC2aC5E42Ea5fcad1D3D4a82f11d68aB838dA11",
+        "0xbb532c1e6B6279FE9b56b1469Be24B0D64a51490"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x561ef19238646bbeb5f374e402892bfe5ead1567",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-shibbex-legacy-0ebb68",
+      "chain": "shibarium",
+      "name": "Shibex \u00b7 legacy WBONE 0x0ebb68",
+      "type": "shibarium-v2",
+      "factory": "0x6369e8dfad8db8378179d74c187f1d5dea47fa9f",
+      "router": "0x0a115001cddac5395028570542b8742a9db0809d",
+      "nativeWrapped": "0x0ebb68c9d101b8d445a652070775d962f68cbdd8",
+      "tokens": [
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0xCA4327736ad8c4DC2BE533F763D6E4eD6C48DF7a",
+        "0x3877A94a315Caf25606C21ac29F5945D20773977",
+        "0x213c25900f365F1BE338Df478CD82beF7Fd43F85",
+        "0xB0cb6dE25BFc5811E323DBF0495d9BA6A154f43a",
+        "0x06850ED893f7a4ff6A8D3A36eB7D05198d06Ba46",
+        "0xa6D86a2aaF477Ebe56B2c941417bfE17887C2923",
+        "0x8E9851cF4edd2Cf688Ef4964236087754621bF12",
+        "0x623eD9Ff524C7584aa704b416FBfe5C7a9A87226",
+        "0x4C1B3f430279D14cE6BEd1cDbfa2DE40F9183679",
+        "0xE4A08925B74F3D0cb8cBD77Ab456a2310b05193a",
+        "0xeEa0FA4D9838f9F5eFfBFF23f4FF978a246B4Ac2",
+        "0x3751D1A5e0CdDD08BF91A8e115E44BA5359e52B1",
+        "0x0eD3632a342551044f4D6A2Af1Db4B17885e8636",
+        "0x143511BBD4D633C7468a926A123D4AcdC34631Fd",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0x0a115001cddac5395028570542b8742a9db0809d",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-shibbex-legacy-213c25",
+      "chain": "shibarium",
+      "name": "Shibex \u00b7 legacy WBONE 0x213c25",
+      "type": "shibarium-v2",
+      "factory": "0x6369e8dfad8db8378179d74c187f1d5dea47fa9f",
+      "router": "0xfe525d777d81dd298c36e3a928d94e8f440bdb99",
+      "nativeWrapped": "0x213c25900f365f1be338df478cd82bef7fd43f85",
+      "tokens": [
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0xCA4327736ad8c4DC2BE533F763D6E4eD6C48DF7a",
+        "0x0ebB68c9D101b8d445A652070775D962f68CBDd8",
+        "0x3877A94a315Caf25606C21ac29F5945D20773977",
+        "0xB0cb6dE25BFc5811E323DBF0495d9BA6A154f43a",
+        "0x06850ED893f7a4ff6A8D3A36eB7D05198d06Ba46",
+        "0xa6D86a2aaF477Ebe56B2c941417bfE17887C2923",
+        "0x8E9851cF4edd2Cf688Ef4964236087754621bF12",
+        "0x623eD9Ff524C7584aa704b416FBfe5C7a9A87226",
+        "0x4C1B3f430279D14cE6BEd1cDbfa2DE40F9183679",
+        "0xE4A08925B74F3D0cb8cBD77Ab456a2310b05193a",
+        "0xeEa0FA4D9838f9F5eFfBFF23f4FF978a246B4Ac2",
+        "0x3751D1A5e0CdDD08BF91A8e115E44BA5359e52B1",
+        "0x0eD3632a342551044f4D6A2Af1Db4B17885e8636",
+        "0x143511BBD4D633C7468a926A123D4AcdC34631Fd",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0xfe525d777d81dd298c36e3a928d94e8f440bdb99",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-woof-legacy-1b2f36",
+      "chain": "shibarium",
+      "name": "Woof Finance \u00b7 legacy WBONE 0x1b2f36",
+      "type": "shibarium-v2",
+      "factory": "0x42d6041342021bc317796c6a0f10ce39346e9167",
+      "router": "0xda43fbb6804d241a075fd4a089d98641b3bed5da",
+      "nativeWrapped": "0x1b2f364032f12bd8a4c89e672e6272de03ae2680",
+      "tokens": [
+        "0x4Db2C72b5b78B64E7783DcdFF7016031b19be32B",
+        "0x985BeFf04abCE118F0507A78478a3210eb247bBD",
+        "0xe4139b95d268d81Cec6121EE7B4D2B30509C6323",
+        "0x2484AE27249016fD22aC47eac661E98363fcb712",
+        "0x0256A1e0534D8bE2203E93f4BdA6227E463D1cbE",
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0xE1F0c12c89f783Bbd6651FD7041C4F81a5166166",
+        "0xc8d55Ba89a98191D512e5860C829ECaa0831a45b",
+        "0xa24604f37Ec4c2DCE30999d86c17720f65598877",
+        "0xb6DA1C15908a10EB2F76ff111B2DDD4BD9247910",
+        "0x8Ed45e03Bd5616d99c89901ebC8Fb51fF68b7d02",
+        "0x8469f56E4c00D5A649a413A67983f66E9721E9eB",
+        "0x51079262861Adc9019Ad9C43D7273A6858DDd52A",
+        "0x7236681A0A9b276c1556dCbB2630fDC3284D0244",
+        "0x572B9866cACFa405E24C8622E2E0930cD1843f46",
+        "0x01bCB68275B4Bb1DE98B17c3E5653A6A5d168EdE"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://shibariumscan.io/address/0xda43fbb6804d241a075fd4a089d98641b3bed5da",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-woofswap-v1",
+      "chain": "shibarium",
+      "name": "WoofSwap V1",
+      "type": "shibarium-solidly",
+      "factory": "0xb9fbdfa27b7ba8bb2d4bb4ab399e4c55f0f7f83a",
+      "router": "0x96b16abd53bfd765f4cd118590c1d0be8b57de24",
+      "nativeWrapped": "0x839fdb6cc98342b428e074c1573adf6d48ca3bfd",
+      "tokens": [
+        "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+        "0x3a431896634B04aB7363a97Ed2cbCd88ec75c38a",
+        "0xC9492fb618f44247458d87AA262a205754216d0C",
+        "0xD5A60d69f5Ef927aBd0086961930A861009131bA",
+        "0x6C94453a240DEA13B892E14DED904C7BCc8b01Fc",
+        "0x5be393008f1C3D6F4e57F932850Ce2a51f839f4C",
+        "0x066c2fFfd508C649fc686ace79b44CFf2d5A0A9C",
+        "0x8D174bE33F800DB48Eb1B3107C21A490F290Af37",
+        "0x4dDB5474F6aA03578847D60E73152Efe75bbD838",
+        "0xD0daa7B6ff1B40d3cc6F0B2Cf7E85cB993D1c834",
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0x5e1AeE526d1Aa049B4d95E5B68aE7bb556e2D799",
+        "0xe9Cb2D7ADC24Fc59FE00D6C0A0669BDF16805Fe0",
+        "0xeCe898EdCc0AF91430603175F945D8de75291c70",
+        "0x61CFA29261d8151D39244b8FfCf8DFd2f9DF3839",
+        "0x8f4b11d923BbAA6206f3Dd3ff84e8e31bafB49b7",
+        "0x2c0c1C19371A64c8A5A887378D719b4bD6438164",
+        "0x2d2c25f075e403662F18444A8a2b9F85abd6D69A"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://woofswap.gitbook.io/woofswap/info/contract/dex-contract",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-woofswap-pro",
+      "chain": "shibarium",
+      "name": "WoofSwap Pro",
+      "type": "shibarium-v2",
+      "factory": "0x5c6c40cae6f57b782d8ff445258989aac73d5074",
+      "router": "0xa1fcdc3707e6c0ad617d440560818793994a294f",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0xD0daa7B6ff1B40d3cc6F0B2Cf7E85cB993D1c834",
+        "0x5BBDB90dAFc39ac324148075cc73A02355Ccf3C0",
+        "0x495eea66B0f8b636D441dC6a98d8F5C3D455C4c0",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB",
+        "0x3751D1A5e0CdDD08BF91A8e115E44BA5359e52B1",
+        "0xC9492fb618f44247458d87AA262a205754216d0C",
+        "0x3a431896634B04aB7363a97Ed2cbCd88ec75c38a",
+        "0x94215462CE26bD6054bad8de97bCB8233317c3aC",
+        "0x2761723006d3Eb0d90B19B75654DbE543dcd974f",
+        "0xe10EeeE98F64bFc3BB308A724Df7f22717DFa7Cb",
+        "0xBec13119940E93130331115d903832a0B197d23f",
+        "0x839FdB6cc98342B428E074C1573ADF6D48CA3bFd",
+        "0xD757f22FD4790a2b32C0E33DF99cB84dF0286643",
+        "0x65CD53EB735B48111d52D5C06651662ddC6e7444",
+        "0x0b4FD6288b6d32171CC515bfFC9340026F56A358"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://woofswap.gitbook.io/woofswap/info/contract/dex-contract",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-shibaswap-v2",
+      "chain": "shibarium",
+      "name": "ShibaSwap V2 \u00b7 concentrated liquidity",
+      "type": "shibarium-v3",
+      "factory": "0x2996b636663ddebae28742368ed47b57539c9600",
+      "router": "0xd0d020fd91ab1ab2cbbdbfbde2fd9c5e4d5896b8",
+      "quoter": "0x9dab43e3dbef5241f491818077e12e21b02d7035",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "feeTiers": [
+        100,
+        500,
+        3000,
+        10000
+      ],
+      "tokens": [
+        "0xf010f12dca0b96d2d6685bf4db3dbb4ad500b6ad",
+        "0xab082b8ad96c7f47ed70ed971ce2116469954cfb",
+        "0x495eea66b0f8b636d441dc6a98d8f5c3d455c4c0",
+        "0x506d8d2d9c715eb34f514cc3ef48c7abd19e2bc7"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "reference": "https://docs.shib.io/shibaswap/shibaswap-v2/deployed-addresses",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-bonedex-legacy-831f13",
+      "chain": "shibarium",
+      "name": "bonedex \u00b7 legacy WBONE 0x831f13",
+      "type": "shibarium-v2",
+      "factory": "0x907599886debf90ccb1e9b446b31d52bdd25926d",
+      "router": "0xd3ec82b248143c29848cb4b72e1ff9087885091c",
+      "nativeWrapped": "0x831f13bd4bd95ac83b3faf94c681acbf097c6115",
+      "tokens": [
+        "0x0A2De000035a4052bf56d4f9A192F48f2f3C65cC",
+        "0x0f9D5ba299266f33613A3d86Bd477686023d8e89",
+        "0x30750665E3E679481aC8EdFf804CbD00c673EA05",
+        "0xeD311071966d1AF4DEc1bE889C297536Cb44aFb7"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "reference": "https://shibariumscan.io/address/0xD3EC82b248143C29848Cb4b72e1ff9087885091c",
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-marswap-v2-legacy-6c19a3",
+      "chain": "shibarium",
+      "name": "MARSWAP V2 \u00b7 legacy WBONE 0x6c19a3",
+      "type": "shibarium-v2",
+      "factory": "0xbe0223f65813c7c82e195b48f8aaaacb304fbae7",
+      "router": "0xee42fe6d6be1ef43701ddabc417ad22d82c5ecc3",
+      "nativeWrapped": "0x6c19a35875217b134e963ca9e61b005b855cad21",
+      "tokens": [
+        "0x672D15683fFd50cD55D5461626a1d046bDBf1D54",
+        "0x72F5085ff7B6E24280DC8edFb6d40Eb517CD033F",
+        "0x4e390823b69bd6e2C4cd34cF08b608cB4941A846",
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0x5B929b1b07fd97Ceb34eBC4B187ad94D8f5285A2",
+        "0xeC2f04e6Eb8DcC7e75e08627572C2035253B9563",
+        "0xF2A8a4Cee942Bfd49CaA9AF5aa4F4b5Ea0b94905",
+        "0x6e6557e1d2bA85A88213BFAdd8d131345a19AE93",
+        "0x24e44f480EeBFa4f43bf72351b7B741498365E54",
+        "0x2761723006d3Eb0d90B19B75654DbE543dcd974f",
+        "0xC76F4c819D820369Fb2d7C1531aB3Bb18e6fE8d8",
+        "0x0f60E0EbD70a16909F6813dF6887665e9C7DF9C4",
+        "0x6d330d3Db09F71063c6f53DF748d2F425237244C",
+        "0xe9Cb2D7ADC24Fc59FE00D6C0A0669BDF16805Fe0",
+        "0x804162BF3dE8C37f57e532F5CDcdD7A3Ce12a068",
+        "0x6D05e54068ad0d44D09f0D90E7D9970BD070FF0a",
+        "0x25F6B8C0c8a4CA8fb9a23771F3BFa84481Ad5617"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "reference": "https://shibariumscan.io/address/0xeE42fe6d6Be1eF43701DDAbc417AD22d82C5ecC3",
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-marswap-solidly",
+      "chain": "shibarium",
+      "name": "MARSWAP V2 \u00b7 second factory",
+      "type": "shibarium-v2",
+      "factory": "0xd871a3f5d3bb9c00ddb0cc772690351b9712968d",
+      "router": "0xf3b3cdfb3c057bc2cb6fd949851ae9c9af65c828",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0xABbAF2746C46f8F269e0a252285ABE9d8D8CDf63",
+        "0xaB082b8ad96c7f47ED70ED971Ce2116469954cFB",
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0x08E9BDfEe9C47672e3D95Da6195ec9F139922543",
+        "0x495eea66B0f8b636D441dC6a98d8F5C3D455C4c0",
+        "0x65218A41Fb92637254B4f8c97448d3dF343A3064",
+        "0x2056B67BCB103f669138b8fA4eBcfB888A799E5e",
+        "0x24e903c9D312B71AD24322a04Ba99515eb444008",
+        "0xC3C4D29Dd2fe83CAFb9AAb391a2de177aF76a63C",
+        "0xEbf912cd618B084beA51fc43Eabbcca15d79e662",
+        "0x7E315C269F7849F80824755A666DC6fb4Ba8BEe1",
+        "0x79d4e4302BfF9A518431387e2f3623432139e052",
+        "0x62A05e4532b15f48dfcdAe8579B6d2767d952E1F",
+        "0x0d687558F4d2e47cD5ea7eb257ac279930780338",
+        "0x927ACA5f914B22467AC7d528B076805f6962182D",
+        "0x3a71e24Aec6F1004780450dB9Bfaf6DCB72965fB",
+        "0xb2D7098AeF3DaBCd49020eb30988226221202507"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "reference": "https://shibariumscan.io/address/0xf3b3cDFb3c057BC2cB6fD949851Ae9C9af65C828",
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    },
+    {
+      "id": "shibarium-marswap-v2",
+      "chain": "shibarium",
+      "name": "MARSWAP V2",
+      "type": "shibarium-v2",
+      "factory": "0xbe0223f65813c7c82e195b48f8aaaacb304fbae7",
+      "router": "0x59d4ddab6a1d9a0a84e3f8c06a720de2404aa58a",
+      "nativeWrapped": "0xc76f4c819d820369fb2d7c1531ab3bb18e6fe8d8",
+      "tokens": [
+        "0x672D15683fFd50cD55D5461626a1d046bDBf1D54",
+        "0x6c19A35875217b134e963ca9e61b005b855CAD21",
+        "0x72F5085ff7B6E24280DC8edFb6d40Eb517CD033F",
+        "0x4e390823b69bd6e2C4cd34cF08b608cB4941A846",
+        "0x8ed7d143Ef452316Ab1123d28Ab302dC3b80d3ce",
+        "0x5B929b1b07fd97Ceb34eBC4B187ad94D8f5285A2",
+        "0xeC2f04e6Eb8DcC7e75e08627572C2035253B9563",
+        "0xF2A8a4Cee942Bfd49CaA9AF5aa4F4b5Ea0b94905",
+        "0x6e6557e1d2bA85A88213BFAdd8d131345a19AE93",
+        "0x24e44f480EeBFa4f43bf72351b7B741498365E54",
+        "0x2761723006d3Eb0d90B19B75654DbE543dcd974f",
+        "0x0f60E0EbD70a16909F6813dF6887665e9C7DF9C4",
+        "0x6d330d3Db09F71063c6f53DF748d2F425237244C",
+        "0xe9Cb2D7ADC24Fc59FE00D6C0A0669BDF16805Fe0",
+        "0x804162BF3dE8C37f57e532F5CDcdD7A3Ce12a068",
+        "0x6D05e54068ad0d44D09f0D90E7D9970BD070FF0a",
+        "0x25F6B8C0c8a4CA8fb9a23771F3BFa84481Ad5617"
+      ],
+      "adapterArtifact": "CookShibariumDexAdapter.json",
+      "enabled": false,
+      "adapterPending": true,
+      "executionTested": true,
+      "deployBlocked": false,
+      "reference": "https://shibariumscan.io/address/0x59D4dDaB6a1d9A0A84e3f8C06a720dE2404AA58a",
+      "checkedAt": "2026-11-03",
+      "preparationStatus": "Ready to deploy",
+      "statusReason": "Native buy/sell, recipient minimum, deadline and approval tests passed. Deploy this chain-specific adapter to verify and activate."
+    }
+  ]
+}

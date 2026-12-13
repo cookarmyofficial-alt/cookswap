@@ -1,3 +1,16 @@
+function lockedCurveCard(pool){
+ const label=pool.status==='awaiting-funding'?'Awaiting funding':pool.status==='migrated'?'Migrated · LP locked':'Active bonding curve';
+ const quote=String(pool.quoteSymbol||'QUOTE'),progress=Math.max(0,Math.min(100,Number(pool.launchProgress)||0));
+ const target=Number(pool.v2ShareBps)===0?'V3':Number(pool.v2ShareBps)===10000?'V2':'V2 + V3';
+ const trade='https://swap.cookscan.net/?chain=cookchain&input='+encodeURIComponent(pool.tokenB)+'&output='+encodeURIComponent(pool.tokenA);
+ return `<article class="pool-list-item pool-catalog-item" data-pool-chain="cookchain" data-pool-curve="true">
+ ${poolChainBadge(pool)}<div class="pool-catalog-identity"><img src="https://cookscan.net/static/img/token/cook-native.webp" alt=""/><div><span>COOKCHAIN · CookDEX bonding curve</span><strong>wCOOK / ${escapeHtml(quote)}</strong><small>${escapeHtml(shortAddress(pool.pairAddress))}</small></div></div>
+ <p class="pool-draft-state">${escapeHtml(label)}</p><dl><div><dt>${pool.status==='awaiting-funding'?'wCOOK inventory required':'Initial wCOOK inventory'}</dt><dd>${escapeHtml(displayAmount(pool.initialInventory))} wCOOK</dd></div><div><dt>Funding progress</dt><dd>${escapeHtml(displayAmount(pool.realReserve))} / ${escapeHtml(displayAmount(pool.targetReserve))} ${escapeHtml(quote)}</dd></div><div><dt>Final pools</dt><dd>${target} · 0.30%</dd></div><div><dt>LP lock</dt><dd>12 months · admin wallet</dd></div></dl>
+ <progress max="100" value="${progress}" aria-label="Curve funding progress">${progress}%</progress>
+ ${pool.status==='awaiting-funding'?'<p class="status-text">Deployed and registered. The owner must approve and fund the wCOOK inventory before trading starts.</p>':''}
+ <div class="pool-liquidity-actions"><a class="submit-button" href="${escapeHtml(pool.manageUrl)}">${pool.status==='awaiting-funding'?'Continue funding':'Manage curve and locked LP'}</a>${pool.status==='active'?`<a class="secondary-button" href="https://cookdex.net/token/cookchain/${escapeHtml(pool.tokenA)}?pair=${escapeHtml(pool.pairAddress)}">Open in CookDEX</a><a class="secondary-button" href="${escapeHtml(trade)}">Open in Swap</a>`:''}<a href="https://cookscan.net/explorer/address/${escapeHtml(pool.pairAddress)}">View contract ↗</a></div></article>`;
+}
+
 function shortAddress(value) {
   const text = String(value || "");
   return text.length > 16 ? `${text.slice(0, 8)}...${text.slice(-6)}` : text;
@@ -11,7 +24,7 @@ const poolChainNames = {cookchain:'Cookchain',bsc:'BNB Chain',base:'Base',arc:'A
 function poolChainBadge(pool) {
   const chain = String(pool.chain || '').toLowerCase();
   const name = poolChainNames[chain] || chain.toUpperCase() || 'Unknown chain';
-  const source = chain === 'cookchain' ? '/assets/token-default.svg' : /^[a-z0-9-]+$/.test(chain) ? `https://cookdex.net/media/chains/${chain}.webp` : '';
+  const source = chain === 'cookchain' ? '/assets/wcook.webp' : /^[a-z0-9-]+$/.test(chain) ? `https://cookdex.net/media/chains/${chain}.webp` : '';
   return `<span class="pool-chain-badge" title="${escapeHtml(name)}">${source ? `<img src="${source}" alt="${escapeHtml(name)}" width="30" height="30" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>${escapeHtml(name.slice(0,2).toUpperCase())}</span>` : escapeHtml(name.slice(0,2).toUpperCase())}</span>`;
 }
 function filterPoolCatalog() {
@@ -103,7 +116,7 @@ function poolProtocolFeeMarkup(pool = {}) {
 function positionSummaryMarkup(pool) {
   const position = pool.positionSummary;
   if (!position || !Number(position.positionCount || 0)) return '<div class="pool-position-summary pool-position-summary--empty">No removable wallet position in this pool.</div>';
-  return `<div class="pool-position-summary"><span>My position · ${Number(position.positionCount).toLocaleString()} ${Number(position.positionCount) === 1 ? "position" : "positions"}</span><strong>${Number(position.sharePercent || 0).toLocaleString(undefined, { maximumFractionDigits: 4 })}% of pool</strong><small>${displayAmount(position.tokenAmount)} ${escapeHtml(position.tokenSymbol)} + ${displayAmount(position.nativeAmount)} ${escapeHtml(position.nativeSymbol)}</small></div>`;
+  return `<div class="pool-position-summary"><span>My position · ${Number(position.positionCount).toLocaleString('en-US')} ${Number(position.positionCount) === 1 ? "position" : "positions"}</span><strong>${Number(position.sharePercent || 0).toLocaleString(undefined, { maximumFractionDigits: 4 })}% of pool</strong><small>${displayAmount(position.tokenAmount)} ${escapeHtml(position.tokenSymbol)} + ${displayAmount(position.nativeAmount)} ${escapeHtml(position.nativeSymbol)}</small></div>`;
 }
 
 function claimFeesMarkup(pool) {
@@ -179,6 +192,8 @@ async function loadPools() {
   setOwnPoolsLoading(true);
   status.textContent = "";
   try {
+    await window.dexWallet.ensureSession();
+    if (request !== poolLoadRequest) return;
     const response = await fetch(`/api/cookdex/api/pools?owner=${encodeURIComponent(wallet.address)}`, { cache: "no-store", signal: AbortSignal.timeout(60000) });
     const payload = await readPoolListResponse(response);
     if (request !== poolLoadRequest) return;
@@ -186,7 +201,7 @@ async function loadPools() {
     managedPositionByPool.clear();
     for (const pool of payload.items || []) if (pool.poolAddress && pool.positionSummary) managedPositionByPool.set(`${String(pool.chain).toLowerCase()}:${String(pool.poolAddress).toLowerCase()}`, pool.positionSummary);
     status.textContent = "";
-    list.dataset.loaded='true'; list.innerHTML = payload.items.length ? payload.items.map((pool) => `
+    list.dataset.loaded='true'; list.innerHTML = payload.items.length ? payload.items.sort((a,b)=>Number(!!b.isLockedCurve)-Number(!!a.isLockedCurve)).map((pool) => pool.isLockedCurve ? lockedCurveCard(pool) : `
       <article class="pool-list-item">
         ${poolChainBadge(pool)}
         <div class="pool-catalog-identity"><img src="${escapeHtml(pool.tokenLogo ? new URL(pool.tokenLogo,"https://cookdex.net").href : DEFAULT_TOKEN_LOGO)}" onerror="this.src='${DEFAULT_TOKEN_LOGO}'" alt="" /><div><span>${pool.source === "presalescript" ? "Cook Nexus" : "CookDEX"} · ${escapeHtml(String(pool.chain || "").toUpperCase())} · ${poolProtocolFeeMarkup(pool)}</span><strong>${escapeHtml(pool.tokenSymbol || "TOKEN")} / ${escapeHtml(pool.quoteSymbol || "TOKEN")}</strong><small title="${escapeHtml(pool.tokenContract || pool.tokenA || "")}">${escapeHtml(shortAddress(pool.tokenContract || pool.tokenA))}</small></div></div>
@@ -194,7 +209,7 @@ async function loadPools() {
         <div class="pool-fee-actions">${positionSummaryMarkup(pool)}${claimFeesMarkup(pool)}</div>
         ${pool.status === "scheduled" ? scheduledPoolActions(pool) : String(pool.id || "").startsWith("pool_") ? `<div class="pool-liquidity-actions">
           <button type="button" class="secondary-button" data-add-liquidity="${escapeHtml(pool.id)}" data-chain="${escapeHtml(pool.chain)}" data-protocol="${escapeHtml(pool.protocolVersion || "v2")}" data-token="${escapeHtml(pool.tokenA)}" data-pair="${escapeHtml(pool.poolAddress || pool.pairAddress || "")}" data-symbol="${escapeHtml(pool.tokenSymbol || "TOKEN")}" data-quote-symbol="${escapeHtml(pool.quoteSymbol || pool.nativeSymbol || "NATIVE")}" data-logo="${escapeHtml(pool.tokenLogo ? new URL(pool.tokenLogo,"https://cookdex.net").href : DEFAULT_TOKEN_LOGO)}" data-fee="${escapeHtml(pool.poolFeeBps || 30)}">Add liquidity</button>
-          ${pool.lockVerifiedOnChain === false ? '<span class="pool-draft-state">Lock/burn proof not verified. Please refresh or check the transaction receipt.</span>' : pool.lockMode === "burned" ? '<span class="pool-draft-state">Registered LP amount burned</span>' : pool.lockMode === "locked" ? `<button type="button" class="secondary-button" data-release-liquidity="${escapeHtml(pool.id)}" data-chain="${escapeHtml(pool.chain)}" ${pool.unlockAt && Date.parse(pool.unlockAt) > Date.now() ? "disabled" : ""}>Release after ${escapeHtml(pool.unlockAt ? new Date(pool.unlockAt).toLocaleString() : "unlock date")}</button>` : `<button type="button" class="danger-button" data-remove-liquidity="${escapeHtml(pool.id)}" data-chain="${escapeHtml(pool.chain)}" data-protocol="${escapeHtml(pool.protocolVersion || "v2")}" data-token="${escapeHtml(pool.tokenA)}" data-pair="${escapeHtml(pool.poolAddress || pool.pairAddress || "")}" data-symbol="${escapeHtml(pool.tokenSymbol || "TOKEN")}" data-quote-symbol="${escapeHtml(pool.quoteSymbol || pool.nativeSymbol || "NATIVE")}" data-logo="${escapeHtml(pool.tokenLogo ? new URL(pool.tokenLogo,"https://cookdex.net").href : DEFAULT_TOKEN_LOGO)}" data-fee="${escapeHtml(pool.poolFeeBps || 30)}">Remove liquidity</button>`}
+          ${pool.lockVerifiedOnChain === false ? '<span class="pool-draft-state">Lock/burn proof not verified. Please refresh or check the transaction receipt.</span>' : pool.lockMode === "burned" ? '<span class="pool-draft-state">Registered LP amount burned</span>' : pool.lockMode === "locked" ? `<button type="button" class="secondary-button" data-release-liquidity="${escapeHtml(pool.id)}" data-chain="${escapeHtml(pool.chain)}" ${pool.unlockAt && Date.parse(pool.unlockAt) > Date.now() ? "disabled" : ""}>Release after ${escapeHtml(pool.unlockAt ? new Date(pool.unlockAt).toLocaleString('en-US') : "unlock date")}</button>` : `<button type="button" class="danger-button" data-remove-liquidity="${escapeHtml(pool.id)}" data-chain="${escapeHtml(pool.chain)}" data-protocol="${escapeHtml(pool.protocolVersion || "v2")}" data-token="${escapeHtml(pool.tokenA)}" data-pair="${escapeHtml(pool.poolAddress || pool.pairAddress || "")}" data-symbol="${escapeHtml(pool.tokenSymbol || "TOKEN")}" data-quote-symbol="${escapeHtml(pool.quoteSymbol || pool.nativeSymbol || "NATIVE")}" data-logo="${escapeHtml(pool.tokenLogo ? new URL(pool.tokenLogo,"https://cookdex.net").href : DEFAULT_TOKEN_LOGO)}" data-fee="${escapeHtml(pool.poolFeeBps || 30)}">Remove liquidity</button>`}
         </div>` : ""}
         ${pool.manageUrl ? `<a class="pool-manage-link" href="${escapeHtml(pool.manageUrl)}" target="_blank" rel="noopener">Manage in Cook Nexus</a>` : ""}
       </article>`).join("") : emptyOwnPoolsMarkup(wallet);
@@ -202,8 +217,8 @@ async function loadPools() {
   } catch (error) {
     if (request !== poolLoadRequest) return;
     status.textContent = ["TimeoutError", "AbortError"].includes(error.name)
-      ? "Die Poolsuche hat zu lange gedauert. Bitte erneut aktualisieren."
-      : error instanceof TypeError ? "Verbindung zum Pooldienst fehlgeschlagen. Bitte erneut aktualisieren." : error.message;
+      ? "Pool discovery timed out. Please refresh and try again."
+      : error instanceof TypeError ? "Could not connect to the pool service. Please refresh and try again." : error.message;
   } finally {
     if (request === poolLoadRequest) { ownPoolsLoadingWallet = null; setOwnPoolsLoading(false); }
   }
@@ -216,7 +231,7 @@ async function loadPoolCatalog() {
     const response = await fetch("/api/cookdex/api/pools/catalog", { cache: "no-store", signal: AbortSignal.timeout(60000) });
     const payload = await readPoolListResponse(response);
     if (!response.ok || !payload.success) throw new Error(payload.detail || "Pool catalog could not be loaded.");
-    list.dataset.loaded='true'; list.innerHTML = payload.items.length ? payload.items.map((pool) => `
+    list.dataset.loaded='true'; list.innerHTML = payload.items.length ? payload.items.sort((a,b)=>Number(!!b.isLockedCurve)-Number(!!a.isLockedCurve)).map((pool) => pool.isLockedCurve ? lockedCurveCard(pool) : `
       <article class="pool-list-item pool-catalog-item" data-pool-chain="${escapeHtml(String(pool.chain || '').toLowerCase())}">
         ${poolChainBadge(pool)}
         <div class="pool-catalog-identity"><img src="${escapeHtml(pool.logoUrl ? new URL(pool.logoUrl,"https://cookdex.net").href : DEFAULT_TOKEN_LOGO)}" onerror="this.src='${DEFAULT_TOKEN_LOGO}'" alt="" /><div><span>${escapeHtml(String(pool.chain || "").toUpperCase())} · ${poolProtocolFeeMarkup(pool)}</span><strong>${escapeHtml(pool.symbol || "TOKEN")} / ${escapeHtml(pool.quoteSymbol || pool.nativeSymbol || "NATIVE")}</strong><small>${escapeHtml(shortAddress(pool.tokenA))}</small></div></div>
@@ -439,7 +454,7 @@ function preparePoolAddition(button) {
   openAddLiquidityDialog(button);
 }
 
-function prepareScheduledLaunch(button) {
+async function prepareScheduledLaunch(button) {
   const form = document.getElementById("poolDraftForm");
   if (!form || button.disabled) return;
   form.elements.chain.value = button.dataset.chain;
@@ -462,7 +477,9 @@ function prepareScheduledLaunch(button) {
   form.elements.startsAt.required = false;
   form.querySelector('button[type="submit"]').textContent = "Launch scheduled pool in wallet";
   form.closest('details')?.setAttribute('open',''); form.scrollIntoView({ behavior: "smooth", block: "start" });
-  if (!solanaPool()) schedulePoolQuote();
+  if (form.elements.chain.selectedOptions[0]?.dataset.family !== 'solana') {
+    poolBuilder.edited='token';schedulePoolQuote();
+  }
 }
 
 function refreshPoolCountdowns() {
@@ -473,9 +490,9 @@ function refreshPoolCountdowns() {
   });
 }
 
-const DEFAULT_TOKEN_LOGO = "/assets/token-default.svg";
+const DEFAULT_TOKEN_LOGO = "/assets/wcook.webp";
 const managedPositionByPool = new Map();
-const poolBuilder = { edited: "token", quote: null, requestId: 0 };
+const poolBuilder = { edited: "token", quote: null, requestId: 0, creating:false, notice:"" };
 let quoteTimer = null;
 
 function updateProtocolOptions(form) {
@@ -530,66 +547,52 @@ function setPoolBalance(id, balance, required, symbol, connected) {
 
 function resetPoolToken() {
   poolBuilder.quote = null;
+  poolCreationGate(document.getElementById("poolDraftForm"),null);
   const logo = document.getElementById("poolTokenLogo");
   if (logo) logo.src = DEFAULT_TOKEN_LOGO;
   const identity = document.getElementById("poolTokenIdentity");
   if (identity) identity.innerHTML = "<strong>Token not loaded</strong><span>Enter a contract to resolve the token.</span>";
   document.getElementById("poolMarketPrice")?.classList.add("hidden");
   document.getElementById("poolResultPrice").textContent = "--";
-  document.getElementById("poolResultRatio").textContent = "Enter both liquidity amounts";
+  document.getElementById("poolResultRatio").textContent = "Enter a starting price and either amount";
 }
 
-function applyPoolQuote(form, quote, requested) {
-  poolBuilder.quote = quote;
-  form.elements.priceUsd.required = !quote.manualAmounts;
-  form.elements.priceUsd.closest('label').classList.toggle('hidden',Boolean(quote.erc20Pair));
-  document.getElementById('poolTokenBIdentity').textContent = quote.erc20Pair ? `${quote.nativeSymbol}${quote.tokenBName ? ` · ${quote.tokenBName}` : ''}` : '';
-  document.getElementById('poolNativeAmountLabel').textContent = `${quote.nativeSymbol} amount`;
-  form.elements.nativePriceUsd.value = String(quote.nativePriceUsd || "");
-  const logo = document.getElementById("poolTokenLogo");
-  logo.src = quote.tokenLogo ? new URL(quote.tokenLogo, "https://cookdex.net").href : DEFAULT_TOKEN_LOGO;
-  logo.onerror = () => { logo.src = DEFAULT_TOKEN_LOGO; };
-  document.getElementById("poolTokenIdentity").innerHTML = `<strong>${escapeHtml(quote.tokenSymbol)}${quote.tokenName ? ` · ${escapeHtml(quote.tokenName)}` : ''}</strong><span>${escapeHtml(shortAddress(quote.token))}</span>`;
-
-  const marketButton = document.getElementById("poolMarketPrice");
-  if (Number(quote.marketPriceUsd) > 0) {
-    marketButton.dataset.price = String(quote.marketPriceUsd);
-    marketButton.textContent = `Main pool: ${displayUsd(quote.marketPriceUsd)} · ${quote.marketDexName || "DEX"} · use price`;
-    marketButton.classList.remove("hidden");
-  } else {
-    marketButton.classList.add("hidden");
+function poolCreationGate(form,quote){
+  const button=form?.querySelector('button[type="submit"]');if(!button)return;
+  const solana=form.elements.chain.selectedOptions[0]?.dataset.family==='solana';
+  const ready=solana||!!quote?.funding?.ready;
+  button.disabled=poolBuilder.creating||!ready;button.classList.toggle('pool-create-button--ready',ready);button.classList.toggle('pool-create-button--blocked',!ready);
+  if(!poolBuilder.creating)button.textContent=solana?'Continue to official pool creator':ready?'Create pool · balances confirmed':'Pool not ready · check balances';
+}
+function applyPoolQuote(form,quote,requested){
+  poolBuilder.quote=quote;
+  document.getElementById('poolStartPriceLabel').textContent=`Starting price · USD per ${quote.tokenSymbol}`;
+  form.elements.priceUsd.readOnly=!!quote.priceLocked;
+  if(quote.priceLocked)form.elements.priceUsd.value=quote.priceUsd;
+  document.getElementById('poolStartPriceHint').textContent=quote.priceLocked?'This pool is already initialized. Its current price determines the required deposit.':'Enter a starting USD price and either amount. The other amount is calculated using the quote asset USD price.';
+  document.getElementById('poolTokenBIdentity').textContent=quote.erc20Pair?`${quote.nativeSymbol}${quote.tokenBName?' · '+quote.tokenBName:''}`:'';
+  document.getElementById('poolNativeAmountLabel').textContent=`${quote.nativeSymbol} amount`;
+  const logo=document.getElementById('poolTokenLogo');logo.src=quote.tokenLogo?new URL(quote.tokenLogo,'https://cookdex.net').href:DEFAULT_TOKEN_LOGO;logo.onerror=()=>logo.src=DEFAULT_TOKEN_LOGO;
+  document.getElementById('poolTokenIdentity').innerHTML=`<strong>${escapeHtml(quote.tokenSymbol)}${quote.tokenName?' · '+escapeHtml(quote.tokenName):''}</strong><span>${escapeHtml(shortAddress(quote.token))}</span>`;
+  document.getElementById('poolMarketPrice').classList.add('hidden');
+  if(quote.calculated){
+    if(requested.edited==='native')form.elements.tokenAmount.value=quote.tokenAmount;else form.elements.nativeAmount.value=quote.nativeAmount;
+    document.getElementById('poolResultPrice').textContent=`1 ${quote.tokenSymbol} = $${Number(quote.resultingPriceUsd).toLocaleString("en-US",{maximumFractionDigits:12})}`;
+    document.getElementById('poolResultRatio').textContent=`1 ${quote.tokenSymbol} = ${quote.resultingPriceQuote} ${quote.nativeSymbol} · 1 ${quote.nativeSymbol} = $${Number(quote.quotePriceUsd).toLocaleString("en-US",{maximumSignificantDigits:12})}`;
+  }else{document.getElementById('poolResultPrice').textContent='—';document.getElementById('poolResultRatio').textContent='Enter a starting price and either amount.';}
+  const connected=!!window.dexWallet?.getState?.().address;
+  for(const[id,balance,required,symbol,enough]of [['poolTokenBalance',quote.balances?.token,quote.tokenAmount,quote.tokenSymbol,quote.funding?.sufficientToken],['poolNativeBalance',quote.balances?.native,quote.nativeAmount,quote.nativeSymbol,quote.funding?.sufficientQuote]]){
+    const node=document.getElementById(id);node.classList.remove('pool-balance--enough','pool-balance--insufficient');node.textContent=!connected?'Connect wallet':balance===null||balance===undefined?'Balance not confirmed':`Required: ${required||'—'} ${symbol} · Wallet: ${balance} ${symbol}`;node.classList.add(enough?'pool-balance--enough':'pool-balance--insufficient');
   }
-
-  if (quote.calculated) {
-    if (!quote.manualAmounts) {
-      if (requested.edited === "native") form.elements.tokenAmount.value = compactNumber(quote.tokenAmount);
-      else form.elements.nativeAmount.value = compactNumber(quote.nativeAmount);
-    }
-    document.getElementById("poolResultPrice").textContent = displayUsd(quote.resultingPriceUsd);
-    document.getElementById("poolResultRatio").textContent = `1 ${quote.tokenSymbol} = ${displayAmount(Number(quote.nativeAmount) / Number(quote.tokenAmount), 12)} ${quote.nativeSymbol}`;
-    document.getElementById("poolQuote").textContent = `${displayAmount(quote.tokenAmount)} ${quote.tokenSymbol} + ${displayAmount(quote.nativeAmount)} ${quote.nativeSymbol}. Each side is worth about ${displayUsd(Number(quote.totalValueUsd) / 2)}; total starting liquidity ${displayUsd(quote.totalValueUsd)} via ${quote.routerName}.`;
-  } else {
-    document.getElementById("poolResultPrice").textContent = "--";
-    document.getElementById("poolResultRatio").textContent = quote.manualAmounts ? "Enter both liquidity amounts" : "Enter a target price and one liquidity amount";
-    document.getElementById("poolQuote").textContent = "Token found. Enter a target price and either amount to calculate the matching pool side.";
-  }
-
-  const wallet = window.dexWallet?.getState?.() || {};
-  if (quote.manualAmounts) {
-    document.getElementById("poolResultPrice").textContent = "USD price unavailable";
-    document.getElementById("poolQuote").textContent = "No COOK/USD price yet. Enter both token and COOK amounts; their ratio sets the initial pool price. A small pool price is easily moved by trades.";
-    if (quote.erc20Pair) {
-      document.getElementById('poolResultPrice').textContent = Number(quote.tokenAmount)>0 ? `1 ${quote.tokenSymbol} = ${displayAmount(Number(quote.nativeAmount)/Number(quote.tokenAmount),12)} ${quote.nativeSymbol}` : '--';
-      document.getElementById('poolQuote').textContent = `Enter both ${quote.tokenSymbol} and ${quote.nativeSymbol} amounts. Their ratio sets the initial price; both are transferred as ERC20 tokens.`;
-    }
-  }
-  setPoolBalance("poolTokenBalance", quote.balances?.token, form.elements.tokenAmount.value, quote.tokenSymbol, Boolean(wallet.address));
-  setPoolBalance("poolNativeBalance", quote.balances?.native, form.elements.nativeAmount.value, quote.nativeSymbol, Boolean(wallet.address));
+  const gas=quote.funding?.gasReserveNative?`Estimated gas reserve: ${quote.funding.gasReserveNative} ${quote.funding.gasSymbol} · Wallet: ${quote.funding.gasBalanceNative} ${quote.funding.gasSymbol}. `:'';
+  document.getElementById('poolQuote').textContent=gas+(quote.funding?.ready?'Both assets and the gas reserve are covered.':(quote.funding?.reasons||[]).join(' '));
+  poolCreationGate(form,quote);
 }
 
+function setPoolQuoteStatus(text){if(!poolBuilder.notice)document.getElementById('poolStatus').textContent=text;}
 async function refreshPoolQuote() {
   const form = document.getElementById("poolDraftForm");
-  if (!form) return;
+  if (!form || poolBuilder.creating) return;
   const status = document.getElementById("poolStatus");
   const chain = form.elements.chain.value;
   const nativeSymbol = form.elements.chain.selectedOptions[0]?.dataset.native || "NATIVE";
@@ -597,7 +600,7 @@ async function refreshPoolQuote() {
   const token = form.elements.tokenA.value.trim();
   if (!/^0x[0-9a-f]{40}$/i.test(token)) {
     resetPoolToken();
-    status.textContent = token ? "Enter a complete EVM token contract." : "";
+    setPoolQuoteStatus(token ? "Enter a complete EVM token contract." : "");
     return;
   }
   const wallet = window.dexWallet?.getState?.() || {};
@@ -607,12 +610,14 @@ async function refreshPoolQuote() {
     tokenAmount: form.elements.tokenAmount.value,
     nativeAmount: form.elements.nativeAmount.value,
     priceUsd: form.elements.priceUsd.value,
+    priceMode: "usd",
+    poolFeeBps: form.elements.poolFeeBps.value,
   };
   const params = new URLSearchParams({ chain, token, ...requested });
   if (form.elements.tokenB.value.trim()) params.set('tokenB',form.elements.tokenB.value.trim());
   if (wallet.address) params.set("owner", wallet.address);
   const requestId = ++poolBuilder.requestId;
-  status.textContent = "Reading token and calculating pool ratio...";
+  setPoolQuoteStatus("Reading token and calculating pool ratio...");
   try {
     let response, payload;
     for (let attempt = 0; attempt < 2; attempt++) {
@@ -626,15 +631,16 @@ async function refreshPoolQuote() {
     if (!response.ok || !payload.success) throw new Error(payload.detail || "Pool quote failed.");
     if (requestId !== poolBuilder.requestId) return;
     applyPoolQuote(form, payload.quote, requested);
-    status.textContent = payload.quote.calculated ? "Pool ratio ready." : "Token found.";
+    setPoolQuoteStatus(payload.quote.funding?.ready ? "Price and balances confirmed." : "Price calculated · balances not yet confirmed.");
   } catch (error) {
     if (requestId !== poolBuilder.requestId) return;
     resetPoolToken();
-    status.textContent = `Error: ${error.message}`;
+    setPoolQuoteStatus(`Error: ${error.message}`);
   }
 }
 
 function schedulePoolQuote() {
+  poolCreationGate(document.getElementById("poolDraftForm"),null);
   clearTimeout(quoteTimer);
   quoteTimer = setTimeout(refreshPoolQuote, 400);
 }
@@ -815,6 +821,8 @@ document.addEventListener("DOMContentLoaded", async () => {
   const updatePoolFamily = () => {
     if (!form) return;
     const solana = solanaPool();
+    document.getElementById('poolStartPriceField').classList.toggle('hidden',solana);
+    form.elements.priceUsd.required=!solana;poolCreationGate(form,null);
     document.getElementById("solanaPoolProviderField")?.classList.toggle("hidden", !solana);
     document.getElementById("solanaPoolNotice")?.classList.toggle("hidden", !solana);
     document.getElementById("poolTokenContractLabel").textContent = solana ? "Token mint" : "Token A contract";
@@ -822,7 +830,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     form.elements.tokenA.placeholder = solana ? "Solana token mint" : "0x token contract";
     form.querySelector('button[type="submit"]').textContent = solana ? "Continue to official pool creator" : "Create pool in wallet";
   };
-  document.getElementById("refreshPools")?.addEventListener("click", loadPools);
+  document.getElementById("refreshPools")?.addEventListener("click", async () => { try { await window.dexWallet.ensureSession({retry:true}); await loadPools(); } catch(e) { document.getElementById("poolIntegrationStatus").textContent=e.shortMessage||e.message; } });
   document.getElementById("refreshPoolCatalog")?.addEventListener("click", loadPoolCatalog);
   document.getElementById('poolChainFilter')?.addEventListener('change', filterPoolCatalog);
   document.getElementById("poolList")?.addEventListener("click", (event) => {
@@ -885,21 +893,23 @@ document.addEventListener("DOMContentLoaded", async () => {
   form?.elements.tokenAmount.addEventListener("input", () => { poolBuilder.edited = "token"; schedulePoolQuote(); });
   form?.elements.nativeAmount.addEventListener("input", () => { poolBuilder.edited = "native"; schedulePoolQuote(); });
   form?.elements.priceUsd.addEventListener("input", schedulePoolQuote);
+  form?.elements.poolFeeBps.addEventListener("change",schedulePoolQuote);
   document.getElementById("poolMarketPrice")?.addEventListener("click", () => {
     const price = document.getElementById("poolMarketPrice").dataset.price;
     if (Number(price) > 0) form.elements.priceUsd.value = compactNumber(price);
     schedulePoolQuote();
   });
   window.addEventListener("dex:wallet-state-changed", schedulePoolQuote);
+  form?.addEventListener("input",()=>{poolBuilder.notice="";});
   form?.addEventListener("submit", async (event) => {
     event.preventDefault();
     const status = document.getElementById("poolStatus");
     const submit = form.querySelector('button[type="submit"]');
     if (submit.disabled) return;
-    submit.disabled = true;
+    submit.disabled = true;poolBuilder.creating=true;poolBuilder.notice="";poolBuilder.requestId++;clearTimeout(quoteTimer);form.closest("details")?.setAttribute("open","");
     let confirmedPool = null;
     try {
-      const body = Object.fromEntries(new FormData(form).entries());
+      const body = {...Object.fromEntries(new FormData(form).entries()),edited:poolBuilder.edited};
       if (solanaPool()) {
         if (!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(body.tokenA)) throw new Error("Enter a complete Solana token mint.");
         const destinations = { meteora: "https://app.meteora.ag/pools", raydium: "https://raydium.io/liquidity/create-pool/", orca: "https://www.orca.so/create-pool" };
@@ -914,7 +924,9 @@ document.addEventListener("DOMContentLoaded", async () => {
       if (body.startsAt) body.startsAt = new Date(body.startsAt).toISOString();
       if (!(Number(body.nativeAmount) > 0)) throw new Error("Wait for a valid native amount quote.");
       if (!poolBuilder.quote?.manualAmounts && !(Number(body.priceUsd) > 0)) throw new Error("Enter a valid target price.");
+      status.textContent="Checking your wallet session…";
       const wallet = await connectedWallet(body.chain);
+      await window.dexWallet.ensureSession({retry:true});
       const pending = Object.values(pendingPoolRegistrations()).some(entry => String(entry.ownerWallet).toLowerCase() === wallet.address.toLowerCase() && entry.chain === body.chain && String(entry.tokenA).toLowerCase() === String(body.tokenA).toLowerCase() && String(entry.tokenB || '').toLowerCase() === String(body.tokenB || '').toLowerCase());
       if (pending) throw new Error('A previous liquidity transaction is awaiting registration. Refresh My Pools to recover it; do not send liquidity again.');
       if (body.startMode === "scheduled" && !body.draftId) {
@@ -923,7 +935,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         const saved = await fetch("/api/cookdex/api/pools/drafts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...body, ownerWallet: wallet.address }) });
         const savedPayload = await saved.json().catch(() => ({}));
         if (!saved.ok || !savedPayload.success) throw new Error(savedPayload.detail || "Scheduled pool could not be saved.");
-        status.textContent = `Pool scheduled for ${new Date(body.startsAt).toLocaleString()}. No wallet funds have been moved.`;
+        status.textContent = `Pool scheduled for ${new Date(body.startsAt).toLocaleString('en-US')}. No wallet funds have been moved.`;
         form.reset();
         updateProtocolOptions(form);
         document.getElementById("poolStartsAtField")?.classList.add("hidden");
@@ -995,10 +1007,12 @@ document.addEventListener("DOMContentLoaded", async () => {
       await Promise.all([loadPools(), loadPoolCatalog()]);
     } catch (error) {
       status.textContent = confirmedPool ? `Pool created and saved. Finalization incomplete: ${error.message}. Do not create the pool again.` : `Error: ${error.message || "Pool creation failed."}`;
-    } finally { submit.disabled = false; }
+    } finally { poolBuilder.notice=status.textContent;poolBuilder.creating=false;form.closest("details")?.setAttribute("open","");poolCreationGate(form,poolBuilder.quote);schedulePoolQuote(); }
   });
+  if(form)form.dataset.submissionReady="true";
   schedulePoolQuote();
   updatePoolFamily();
+  setInterval(()=>{if(form.closest("details")?.open&&!poolBuilder.creating)schedulePoolQuote();},30000);
   loadPoolCatalog();
   recoverPoolRegistrations();
   if (document.getElementById("poolList") && window.dexWallet?.getState?.().address) loadPools();

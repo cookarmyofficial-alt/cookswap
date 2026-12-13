@@ -14,6 +14,15 @@ test('fresh deployment serves UI and rejects unconfigured administrative and ext
   assert.equal((await fetch(origin+'/api/vendor/ethers-6.15.0.js')).status,200);
   const networks=await (await fetch(origin+'/api/networks')).json();assert.ok(networks.some(n=>n.key==='cookchain'));assert.ok(networks.every(n=>n.isEvm));
   assert.equal((await fetch(origin+'/.env')).status,404);
+  assert.ok(networks.some(n=>n.key==='mintme'&&n.chainId===24734));
+  assert.equal((await fetch(origin+'/api/cooklaunch/me')).status,503);
+  assert.equal((await fetch(origin+'/api/network/external-statistics/summary')).status,200);
+  for(const name of ['index.html','statistics.html','bridge.html','liquidity.html']){
+   const html=await (await fetch(origin+'/'+name)).text();
+   for(const [,asset] of html.matchAll(/(?:src|href)="(\/[^"]+?\.(?:js|css))(?:\?[^"]*)?"/g)){
+    assert.equal((await fetch(origin+asset)).status,200,asset);
+   }
+  }
  }finally{await new Promise(resolve=>server.close(resolve));}
 });
 test('wrong genesis prevents startup',async()=>{

@@ -1,0 +1,29 @@
+name: Publish CookSwap
+on:
+  push:
+    tags: ['v0.2.0']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+  publish:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git archive --format=zip --prefix=cookswap/ -o cookswap-v0.2.0.zip HEAD
+          sha256sum cookswap-v0.2.0.zip > cookswap-v0.2.0.sha256
+          gh release create v0.2.0 --verify-tag --title "CookSwap v0.2.0" --notes "Self-hosted EVM swap with MintMe, mobile chain selection, animated background, updated bridge controls, cache and external swap statistics. See README for optional services." cookswap-v0.2.0.zip cookswap-v0.2.0.sha256
